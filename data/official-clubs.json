@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "competition": "LaLiga EA Sports",
+  "season": "2026/27",
+  "clubs": [
+    {
+      "name": "Athletic Club",
+      "aliases": [
+        "Athletic Club"
+      ],
+      "website": "https://www.athletic-club.eus/",
+      "squad": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/plantilla/"
+    },
+    {
+      "name": "Atlético de Madrid",
+      "aliases": [
+        "Club Atlético de Madrid SAD",
+        "Club Atlético de Madrid"
+      ],
+      "website": "https://www.atleticodemadrid.com/",
+      "squad": "https://www.atleticodemadrid.com/jugadores-primer-equipo/"
+    },
+    {
+      "name": "FC Barcelona",
+      "aliases": [
+        "Fútbol Club Barcelona",
+        "FC Barcelona"
+      ],
+      "website": "https://www.fcbarcelona.es/es/",
+      "squad": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores"
+    },
+    {
+      "name": "Real Madrid",
+      "aliases": [
+        "Real Madrid Club de Fútbol",
+        "Real Madrid"
+      ],
+      "website": "https://www.realmadrid.com/es-ES",
+      "squad": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla"
+    },
+    {
+      "name": "Real Betis",
+      "aliases": [
+        "Real Betis Balompié SAD",
+        "Real Betis"
+      ],
+      "website": "https://www.realbetisbalompie.es/",
+      "squad": "https://www.realbetisbalompie.es/primer-equipo/plantilla"
+    },
+    {
+      "name": "Rayo Vallecano",
+      "aliases": [
+        "Rayo Vallecano de Madrid SAD",
+        "Rayo Vallecano"
+      ],
+      "website": "https://www.rayovallecano.es/",
+      "squad": "https://www.rayovallecano.es/jugadores"
+    },
+    {
+      "name": "RC Celta",
+      "aliases": [
+        "Real Club Celta de Vigo SAD",
+        "RC Celta"
+      ],
+      "website": "https://rccelta.es/",
+      "squad": null
+    },
+    {
+      "name": "RCD Espanyol",
+      "aliases": [
+        "RCD Espanyol de Barcelona"
+      ],
+      "website": "https://www.rcdespanyol.com/",
+      "squad": "https://www.rcdespanyol.com/es/equipos/rcd-espanyol/1"
+    },
+    {
+      "name": "RCD Mallorca",
+      "aliases": [
+        "RCD Mallorca"
+      ],
+      "website": "https://www.rcdmallorca.es/",
+      "squad": "https://www.rcdmallorca.es/jugadores"
+    },
+    {
+      "name": "Real Sociedad",
+      "aliases": [
+        "Real Sociedad de Fútbol SAD",
+        "Real Sociedad"
+      ],
+      "website": "https://www.realsociedad.eus/",
+      "squad": null
+    },
+    {
+      "name": "Sevilla FC",
+      "aliases": [
+        "Sevilla Fútbol Club SAD",
+        "Sevilla FC"
+      ],
+      "website": "https://sevillafc.es/",
+      "squad": null
+    },
+    {
+      "name": "Valencia CF",
+      "aliases": [
+        "Valencia Club de Fútbol SAD",
+        "Valencia CF"
+      ],
+      "website": "https://www.valenciacf.com/",
+      "squad": "https://www.valenciacf.com/plantilla-primer-equipo"
+    },
+    {
+      "name": "Villarreal CF",
+      "aliases": [
+        "Villarreal Club de Fútbol SAD",
+        "Villarreal CF"
+      ],
+      "website": "https://villarrealcf.es/",
+      "squad": "https://villarrealcf.es/primer-equipo/"
+    },
+    {
+      "name": "Getafe CF",
+      "aliases": [
+        "Getafe Club de Fútbol SAD",
+        "Getafe CF"
+      ],
+      "website": "https://www.getafecf.com/",
+      "squad": "https://www.getafecf.com/plantilla"
+    },
+    {
+      "name": "Girona FC",
+      "aliases": [
+        "Girona FC"
+      ],
+      "website": "https://www.gironafc.cat/",
+      "squad": "https://www.gironafc.cat/es/primer-equipo-masculino"
+    },
+    {
+      "name": "Deportivo Alavés",
+      "aliases": [
+        "Deportivo Alavés SAD",
+        "Deportivo Alavés"
+      ],
+      "website": "https://deportivoalaves.com/",
+      "squad": "https://deportivoalaves.com/equipos/equipo-masculino"
+    },
+    {
+      "name": "CA Osasuna",
+      "aliases": [
+        "Club Atlético Osasuna",
+        "CA Osasuna"
+      ],
+      "website": "https://www.osasuna.es/",
+      "squad": "https://www.osasuna.es/plantilla"
+    },
+    {
+      "name": "Elche CF",
+      "aliases": [
+        "Elche Club de Fútbol SAD",
+        "Elche CF"
+      ],
+      "website": "https://www.elchecf.es/",
+      "squad": null
+    },
+    {
+      "name": "Levante UD",
+      "aliases": [
+        "Levante Unión Deportiva SAD",
+        "Levante UD"
+      ],
+      "website": "https://www.levanteud.com/",
+      "squad": "https://www.levanteud.com/plantilla"
+    },
+    {
+      "name": "Málaga CF",
+      "aliases": [
+        "Málaga Club de Fútbol SAD",
+        "Málaga CF"
+      ],
+      "website": "https://www.malagacf.com/",
+      "squad": "https://www.malagacf.com/malaga-club-de-futbol"
+    }
+  ]
+}
