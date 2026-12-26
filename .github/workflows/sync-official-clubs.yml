@@ -30,11 +30,11 @@ jobs:
           node-version: 22
       - name: Fetch all official club pages
         run: node scripts/sync-official-clubs.mjs
-      - name: Commit updated snapshots
+      - name: Fetch official first-team squads\n        run: node scripts/sync-official-squads.mjs\n      - name: Commit updated snapshots
         run: |
           git config user.name "GoSport Sync Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/official-clubs-sync.json
+          git add data/official-clubs-sync.json data/official-squads.json
           if git diff --cached --quiet; then
             echo "No official source changes."
           else
