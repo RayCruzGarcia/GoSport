@@ -1,0 +1,3616 @@
+{
+  "version": 1,
+  "competition": "LaLiga EA Sports",
+  "season": "2026/27",
+  "initialCapture": "2026-12-26T05:05:49.820Z",
+  "clubs": [
+    {
+      "name": "Athletic Club",
+      "sourceUrl": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/plantilla/",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": "Edin Terzić",
+      "managerSource": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/plantilla/",
+      "players": [
+        {
+          "name": "Unai Simón",
+          "number": "1",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/unai-simon-mendibil.png",
+          "url": "https://www.athletic-club.eus/jugadores/unai-simon-mendibil",
+          "position": "Portero"
+        },
+        {
+          "name": "Padilla",
+          "number": "13",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alex-padilla-perez.png",
+          "url": "https://www.athletic-club.eus/jugadores/alex-padilla-perez",
+          "position": null
+        },
+        {
+          "name": "Vivian",
+          "number": "3",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/daniel-vivian-moreno.png",
+          "url": "https://www.athletic-club.eus/jugadores/daniel-vivian-moreno",
+          "position": "Defensa"
+        },
+        {
+          "name": "Paredes",
+          "number": "4",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/aitor-paredes-casamichana.png",
+          "url": "https://www.athletic-club.eus/jugadores/aitor-paredes-casamichana",
+          "position": null
+        },
+        {
+          "name": "Yeray",
+          "number": "5",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/yeray-alvarez-lopez_L.png",
+          "url": "https://www.athletic-club.eus/jugadores/yeray-alvarez-lopez",
+          "position": null
+        },
+        {
+          "name": "Areso",
+          "number": "12",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/jesus-areso-blanco.png",
+          "url": "https://www.athletic-club.eus/jugadores/jesus-areso-blanco",
+          "position": null
+        },
+        {
+          "name": "Laporte",
+          "number": "14",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/aymeric-laporte.png",
+          "url": "https://www.athletic-club.eus/jugadores/aymeric-laporte",
+          "position": null
+        },
+        {
+          "name": "H. Rincón",
+          "number": "15",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/hugo-rincon-lumbreras.png",
+          "url": "https://www.athletic-club.eus/jugadores/hugo-rincon-lumbreras",
+          "position": null
+        },
+        {
+          "name": "Yuri",
+          "number": "17",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/yuri-berchiche-izeta.png",
+          "url": "https://www.athletic-club.eus/jugadores/yuri-berchiche-izeta",
+          "position": null
+        },
+        {
+          "name": "Johaneko",
+          "number": "31",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/johaneko-louis-jean_L.png",
+          "url": "https://www.athletic-club.eus/jugadores/johaneko-louis-jean",
+          "position": null
+        },
+        {
+          "name": "Egiluz",
+          "number": null,
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/unai-eguiluz-arroyo.png",
+          "url": "https://www.athletic-club.eus/jugadores/unai-eguiluz-arroyo",
+          "position": null
+        },
+        {
+          "name": "Prados",
+          "number": "6",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/benat-prados-diaz.png",
+          "url": "https://www.athletic-club.eus/jugadores/benat-prados-diaz",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "O. Sancet",
+          "number": "8",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/oihan-sancet-tirapu.png",
+          "url": "https://www.athletic-club.eus/jugadores/oihan-sancet-tirapu",
+          "position": null
+        },
+        {
+          "name": "R. de Galarreta",
+          "number": "16",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/inigo-ruiz-de-galarreta-etxeberria.png",
+          "url": "https://www.athletic-club.eus/jugadores/inigo-ruiz-de-galarreta-etxeberria",
+          "position": null
+        },
+        {
+          "name": "Jauregizar",
+          "number": "18",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/mikel-jauregizar-alboniga.png",
+          "url": "https://www.athletic-club.eus/jugadores/mikel-jauregizar-alboniga",
+          "position": null
+        },
+        {
+          "name": "Rego",
+          "number": "20",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alejandro-rego-mora.png",
+          "url": "https://www.athletic-club.eus/jugadores/alejandro-rego-mora",
+          "position": null
+        },
+        {
+          "name": "Gerenabarrena",
+          "number": "24",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/benat-gerenabarrena-zendoia.png",
+          "url": "https://www.athletic-club.eus/jugadores/benat-gerenabarrena-zendoia",
+          "position": null
+        },
+        {
+          "name": "Canales",
+          "number": "28",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/peio-canales-urtasun.png",
+          "url": "https://www.athletic-club.eus/jugadores/peio-canales-urtasun",
+          "position": null
+        },
+        {
+          "name": "Selton",
+          "number": "44",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/selton-sued-sanchez-camilo.png",
+          "url": "https://www.athletic-club.eus/jugadores/selton-sued-sanchez-camilo",
+          "position": null
+        },
+        {
+          "name": "Berenguer",
+          "number": "7",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alejandro-berenguer-remiro.png",
+          "url": "https://www.athletic-club.eus/jugadores/alejandro-berenguer-remiro",
+          "position": "Delantero"
+        },
+        {
+          "name": "Williams",
+          "number": "9",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/inaki-williams-arthuer.png",
+          "url": "https://www.athletic-club.eus/jugadores/inaki-williams-arthuer",
+          "position": null
+        },
+        {
+          "name": "Nico Williams",
+          "number": "10",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/nicholas-williams-arthuer.png",
+          "url": "https://www.athletic-club.eus/jugadores/nicholas-williams-arthuer",
+          "position": null
+        },
+        {
+          "name": "Guruzeta",
+          "number": "11",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/gorka-guruzeta-rodriguez.png",
+          "url": "https://www.athletic-club.eus/jugadores/gorka-guruzeta-rodriguez",
+          "position": null
+        },
+        {
+          "name": "Maroan",
+          "number": "21",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/maroan-sannadi-harrouch.png",
+          "url": "https://www.athletic-club.eus/jugadores/maroan-sannadi-harrouch",
+          "position": null
+        },
+        {
+          "name": "Nico Serrano",
+          "number": "22",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/nicolas-serrano-galdeano.png",
+          "url": "https://www.athletic-club.eus/jugadores/nicolas-serrano-galdeano",
+          "position": null
+        },
+        {
+          "name": "Navarro",
+          "number": "23",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/robert-navarro-munoz.png",
+          "url": "https://www.athletic-club.eus/jugadores/robert-navarro-munoz",
+          "position": null
+        },
+        {
+          "name": "Djaló",
+          "number": "25",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alvaro-djalo-dias-fernandes.png",
+          "url": "https://www.athletic-club.eus/jugadores/alvaro-djalo-dias-fernandes",
+          "position": null
+        },
+        {
+          "name": "Imga",
+          "number": "33",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/christian-imga-mitogo.png",
+          "url": "https://www.athletic-club.eus/jugadores/christian-imga-mitogo",
+          "position": null
+        },
+        {
+          "name": "Vizcay",
+          "number": "34",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/jesus-vizcay-hurtado.png",
+          "url": "https://www.athletic-club.eus/jugadores/jesus-vizcay-hurtado",
+          "position": null
+        },
+        {
+          "name": "Conde",
+          "number": "35",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/aritz-conde-albiol.png",
+          "url": "https://www.athletic-club.eus/jugadores/aritz-conde-albiol",
+          "position": null
+        }
+      ]
+    },
+    {
+      "name": "Atlético de Madrid",
+      "sourceUrl": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": "Diego Pablo Simeone",
+      "managerSource": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
+      "players": [
+        {
+          "name": "Juan Agustín Musso",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19596/thumb_300x400/01.jpg?1787122279",
+          "url": "https://www.atleticodemadrid.com/jugadores/juan-agustin-musso-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Jan Oblak",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19582/thumb_300x400/13.jpg?1787122642",
+          "url": "https://www.atleticodemadrid.com/jugadores/jan-oblak-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Salvador Esquivel Gámez",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/20941/thumb_300x400/25.jpg?1788345184",
+          "url": "https://www.atleticodemadrid.com/jugadores/salvador-esquivel-gamez-2026-2027-2",
+          "position": null
+        },
+        {
+          "name": "Dávid Hancko",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19600/thumb_300x400/17.jpg?1787122269",
+          "url": "https://www.atleticodemadrid.com/jugadores/david-hancko-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Marc Pubill Pagés",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19599/thumb_300x400/18.jpg?1787122273",
+          "url": "https://www.atleticodemadrid.com/jugadores/marc-pubill-pages-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Cristian Gabriel Romero",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/20938/thumb_300x400/21.jpg?1787225280",
+          "url": "https://www.atleticodemadrid.com/jugadores/cristian-gabriel-romero-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Alejandro Grimaldo García",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/20932/thumb_300x400/22.jpg?1787121901",
+          "url": "https://www.atleticodemadrid.com/jugadores/alejandro-grimaldo-garcia-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Robin Aime Robert Le Normand",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19591/thumb_300x400/24.jpg?1787122625",
+          "url": "https://www.atleticodemadrid.com/jugadores/robin-aime-robert-le-normand-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Daniel Martínez Moreno",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/20943/thumb_300x400/30.jpg?1788346061",
+          "url": "https://www.atleticodemadrid.com/jugadores/daniel-martinez-moreno-2026-2027-2",
+          "position": null
+        },
+        {
+          "name": "Obed Gómez Vargas",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19607/thumb_300x400/03.jpg?1787225184",
+          "url": "https://www.atleticodemadrid.com/jugadores/obed-gomez-vargas-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Rodrigo Mendoza Martínez-Moyá",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19606/thumb_300x400/04.jpg?1787122260",
+          "url": "https://www.atleticodemadrid.com/jugadores/rodrigo-mendoza-martinez-moya-2026-2027",
+          "position": null
+        },
+        {
+          "name": "João Lucas de Souza Cardoso",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19602/thumb_300x400/05.jpg?1787122266",
+          "url": "https://www.atleticodemadrid.com/jugadores/jo-o-lucas-de-souza-cardoso-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Jorge Resurrección Merodio",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19581/thumb_300x400/06.jpg?1787122645",
+          "url": "https://www.atleticodemadrid.com/jugadores/jorge-resurreccion-merodio-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Kang In Lee",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/20936/thumb_300x400/07.jpg?1787121894",
+          "url": "https://www.atleticodemadrid.com/jugadores/kang-in-lee-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Pablo Barrios Rivas",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19588/thumb_300x400/08.jpg?1787122632",
+          "url": "https://www.atleticodemadrid.com/jugadores/pablo-barrios-rivas-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Alejandro Baena Rodríguez",
+          "number": "10",
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19597/thumb_300x400/10.jpg?1787122277",
+          "url": "https://www.atleticodemadrid.com/jugadores/alejandro-baena-rodriguez-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Marcos Llorente Moreno",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19585/thumb_300x400/14.jpg?1787122636",
+          "url": "https://www.atleticodemadrid.com/jugadores/marcos-llorente-moreno-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Arnau Ortiz Sánchez",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19709/thumb_300x400/16.jpg?1787121913",
+          "url": "https://www.atleticodemadrid.com/jugadores/arnau-ortiz-sanchez-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Giuliano Simeone Baldini",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19590/thumb_300x400/20.jpg?1787122628",
+          "url": "https://www.atleticodemadrid.com/jugadores/giuliano-simeone-baldini-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Morten Hjulmand",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/20934/thumb_300x400/23.jpg?1787121899",
+          "url": "https://www.atleticodemadrid.com/jugadores/morten-hjulmand-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Alexander Sørloth",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19592/thumb_300x400/09.jpg?1787122622",
+          "url": "https://www.atleticodemadrid.com/jugadores/alexander-s-rloth-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Ademola Olajade Alade Aylola Lookman",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19605/thumb_300x400/11.jpg?1787122263",
+          "url": "https://www.atleticodemadrid.com/jugadores/ademola-olajade-alade-aylola-lookman-2026-2027",
+          "position": null
+        },
+        {
+          "name": "Jonathan David",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/20961/thumb_300x400/15.jpg?1788345688",
+          "url": "https://www.atleticodemadrid.com/jugadores/jonathan-david-2026-2027-2",
+          "position": null
+        },
+        {
+          "name": "Julián Alvarez",
+          "number": null,
+          "image": "https://img-estaticos.atleticodemadrid.com/system/foto_listados/19593/thumb_300x400/FICHA-WEB.jpg?1787133134",
+          "url": "https://www.atleticodemadrid.com/jugadores/julian-alvarez-2026-2027",
+          "position": null
+        }
+      ]
+    },
+    {
+      "name": "FC Barcelona",
+      "sourceUrl": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": "Hansi Flick",
+      "managerSource": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
+      "players": [
+        {
+          "name": "Joan Garcia",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/76e07caa-8cb7-47bb-8110-f83e5046b65e/01-Joan_Garcia-BLUE.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/110491/joan-garcia",
+          "position": null
+        },
+        {
+          "name": "Wojciech Szczęsny",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/eb96038d-1fc9-4a98-8f40-b81944d057e6/25-Szczesny-RED.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/3543/wojciech-szczesny",
+          "position": null
+        },
+        {
+          "name": "Dominik Livaković",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/08/26/364ac22a-cb07-44fb-8a38-4eb9385e0eb7/Livakovic-blau.png?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/16668/dominik-livakovic",
+          "position": null
+        },
+        {
+          "name": "João Cancelo",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/11/16/94049852-4bdd-4b9a-9a34-cf573241cd8f/2610_FUT_MASC_Web_Fitxes_Jugadors_Banner_16_9_01_Cancelo_B.png?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/5051/joao-pedro-cavaco-cancelo",
+          "position": null
+        },
+        {
+          "name": "Alejandro Balde",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/f8b0225c-2508-431c-baca-b66b97ec6e8e/03-Balde-BLUE.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/68906/alejandro-balde",
+          "position": null
+        },
+        {
+          "name": "Pau Cubarsí",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/11/16/5d0c1cc1-8d9d-4c2e-9755-89b85ea0fb62/2610_FUT_MASC_Web_Fitxes_Jugadors_Banner_16_9_01_Cubars-_B.png?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/129400/pau-cubarsi",
+          "position": null
+        },
+        {
+          "name": "Xavi Espart",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/11/16/890da06f-42cc-493f-8a81-0d47cd1d674c/2610_FUT_MASC_Web_Fitxes_Jugadors_Banner_16_9_01_Xavi_A.png?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/141001/xavi-espart",
+          "position": null
+        },
+        {
+          "name": "Andreas Christensen",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/7b358e10-138f-4526-8cf8-34a26d6797c8/15-Christensen-RED.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/4495/andreas-christensen",
+          "position": null
+        },
+        {
+          "name": "Gerard Martín",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/a37cf202-c22c-416d-87d7-e02cd73e39ad/18-Martin-BLUE.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/111861/gerard-martin",
+          "position": null
+        },
+        {
+          "name": "Jules Kounde",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/a51ceaf6-fd5e-495d-8217-322e7c319888/23-Kounde-RED.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/15552/jules-kounde",
+          "position": null
+        },
+        {
+          "name": "Eric Garcia",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/2c4c3fb0-3e14-472b-b002-cfcecaef4816/24-Eric_Garcia-BLUE.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/24635/eric-garcia",
+          "position": null
+        },
+        {
+          "name": "Brian Fariñas",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/09/03/05fbff19-0b97-49bb-ac8b-92f1c816da51/04-Brian_Farinas-red.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/140515/brian-farinas",
+          "position": null
+        },
+        {
+          "name": "Gavi",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/89503326-d9ec-4232-8505-35dfa9c7b9c5/06-Gavi-BLUE.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/116719/pablo-paez-gavira",
+          "position": null
+        },
+        {
+          "name": "Fermín",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/11/16/a7e81b0f-271f-4863-86b8-29d9325daa19/2610_FUT_MASC_Web_Fitxes_Jugadors_Banner_16_9_01_Fermin_B.png?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/118929/fermin-lopez",
+          "position": null
+        },
+        {
+          "name": "Pedri",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/11/16/0b414602-d6b3-4ef0-b379-55450fe8ddb0/2610_FUT_MASC_Web_Fitxes_Jugadors_Banner_16_9_01_Pedri_A-1-.png?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/70486/pedro-gonzalez-lopez",
+          "position": null
+        },
+        {
+          "name": "Rodrigo",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/08/18/4ad1a791-ce44-4734-bc29-e8cb8c4cf82e/00-Rodri-grana.png?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/16286/rodrigo-hernandez-cascante",
+          "position": null
+        },
+        {
+          "name": "Dani Olmo",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/6649974a-bc02-497d-849d-c8116ab49a1e/20-Olmo-BLUE.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/16677/dani-olmo",
+          "position": null
+        },
+        {
+          "name": "Frenkie De Jong",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/c6f44c49-1532-4041-bf76-0b80d48c2680/21-De_Jong-RED.png?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/16291/frenkie-de-jong",
+          "position": null
+        },
+        {
+          "name": "Marc Bernal",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/e026c314-3284-4509-aae8-aac9f929c8e2/22-Bernal-BLUE.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/141411/marc-bernal",
+          "position": null
+        },
+        {
+          "name": "Gabriel Jesus",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/09/03/20781c6e-5186-47ce-aa0c-f2d90c4d5085/09-Gabriel_Jesus-red.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/19680/gabriel-fernando-de-jesus",
+          "position": null
+        },
+        {
+          "name": "Lamine Yamal",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/323ae443-f58c-4e3d-bad5-e026d3175e81/10-Lamine-BLUE.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/129404/lamine-yamal-nasraoui-ebana",
+          "position": null
+        },
+        {
+          "name": "Raphinha",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/52cf522f-f115-4e64-8b22-6979d3687fae/11-Raphinha-RED.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/24156/raphael-dias-belloli",
+          "position": null
+        },
+        {
+          "name": "Karim Adeyemi",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/24/d7f6ac8e-1dd3-4cd5-9a79-6d2b1c3b21c0/00-Adeyemi-BLUE.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/52163/karim-adeyemi",
+          "position": null
+        },
+        {
+          "name": "Anthony Gordon",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/bec22f26-c399-46d9-9527-b000cfd79617/00-Gordon-RED.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/23747/anthony-gordon",
+          "position": null
+        },
+        {
+          "name": "Roony Bardghji",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/bf80b46d-292c-4dea-b240-e63ad38d17b1/28-Bardghji-BLUE.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/123727/roony-bardghji",
+          "position": null
+        },
+        {
+          "name": "Jesse Bisiwu",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/08/04/63e8788b-a4e5-4d96-9dcb-718e9ef0f9c6/00-Bisiwu-red.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/136745/jesse-bisiwu",
+          "position": null
+        },
+        {
+          "name": "Hamza Abdelkarim",
+          "number": null,
+          "image": "https://www.fcbarcelona.com/photo-resources/2026/09/03/15566d63-53d3-4b35-8077-437adcaa1ed2/29-Hamza-blue.jpg?width=600&height=600",
+          "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/572280/hamza-mohamed-abdelkarim-elsayed-selim",
+          "position": null
+        }
+      ]
+    },
+    {
+      "name": "Real Madrid",
+      "sourceUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": "José Mourinho",
+      "managerSource": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
+      "players": [
+        {
+          "name": "Courtois",
+          "number": "1",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/COURTOIS_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thibaut-courtois",
+          "position": "Portero"
+        },
+        {
+          "name": "Lunin",
+          "number": "13",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/LUNIN_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/andriy-lunin",
+          "position": "Portero"
+        },
+        {
+          "name": "Asencio",
+          "number": "2",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/ASENCIO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/raul-asencio-del-rosario",
+          "position": "Defensa"
+        },
+        {
+          "name": "E. Militão",
+          "number": "3",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/MILITAO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eder-gabriel-militao",
+          "position": "Defensa"
+        },
+        {
+          "name": "Huijsen",
+          "number": "4",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/HUIJSEN_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/dean-huijsen",
+          "position": "Defensa"
+        },
+        {
+          "name": "Trent",
+          "number": "12",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/TRENT_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/trent-alexander-arnold",
+          "position": "Defensa"
+        },
+        {
+          "name": "Konaté",
+          "number": "16",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/KONATE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ibrahima-konate",
+          "position": "Defensa"
+        },
+        {
+          "name": "Cucurella",
+          "number": "17",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/CUCURELLA_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/marc-cucurella-saseta",
+          "position": "Defensa"
+        },
+        {
+          "name": "Á. Carreras",
+          "number": "18",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/CARRERAS_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/alvaro-fernandez-carreras",
+          "position": "Defensa"
+        },
+        {
+          "name": "Rüdiger",
+          "number": "22",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/RUDIGER_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/antonio-rudiger",
+          "position": "Defensa"
+        },
+        {
+          "name": "F. Mendy",
+          "number": "23",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/MENDY_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ferland-mendy",
+          "position": "Defensa"
+        },
+        {
+          "name": "Dumfries",
+          "number": "24",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/DUMFRIES_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/denzel-dumfries",
+          "position": "Defensa"
+        },
+        {
+          "name": "Bellingham",
+          "number": "5",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/BELLINGHAM_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/jude-bellingham",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Camavinga",
+          "number": "6",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/CAMAVINGA_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eduardo-camavinga",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Valverde",
+          "number": "8",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/VALVERDE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/federico-santiago-valverde-dipetta",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Tchouameni",
+          "number": "14",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/TCHOUAMENI_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/aurelien-tchouameni",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Arda Güler",
+          "number": "15",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/GULER_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/arda-guler",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Bernardo",
+          "number": "20",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/BERNARDO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/bernardo-silva",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Thiago",
+          "number": "27",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/THIAGO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thiago-pitarch-pinar",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Vini Jr.",
+          "number": "7",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/VINI_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/vinicius-paixao-de-oliveira-junior",
+          "position": "Delantero"
+        },
+        {
+          "name": "Endrick",
+          "number": "9",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/ENDRICK_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/endrick-felipe-moreira-de-sousa",
+          "position": "Delantero"
+        },
+        {
+          "name": "Mbappé",
+          "number": "10",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/MBAPPE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/kylian-mbappe",
+          "position": "Delantero"
+        },
+        {
+          "name": "Rodrygo",
+          "number": "11",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/RODRYGO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/rodrygo-goes",
+          "position": "Delantero"
+        },
+        {
+          "name": "C. Espí",
+          "number": "19",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/ESPI_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/carlos-espi",
+          "position": "Delantero"
+        },
+        {
+          "name": "Brahim",
+          "number": "21",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/BRAHIM_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/brahim-diaz",
+          "position": "Delantero"
+        },
+        {
+          "name": "Yan Diomande",
+          "number": "25",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/DIOMANDE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/yan-diomande",
+          "position": "Delantero"
+        },
+        {
+          "name": "José Mourinho",
+          "number": null,
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/Mourinho_EQUIPO_CARITA_380x501%20%E2%80%93%201?$Desktop$&fit=wrap&wid=288&hei=384",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/jose-mourinho",
+          "position": null
+        }
+      ]
+    },
+    {
+      "name": "Real Betis",
+      "sourceUrl": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": "Manuel Pellegrini",
+      "managerSource": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
+      "players": [
+        {
+          "name": "Álvaro Valles",
+          "number": "1",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/249845.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/alvaro-249845",
+          "position": "Portero"
+        },
+        {
+          "name": "Diego Conde",
+          "number": "13",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/341322.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/d-conde-341322",
+          "position": "Portero"
+        },
+        {
+          "name": "Manu González",
+          "number": "31",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/3313954.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/m-gonzalez-3313954",
+          "position": "Portero"
+        },
+        {
+          "name": "Héctor Bellerín",
+          "number": "2",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/183545.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/h-bellerin-183545",
+          "position": "Defensa"
+        },
+        {
+          "name": "Diego Llorente",
+          "number": "3",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/115131.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/llorente-115131",
+          "position": "Defensa"
+        },
+        {
+          "name": "Natan",
+          "number": "4",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/856862.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/natan-856862",
+          "position": "Defensa"
+        },
+        {
+          "name": "Marc Bartra",
+          "number": "5",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/40903.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/m-bartra-40903",
+          "position": "Defensa"
+        },
+        {
+          "name": "Fran García",
+          "number": "11",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/326549.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/f-garcia-326549",
+          "position": "Defensa"
+        },
+        {
+          "name": "Ángel Ortiz",
+          "number": "12",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/993467.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/angel-ortiz-993467",
+          "position": "Defensa"
+        },
+        {
+          "name": "Valentín Gómez",
+          "number": "16",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/3140223.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/valentin-gomez-3140223",
+          "position": "Defensa"
+        },
+        {
+          "name": "Junior Firpo",
+          "number": "23",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/250738.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/junior-250738",
+          "position": "Defensa"
+        },
+        {
+          "name": "F. Bernal",
+          "number": "6",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/3159878.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/f-bernal-3159878",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Pablo Fornals",
+          "number": "8",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/186377.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/p-fornals-186377",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Iker Losada",
+          "number": "14",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/824848.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/losada-824848",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Á. Fidalgo",
+          "number": "15",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/283898.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/alvaro-fidalgo-fernandez",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "N. Deossa",
+          "number": "18",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/1029240.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/n-deossa-1029240",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "G. Lo Celso",
+          "number": "20",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/244809.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/g-lo-celso-244809",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Marc Roca",
+          "number": "21",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/170511.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/marc-170511",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Isco",
+          "number": "22",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/44027.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/f-alarcon-44027",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Dani Ceballos",
+          "number": "25",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/204716.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/d-ceballos-204716",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Antony",
+          "number": "7",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/667430.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/antony-667430",
+          "position": "Delantero"
+        },
+        {
+          "name": "Cucho",
+          "number": "9",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/283514.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/juan-camilo-hernandez-suarez",
+          "position": "Delantero"
+        },
+        {
+          "name": "Ez Abde",
+          "number": "10",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/875234.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/a-ezzalzouli-875234",
+          "position": "Delantero"
+        },
+        {
+          "name": "R. Riquelme",
+          "number": "17",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/426986.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/rodrigo-riquelme-426986",
+          "position": "Delantero"
+        },
+        {
+          "name": "Troy Parrott",
+          "number": "19",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/453979.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/t-parrot-453979",
+          "position": "Delantero"
+        },
+        {
+          "name": "Aitor Ruibal",
+          "number": "24",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/311763.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/a-ruibal-311763",
+          "position": "Delantero"
+        },
+        {
+          "name": "J. Morante",
+          "number": "27",
+          "image": "https://cdn-clientes.besoccerapps.com/rbetis/2027/img_players/3452412.jpg?ext=webp",
+          "url": "https://www.realbetisbalompie.es/primer-equipo/jugador/j-morante-3452412",
+          "position": "Delantero"
+        }
+      ]
+    },
+    {
+      "name": "Rayo Vallecano",
+      "sourceUrl": "https://www.rayovallecano.es/jugadores",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": null,
+      "managerSource": null,
+      "players": [
+        {
+          "name": "Cárdenas",
+          "number": "1",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/f142ecec-3b1b-46aa-bee0-3b80bbc3fab7-240.webp",
+          "url": "https://www.rayovallecano.es/jugadores/d-cardenas",
+          "position": null
+        },
+        {
+          "name": "A. Batalla",
+          "number": "13",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/b8341d8b-8418-416d-9af4-3e5bdd5f4110-506.webp",
+          "url": "https://www.rayovallecano.es/jugadores/a-batalla",
+          "position": null
+        },
+        {
+          "name": "Audero",
+          "number": "25",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/24/small-wp/31275778-dad4-4d78-9e3a-e12b598bddf4-642.webp",
+          "url": "https://www.rayovallecano.es/jugadores/emil-audero",
+          "position": null
+        },
+        {
+          "name": "Andrei",
+          "number": "2",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/a8068be6-3b12-4273-ae99-d20541e80894-693.webp",
+          "url": "https://www.rayovallecano.es/jugadores/andrei",
+          "position": null
+        },
+        {
+          "name": "Kumbulla",
+          "number": "3",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/08/18/small-wp/80cda4e6-5512-4817-ae91-d00665e89007-1000.webp",
+          "url": "https://www.rayovallecano.es/jugadores/marash-kumbulla",
+          "position": null
+        },
+        {
+          "name": "Luiz Felipe",
+          "number": "5",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/d368a822-358e-44ee-a12c-b41264796569-7.webp",
+          "url": "https://www.rayovallecano.es/jugadores/luiz-felipe",
+          "position": null
+        },
+        {
+          "name": "Mujaid",
+          "number": "15",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/24/small-wp/cb74517e-3fa6-4290-9a0a-8f5aaa54d1a4-613.webp",
+          "url": "https://www.rayovallecano.es/jugadores/mujaid-sadick",
+          "position": null
+        },
+        {
+          "name": "Pedrosa",
+          "number": "17",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/24/small-wp/4c80207b-557f-46a3-a801-f976f32712d5-102.webp",
+          "url": "https://www.rayovallecano.es/jugadores/adria-giner-pedrosa",
+          "position": null
+        },
+        {
+          "name": "Balliu",
+          "number": "20",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/bbdb2cba-6b99-4361-9c1c-01923b93e032-242.webp",
+          "url": "https://www.rayovallecano.es/jugadores/balliu",
+          "position": null
+        },
+        {
+          "name": "Pelayo",
+          "number": "22",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/80d3fb48-a014-4469-87b1-a1885083a0a8-512.webp",
+          "url": "https://www.rayovallecano.es/jugadores/pelayo",
+          "position": null
+        },
+        {
+          "name": "Lejeune",
+          "number": "24",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/0fabf238-87c5-44df-988d-eb5f83411799-92.webp",
+          "url": "https://www.rayovallecano.es/jugadores/lejeune",
+          "position": null
+        },
+        {
+          "name": "Jozhua V.",
+          "number": "33",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/91ebdf94-c659-4f8e-b9c5-bf065a8df82a-998.webp",
+          "url": "https://www.rayovallecano.es/jugadores/jozhua-v",
+          "position": null
+        },
+        {
+          "name": "Pedro Díaz",
+          "number": "4",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/db091bbe-7f73-4429-9601-c21f50b88f54-887.webp",
+          "url": "https://www.rayovallecano.es/jugadores/pedro-diaz",
+          "position": null
+        },
+        {
+          "name": "Pathé I. Ciss",
+          "number": "6",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/454a9d1a-e4ea-4d6f-af3b-78692643643a-81.webp",
+          "url": "https://www.rayovallecano.es/jugadores/pathe-ciss",
+          "position": null
+        },
+        {
+          "name": "Isi",
+          "number": "7",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/2d0a003d-b283-426f-b26b-f575aebdd412-827.webp",
+          "url": "https://www.rayovallecano.es/jugadores/isi-2",
+          "position": null
+        },
+        {
+          "name": "Unai López",
+          "number": "8",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/5253e87e-88b6-457c-8252-fb296165ddb0-545.webp",
+          "url": "https://www.rayovallecano.es/jugadores/unai-lopez-1",
+          "position": null
+        },
+        {
+          "name": "Tsitaishvili",
+          "number": "14",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/08/18/small-wp/91e67950-4000-4310-9976-d8ce0fa16fa4-393.webp",
+          "url": "https://www.rayovallecano.es/jugadores/giorgi-tsitaishvili",
+          "position": null
+        },
+        {
+          "name": "Álvaro",
+          "number": "18",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/f1157b9c-cb6f-498f-82cb-674977808b8a-585.webp",
+          "url": "https://www.rayovallecano.es/jugadores/alvaro",
+          "position": null
+        },
+        {
+          "name": "Óscar V.",
+          "number": "23",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/79d12e68-a042-406a-ad1d-fec202ae1553-521.webp",
+          "url": "https://www.rayovallecano.es/jugadores/oscar-valentin-martin-luengo",
+          "position": null
+        },
+        {
+          "name": "G.Bouare",
+          "number": "36",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/24/small-wp/613ea79a-1256-494a-9ac8-e5db3ab891e6-844.webp",
+          "url": "https://www.rayovallecano.es/jugadores/gnangoro-bouare",
+          "position": null
+        },
+        {
+          "name": "Alemão",
+          "number": "9",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/3b2d07f0-d0aa-427d-be8f-5fb406dded93-643.webp",
+          "url": "https://www.rayovallecano.es/jugadores/alemao",
+          "position": null
+        },
+        {
+          "name": "Camello",
+          "number": "10",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/910354f0-68a8-4276-b1fd-1e83afe03dee-353.webp",
+          "url": "https://www.rayovallecano.es/jugadores/camello",
+          "position": null
+        },
+        {
+          "name": "Nteka",
+          "number": "11",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/b3e365f6-3839-40fa-93ad-8dea7522e95c-980.webp",
+          "url": "https://www.rayovallecano.es/jugadores/nteka",
+          "position": null
+        },
+        {
+          "name": "De Frutos",
+          "number": "19",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/454e8435-7c43-4c7c-913a-9c8b8b5cbead-462.webp",
+          "url": "https://www.rayovallecano.es/jugadores/de-frutos",
+          "position": null
+        },
+        {
+          "name": "Fran Pérez",
+          "number": "21",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/09/small-wp/5f7f3252-085a-4299-945f-8c0a549c49ff-699.webp",
+          "url": "https://www.rayovallecano.es/jugadores/fran-perez",
+          "position": null
+        },
+        {
+          "name": "Rayane",
+          "number": "37",
+          "image": "https://statics-maker.llt-services.com/ray/images/2026/09/24/small-wp/6f7476da-f4e4-4e66-b15d-e02b887a6462-282.webp",
+          "url": "https://www.rayovallecano.es/jugadores/rayane-belaid",
+          "position": null
+        }
+      ]
+    },
+    {
+      "name": "RC Celta",
+      "sourceUrl": "https://rccelta.es/equipos/primer-equipo/",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": null,
+      "managerSource": null,
+      "players": [
+        {
+          "name": "altay bayindir",
+          "number": "1",
+          "image": "https://rccelta.es/app/uploads/2026/08/Altay-Bayindir.png",
+          "url": "https://rccelta.es/jugadores/altay-bayindir/",
+          "position": "Portero"
+        },
+        {
+          "name": "andrei radu",
+          "number": "13",
+          "image": "https://rccelta.es/app/uploads/2025/06/Andrei-Radu.png",
+          "url": "https://rccelta.es/jugadores/andrei-radu/",
+          "position": "Portero"
+        },
+        {
+          "name": "ivan villar",
+          "number": "25",
+          "image": "https://rccelta.es/app/uploads/2022/08/Iva%CC%81n-Villar.png",
+          "url": "https://rccelta.es/jugadores/ivan-villar/",
+          "position": "Portero"
+        },
+        {
+          "name": "carl starfelt",
+          "number": "2",
+          "image": "https://rccelta.es/app/uploads/2023/09/Carl-Starfelt-1.png",
+          "url": "https://rccelta.es/jugadores/carl-starfelt/",
+          "position": "Defensa"
+        },
+        {
+          "name": "marcos alonso",
+          "number": "3",
+          "image": "https://rccelta.es/app/uploads/2024/08/Marcos-Alonso.png",
+          "url": "https://rccelta.es/jugadores/marcos-alonso/",
+          "position": "Defensa"
+        },
+        {
+          "name": "abdoulaye faye",
+          "number": "4",
+          "image": "https://rccelta.es/app/uploads/2026/08/FAYE.png",
+          "url": "https://rccelta.es/jugadores/abdoulaye-faye/",
+          "position": "Defensa"
+        },
+        {
+          "name": "sergio carreira",
+          "number": "5",
+          "image": "https://rccelta.es/app/uploads/2023/08/Sergio-Carreira.png",
+          "url": "https://rccelta.es/jugadores/sergio-carreira/",
+          "position": "Defensa"
+        },
+        {
+          "name": "alvaro nunez",
+          "number": "15",
+          "image": "https://rccelta.es/app/uploads/2026/02/A%CC%81lvaro-Nu%CC%81n%CC%83ez.png",
+          "url": "https://rccelta.es/jugadores/alvaro-nunez/",
+          "position": "Defensa"
+        },
+        {
+          "name": "javi rueda",
+          "number": "17",
+          "image": "https://rccelta.es/app/uploads/2023/09/Javi-Rueda-1.png",
+          "url": "https://rccelta.es/jugadores/javi-rueda/",
+          "position": "Defensa"
+        },
+        {
+          "name": "yoel lago",
+          "number": "18",
+          "image": "https://rccelta.es/app/uploads/2020/11/Yoel-Lago-3.png",
+          "url": "https://rccelta.es/jugadores/yoel-lago/",
+          "position": "Defensa"
+        },
+        {
+          "name": "javi rodriguez",
+          "number": "20",
+          "image": "https://rccelta.es/app/uploads/2023/01/Javi-Rodri%CC%81guez-3.png",
+          "url": "https://rccelta.es/jugadores/javi-rodriguez/",
+          "position": "Defensa"
+        },
+        {
+          "name": "sebastian caceres",
+          "number": "21",
+          "image": "https://rccelta.es/app/uploads/2026/09/Sebastia%CC%81n-Ca%CC%81ceres-1.png",
+          "url": "https://rccelta.es/jugadores/sebastian-caceres/",
+          "position": "Defensa"
+        },
+        {
+          "name": "javi galan",
+          "number": "22",
+          "image": "https://rccelta.es/app/uploads/2022/08/Javi-Gala%CC%81n.png",
+          "url": "https://rccelta.es/jugadores/javi-galan/",
+          "position": "Defensa"
+        },
+        {
+          "name": "ilaix moriba",
+          "number": "6",
+          "image": "https://rccelta.es/app/uploads/2024/08/Ilaix-Moriba.png",
+          "url": "https://rccelta.es/jugadores/ilaix-moriba/",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "miguel roman",
+          "number": "8",
+          "image": "https://rccelta.es/app/uploads/2023/09/Miguel-Roman.png",
+          "url": "https://rccelta.es/jugadores/miguel-roman/",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "aleix febas",
+          "number": "14",
+          "image": "https://rccelta.es/app/uploads/2026/06/Aleix-Febas.png",
+          "url": "https://rccelta.es/jugadores/aleix-febas/",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "borja iglesias",
+          "number": "7",
+          "image": "https://rccelta.es/app/uploads/2024/07/Borja-Iglesias.png",
+          "url": "https://rccelta.es/jugadores/borja-iglesias/",
+          "position": "Delantero"
+        },
+        {
+          "name": "ferran jutgla",
+          "number": "9",
+          "image": "https://rccelta.es/app/uploads/2025/06/Ferran-Jutgla.png",
+          "url": "https://rccelta.es/jugadores/ferran-jutgla/",
+          "position": "Delantero"
+        },
+        {
+          "name": "iago aspas",
+          "number": "10",
+          "image": "https://rccelta.es/app/uploads/2020/05/Iago-Aspas.png",
+          "url": "https://rccelta.es/jugadores/iago-aspas/",
+          "position": "Delantero"
+        },
+        {
+          "name": "pablo duran",
+          "number": "11",
+          "image": "https://rccelta.es/app/uploads/2022/09/Pablo-Dura%CC%81n-1.png",
+          "url": "https://rccelta.es/jugadores/pablo-duran/",
+          "position": "Delantero"
+        },
+        {
+          "name": "hugo gonzalez",
+          "number": "16",
+          "image": "https://rccelta.es/app/uploads/2025/02/hugo.png",
+          "url": "https://rccelta.es/jugadores/hugo-gonzalez/",
+          "position": "Delantero"
+        },
+        {
+          "name": "williot swedberg",
+          "number": "19",
+          "image": "https://rccelta.es/app/uploads/2022/08/Williot.png",
+          "url": "https://rccelta.es/jugadores/williot-swedberg/",
+          "position": "Delantero"
+        },
+        {
+          "name": "hugo alvarez",
+          "number": "23",
+          "image": "https://rccelta.es/app/uploads/2020/11/Hugo-A%CC%81lvarez.png",
+          "url": "https://rccelta.es/jugadores/hugo-alvarez/",
+          "position": "Delantero"
+        },
+        {
+          "name": "couhaib driouech",
+          "number": "24",
+          "image": "https://rccelta.es/app/uploads/2026/08/Couhaib-Driouech-1.png",
+          "url": "https://rccelta.es/jugadores/couhaib-driouech/",
+          "position": "Delantero"
+        }
+      ]
+    },
+    {
+      "name": "RCD Espanyol",
+      "sourceUrl": "https://www.rcdespanyol.com/es/equipos/rcd-espanyol/1",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "official-page-no-roster-extracted",
+      "manager": null,
+      "managerSource": null,
+      "players": []
+    },
+    {
+      "name": "RCD Mallorca",
+      "sourceUrl": "https://www.rcdmallorca.es/jugadores",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": null,
+      "managerSource": null,
+      "players": [
+        {
+          "name": "Arnau Tenas",
+          "number": "1",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/c0e033f9-963c-4b1e-98b1-58af17477546-167.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/arnau-tenas-urena",
+          "position": null
+        },
+        {
+          "name": "Lucas Bergström",
+          "number": "13",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/c1e52399-876d-41c2-b815-f4f4d811efdd-911.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/bergstrom",
+          "position": null
+        },
+        {
+          "name": "'Pichu' Cuéllar",
+          "number": "25",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/7903b468-c2ea-4e27-bc71-db9c1388024a-249.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/pichu",
+          "position": null
+        },
+        {
+          "name": "Toni Lato",
+          "number": "3",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/0c06ed94-41e3-419c-aba8-6b5fa81c029c-253.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/lato",
+          "position": null
+        },
+        {
+          "name": "David López",
+          "number": "4",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/3e10acf5-6f8d-4c6d-9de2-f5070b3752ee-960.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/david-lopez",
+          "position": null
+        },
+        {
+          "name": "Alberto Moreno",
+          "number": "5",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/09/02/small-wp/eb50fc13-e813-4dfb-be4a-04e7d5b1f1cc-5.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/alberto-moreno-perez",
+          "position": null
+        },
+        {
+          "name": "John Chetauya Donald",
+          "number": "15",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/31/small-wp/8b18b3d6-39b5-467d-b6bc-10d3916a43b3-367.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/john-chetauya-donald",
+          "position": null
+        },
+        {
+          "name": "Arnau Puigmal",
+          "number": "17",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/2d0a79d0-9519-4e6d-b825-3057cfc60dd5-328.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/arnau-puigmal-martinez",
+          "position": null
+        },
+        {
+          "name": "Antonio Raíllo",
+          "number": "21",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/f560d4e0-16c5-46c4-aca5-f3cbd05f181f-601.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/raillo",
+          "position": null
+        },
+        {
+          "name": "Aboubaka Soumahoro",
+          "number": "22",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/3c3fa993-5fc3-42a2-87b8-0ea2927c7add-815.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/aboubaka-soumahoro",
+          "position": null
+        },
+        {
+          "name": "Martin Valjent",
+          "number": "24",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/6db77f83-d062-44fc-9ec2-6bf8055e899b-468.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/valjent",
+          "position": null
+        },
+        {
+          "name": "Guillermo Fernández",
+          "number": "2",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/09/02/small-wp/9947c4cc-330d-4d42-8662-631d8d53032b-888.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/guillermo-fernandez-casino",
+          "position": null
+        },
+        {
+          "name": "Antonio Sánchez",
+          "number": "6",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/9f976d9b-93a2-46b2-aec2-53c029c2bbb3-448.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/antonio-sanchez",
+          "position": null
+        },
+        {
+          "name": "Alex Sala",
+          "number": "7",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/f2e8b32f-7efa-4a60-ba7c-0362e138a36e-862.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/alex-sala-herrero",
+          "position": null
+        },
+        {
+          "name": "Manu Morlanes",
+          "number": "8",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/8eb5efe4-4e30-406e-9f45-f8232db44c94-952.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/morlanes",
+          "position": null
+        },
+        {
+          "name": "Sergi Darder",
+          "number": "10",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/0d9b0562-dc4d-4564-b03f-923308b06789-112.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/darder",
+          "position": null
+        },
+        {
+          "name": "Pablo Torre",
+          "number": "20",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/dfb2090b-0c28-497a-af8d-167f34af7f07-558.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/torre",
+          "position": null
+        },
+        {
+          "name": "Jan Salas",
+          "number": "28",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/f88d58f5-9247-4dbd-941b-6d3cf87d70c5-333.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/jan",
+          "position": null
+        },
+        {
+          "name": "Abdón Prats",
+          "number": "9",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/6865fa75-b778-45f0-bb10-417bfdc02606-40.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/abdon-prats",
+          "position": null
+        },
+        {
+          "name": "Zito Luvumbo",
+          "number": "11",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/d95854af-cd34-4d8e-8ec8-0ed4e0ef3ca2-682.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/zito-luvumbo",
+          "position": null
+        },
+        {
+          "name": "Dani Luna",
+          "number": "14",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/827e770b-0989-47d2-9919-dcc6d4adc8a8-233.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/luna",
+          "position": null
+        },
+        {
+          "name": "Adam Buksa",
+          "number": "16",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/09/16/small-wp/8fea4d36-fe70-482d-938d-6a527698fedc-357.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/adam-buksa",
+          "position": null
+        },
+        {
+          "name": "Adrián Fuentes",
+          "number": "18",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/4b03b6d7-ed0f-4ac0-be10-e38a33c1cfb5-931.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/adrian-fuentes",
+          "position": null
+        },
+        {
+          "name": "Josep Cerdà",
+          "number": "19",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/2345f7a5-cb6b-4beb-802e-1da63844a8fd-172.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/josep-cerda-amengual",
+          "position": null
+        },
+        {
+          "name": "Antoniu Roca",
+          "number": "23",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/2e97c2fb-01c7-4382-a8b7-dfbef232ce45-919.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/antoniu-roca-vives",
+          "position": null
+        },
+        {
+          "name": "Justin Kalumba",
+          "number": "30",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/08/14/small-wp/fe90532d-c8c3-4323-8731-f7ba10584253-638.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/justin-kalumba",
+          "position": null
+        },
+        {
+          "name": "Adrián Liso",
+          "number": "33",
+          "image": "https://statics-maker.llt-services.com/mll/images/2026/09/16/small-wp/281c942f-031a-4774-8856-c98ef23e874c-930.webp",
+          "url": "https://www.rcdmallorca.es/jugadores/adrian-liso-lahoz",
+          "position": null
+        }
+      ]
+    },
+    {
+      "name": "Real Sociedad",
+      "sourceUrl": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": "Pellegrino Matarazzo",
+      "managerSource": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
+      "players": [
+        {
+          "name": "Alejandro Remiro Gargallo",
+          "number": "1",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_0_alex-remiro.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/alejandro-remiro-gargallo",
+          "position": "Portero"
+        },
+        {
+          "name": "Unai Marrero Larrañaga",
+          "number": "13",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_4_unai-marrero.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/unai-marrero-larranaga",
+          "position": "Portero"
+        },
+        {
+          "name": "Jon Mikel Aramburu",
+          "number": "2",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/jon-mikel-aramburu.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/jon-mikel-aramburu",
+          "position": "Defensa"
+        },
+        {
+          "name": "Aihen Muñoz",
+          "number": "3",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/ahien-mu%C3%B1oz.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/aihen-munoz-capellan",
+          "position": "Defensa"
+        },
+        {
+          "name": "Igor Zubeldia Elorza",
+          "number": "5",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_5_igor-zubeldia.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/igor-zubeldia",
+          "position": "Defensa"
+        },
+        {
+          "name": "Jon Martín",
+          "number": "6",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_0_jon-martin.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/jon-martin",
+          "position": "Defensa"
+        },
+        {
+          "name": "Jon Pacheco Dozagarat",
+          "number": "16",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_6_jon-pacheco.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/jon-pacheco-dozagarat",
+          "position": "Defensa"
+        },
+        {
+          "name": "Sergio Gómez Martín",
+          "number": "17",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/sergio-gomez.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/sergio-gomez-martin",
+          "position": "Defensa"
+        },
+        {
+          "name": "Mamadou Sarr",
+          "number": "19",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/sarrrr.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/mamadou-sarr",
+          "position": "Defensa"
+        },
+        {
+          "name": "Álvaro Odriozola Arzallus",
+          "number": "20",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_0_alvaro-odriozola.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/alvaro-odriozola",
+          "position": "Defensa"
+        },
+        {
+          "name": "Héctor Fort García",
+          "number": "22",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/forrrrrt.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/hector-fort-garcia",
+          "position": "Defensa"
+        },
+        {
+          "name": "Jon Gorrotxategi",
+          "number": "4",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_5_jon-gorrotxategi.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/jon-gorrotxategi-etxaniz",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Beñat Turrientes Imaz",
+          "number": "8",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_3_be%C3%B1at-turrientes.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/benat-turrientes-imaz",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Pablo Marín",
+          "number": "15",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_1_pablo-marin.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/pablo-marin-tejada",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Carlos Soler",
+          "number": "18",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/carlos-soler.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/carlos-soler-1",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Yangel Herrera",
+          "number": "21",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/yangel-herrera.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/yangel-herrera",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Arsen Zakharyan",
+          "number": "23",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_0_arsen-zakharyan.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/arsen-zakharyan",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Luka Sučić",
+          "number": "24",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_0_sucic.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/luca-sucic",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Ander Barrenetxea Muguruza",
+          "number": "7",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_5_ander-barrenetxea.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/ander-barrenetxea-muguruza",
+          "position": "Delantero"
+        },
+        {
+          "name": "Mikel Oyarzabal Ugarte",
+          "number": "10",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/mikel.oyarzabal.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/mikel-oyarzabal-ugarte",
+          "position": "Delantero"
+        },
+        {
+          "name": "Takefusa Kubo",
+          "number": "14",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_3_take-kubo.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/takefusa-kubo",
+          "position": "Delantero"
+        },
+        {
+          "name": "Orri Óskarsson",
+          "number": "9",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/orri-oskarsson.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/orri-oskarsson",
+          "position": "Delantero"
+        },
+        {
+          "name": "Gonçalo Guedes",
+          "number": "11",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/guedes.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/goncalo-guedes",
+          "position": "Delantero"
+        },
+        {
+          "name": "Job Nguono Ochieng",
+          "number": "12",
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_3_job-ochieng.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/job-nguono-ochieng",
+          "position": "Delantero"
+        },
+        {
+          "name": "Pellegrino Matarazzo",
+          "number": null,
+          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/matarazzo-copia250.png",
+          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/pellegrino-matarazzo",
+          "position": null
+        }
+      ]
+    },
+    {
+      "name": "Sevilla FC",
+      "sourceUrl": "https://sevillafc.es/es/equipos/primer-equipo",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": "Luis García",
+      "managerSource": "https://sevillafc.es/es/equipos/primer-equipo",
+      "players": [
+        {
+          "name": "Odysseas",
+          "number": "1",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19731c/VLAHODIMOS.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/o-vlachodimos",
+          "position": "Portero"
+        },
+        {
+          "name": "Fran González",
+          "number": "13",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197346/FRAN.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/fran-gonzalez",
+          "position": "Portero"
+        },
+        {
+          "name": "Rafa Romero",
+          "number": "33",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19736d/RAFA_ROMERO.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/rafael-romero",
+          "position": "Portero"
+        },
+        {
+          "name": "Iglesias",
+          "number": "2",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197398/JUAN_IGLESIAS.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/juan-iglesias",
+          "position": "Defensa"
+        },
+        {
+          "name": "Julio Díaz",
+          "number": "3",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1973bb/JULIO_DIAZ.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/julio-diaz",
+          "position": "Defensa"
+        },
+        {
+          "name": "Kike Salas",
+          "number": "4",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1973de/KIKE_SALAS.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/kike-salas",
+          "position": "Defensa"
+        },
+        {
+          "name": "A. CASTRÍN",
+          "number": "5",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/08/14/6a7ecca3/Castrin.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/andres-castrin",
+          "position": "Defensa"
+        },
+        {
+          "name": "Sangante",
+          "number": "12",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19743e/SANGANTE.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/a-sangante",
+          "position": "Defensa"
+        },
+        {
+          "name": "Fábio Cardoso",
+          "number": "15",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19746e/CARDOSO.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/fabio-cardoso",
+          "position": "Defensa"
+        },
+        {
+          "name": "Suazo",
+          "number": "17",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19748e/SUAZO.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/g-suazo",
+          "position": "Defensa"
+        },
+        {
+          "name": "Carmona",
+          "number": "22",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1974ac/CARMONA.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/jose-angel-carmona",
+          "position": "Defensa"
+        },
+        {
+          "name": "Marcao",
+          "number": "23",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1974f0/MARCAO.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/marcao",
+          "position": "Defensa"
+        },
+        {
+          "name": "Agoumé",
+          "number": "6",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197511/AGOUME.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/l-agoume",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Kochorashvili",
+          "number": "8",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197532/KOCHORASHVILI.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/g-kochorashvili",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Vargas",
+          "number": "11",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19754f/VARGAS.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/r-vargas",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Manu Bueno",
+          "number": "14",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197574/MANU_BUENO.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/manu-bueno",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Guridi",
+          "number": "18",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19758c/GURIDI.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/jon-guridi",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Fofana",
+          "number": "24",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1975ac/FOFANA.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/y-fofana",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Alfon",
+          "number": "7",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1975c0/ALFON.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/alfon-gonzalez",
+          "position": "Delantero"
+        },
+        {
+          "name": "Robbie Ure",
+          "number": "9",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1975df/ROBBIE_URE.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/r-ure",
+          "position": "Delantero"
+        },
+        {
+          "name": "Peque",
+          "number": "10",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197652/PEQUE.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/peque-fernandez",
+          "position": "Delantero"
+        },
+        {
+          "name": "Isaac",
+          "number": "16",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197677/ISAAC.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/isaac-romero",
+          "position": "Delantero"
+        },
+        {
+          "name": "Stassin",
+          "number": "19",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19769f/STASSIN.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/l-stassin",
+          "position": "Delantero"
+        },
+        {
+          "name": "Félix",
+          "number": "20",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1976ba/FELIX.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/felix-correia",
+          "position": "Delantero"
+        },
+        {
+          "name": "Ejuke",
+          "number": "21",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1976db/EJUKE.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/c-ejuke",
+          "position": "Delantero"
+        },
+        {
+          "name": "M.Sierra",
+          "number": "30",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1976f4/MIGUEL_SIERRA.png?webp&q=70&size=-x640",
+          "url": "https://sevillafc.es/equipos/jugadores/miguel-angel",
+          "position": "Delantero"
+        }
+      ]
+    },
+    {
+      "name": "Valencia CF",
+      "sourceUrl": "https://www.valenciacf.com/plantilla-primer-equipo",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": null,
+      "managerSource": null,
+      "players": [
+        {
+          "name": "Stole Dimitrievski",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/dimitrievskiweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/stole-dimitrievski",
+          "position": "Portero"
+        },
+        {
+          "name": "Kayne van Oevelen",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/10/kaynevanoevelen_web_Retrato.png",
+          "url": "https://www.valenciacf.com/kayne-van-oevelen",
+          "position": "Portero"
+        },
+        {
+          "name": "José Manuel Arias Copete",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/copeteweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/jose-manuel-arias-copete",
+          "position": "Defensa"
+        },
+        {
+          "name": "Diakhaby Guinea",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/diakhabyweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/mouctar-diakhaby",
+          "position": "Defensa"
+        },
+        {
+          "name": "Justin de Haas",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/justindehaasweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/justin-de-haas",
+          "position": "Defensa"
+        },
+        {
+          "name": "Foulquier Guadeloupe",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/foulquierweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/dimitri-foulquier",
+          "position": "Defensa"
+        },
+        {
+          "name": "Arnau Martínez",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/9/arnau_web_Retrato.png",
+          "url": "https://www.valenciacf.com/arnau-martinez",
+          "position": "Defensa"
+        },
+        {
+          "name": "Pablo Maffeo",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/maffeo_Retrato.png",
+          "url": "https://www.valenciacf.com/pablo-maffeo",
+          "position": "Defensa"
+        },
+        {
+          "name": "Guido Rodríguez",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/guidoweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/guido-rodriguez",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Harvey Elliott",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/9/harvey_web_Retrato.png",
+          "url": "https://www.valenciacf.com/harvey-elliott",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Dieng Mali",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/alioudiengweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/aliou-dieng",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "José Luis García Vayá",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/pepeluweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/jose-luis-garcia-vaya",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Ugrinic Switzerland",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/ugrinicweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/filip-ugrinic",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Sato Japan",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/ryunosukesatoweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/ryunosuke-sato",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Sadiq Nigeria",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/sadiqweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/umar-sadiq",
+          "position": "Delantero"
+        },
+        {
+          "name": "Arnaut Danjuma",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/danjumaweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/arnaut-danjuma",
+          "position": "Delantero"
+        },
+        {
+          "name": "Hugo Duro",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/hugoduroweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/hugo-duro",
+          "position": "Delantero"
+        },
+        {
+          "name": "Luis Rioja",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/riojaweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/luis-rioja",
+          "position": "Delantero"
+        },
+        {
+          "name": "Dani Raba",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/8/danirabaweb26_27_Retrato.png",
+          "url": "https://www.valenciacf.com/dani-raba",
+          "position": "Delantero"
+        },
+        {
+          "name": "Sergi Canós",
+          "number": null,
+          "image": "https://www.valenciacf.com/public/Image/2026/10/1792499040sergicanos_web_Retrato.png",
+          "url": "https://www.valenciacf.com/sergi-canos5",
+          "position": "Delantero"
+        }
+      ]
+    },
+    {
+      "name": "Villarreal CF",
+      "sourceUrl": "https://villarrealcf.es/primer-equipo/",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": null,
+      "managerSource": null,
+      "players": [
+        {
+          "name": "JÚNIOR R.",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2024/08/1-JUNIOR-R.png",
+          "url": "https://villarrealcf.es/player/junior-r/",
+          "position": null
+        },
+        {
+          "name": "COSTA",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2024/08/2-COSTA-2.png",
+          "url": "https://villarrealcf.es/player/logan-costa/",
+          "position": null
+        },
+        {
+          "name": "FREEMAN",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2026/02/3-FREEMAN-1.png",
+          "url": "https://villarrealcf.es/player/freeman/",
+          "position": null
+        },
+        {
+          "name": "A. DIATTA",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2021/09/5-A.-DIATTA.png",
+          "url": "https://villarrealcf.es/player/a-diatta/",
+          "position": null
+        },
+        {
+          "name": "PAU NAVARRO",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2024/10/6-PAU-NAVARRO.png",
+          "url": "https://villarrealcf.es/player/pau-navarro-primer-equipo/",
+          "position": null
+        },
+        {
+          "name": "GERARD",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2022/01/7-GERARD-1.png",
+          "url": "https://villarrealcf.es/player/gerard/",
+          "position": null
+        },
+        {
+          "name": "FOYTH",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2022/01/8-FOYTH-1.png",
+          "url": "https://villarrealcf.es/player/juan-foyth/",
+          "position": null
+        },
+        {
+          "name": "MIKAUTADZE",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2025/09/9-MIKAUTADZE-1.png",
+          "url": "https://villarrealcf.es/player/mikautadze/",
+          "position": null
+        },
+        {
+          "name": "A. MOLEIRO",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2025/07/10-A.-MOLEIRO.png",
+          "url": "https://villarrealcf.es/player/moleiro/",
+          "position": null
+        },
+        {
+          "name": "I. AKHOMACH",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2023/08/11-I.-AKOHMACH.png",
+          "url": "https://villarrealcf.es/player/i-akhomach/",
+          "position": null
+        },
+        {
+          "name": "RENATO VEIGA",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2025/08/12-RENATO-VEIGA.png",
+          "url": "https://villarrealcf.es/player/renato-veiga/",
+          "position": null
+        },
+        {
+          "name": "RUBÉN GÓMEZ",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2021/09/13-RUBEN-GOMEZ.png",
+          "url": "https://villarrealcf.es/player/ruben-gomez/",
+          "position": null
+        },
+        {
+          "name": "SANTI C.V.",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2025/05/14-SANTI-C.V.png",
+          "url": "https://villarrealcf.es/player/santi-c-v/",
+          "position": null
+        },
+        {
+          "name": "MOURIÑO",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2025/08/15-MOURINO.png",
+          "url": "https://villarrealcf.es/player/mourino/",
+          "position": null
+        },
+        {
+          "name": "MACIÁ",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2025/09/16-MACIA.png",
+          "url": "https://villarrealcf.es/player/macia/",
+          "position": null
+        },
+        {
+          "name": "BUCHANAN",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2025/02/17-BUCHANAN-1.png",
+          "url": "https://villarrealcf.es/player/buchanan/",
+          "position": null
+        },
+        {
+          "name": "GUEYE",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2024/07/18-GUEYE.png",
+          "url": "https://villarrealcf.es/player/pape-gueye/",
+          "position": null
+        },
+        {
+          "name": "PEPE",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2024/08/19-PEPE-2.png",
+          "url": "https://villarrealcf.es/player/nicolas-pepe/",
+          "position": null
+        },
+        {
+          "name": "C. ROMERO",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2026/07/20-C.-ROMERO.png",
+          "url": "https://villarrealcf.es/player/c-romero/",
+          "position": null
+        },
+        {
+          "name": "OLUWASEYI",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2025/09/21-OLUWASEYI-1.png",
+          "url": "https://villarrealcf.es/player/tani-oluwaseyi/",
+          "position": null
+        },
+        {
+          "name": "AYOZE",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2024/08/22-AYOZE-1.png",
+          "url": "https://villarrealcf.es/player/ayoze/",
+          "position": null
+        },
+        {
+          "name": "S. CARDONA",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2024/07/23-CARDONA-2.png",
+          "url": "https://villarrealcf.es/player/sergi-cardona/",
+          "position": null
+        },
+        {
+          "name": "SALIBA",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2026/08/24-SALIBA.png",
+          "url": "https://villarrealcf.es/player/saliba/",
+          "position": null
+        },
+        {
+          "name": "GULÁCSI",
+          "number": null,
+          "image": "https://panel.villarrealcf.es/wp-content/uploads/2026/08/25-GULACSI.png",
+          "url": "https://villarrealcf.es/player/gulacsi/",
+          "position": null
+        }
+      ]
+    },
+    {
+      "name": "Getafe CF",
+      "sourceUrl": "https://www.getafecf.com/plantilla",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": null,
+      "managerSource": null,
+      "players": [
+        {
+          "name": "Letáček",
+          "number": "1",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/7b2dc75a-e560-4a3a-9e94-7f7e19529fb1-32.webp",
+          "url": "https://www.getafecf.com/jugadores/letacek",
+          "position": null
+        },
+        {
+          "name": "David Soria",
+          "number": "13",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/2550752e-fed5-4423-b8c8-8eabde23b348-756.webp",
+          "url": "https://www.getafecf.com/jugadores/david-soria",
+          "position": null
+        },
+        {
+          "name": "Djene",
+          "number": "2",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/f6779f6a-7b07-4334-87b6-047fc5c20872-154.webp",
+          "url": "https://www.getafecf.com/jugadores/djene",
+          "position": null
+        },
+        {
+          "name": "Davinchi",
+          "number": "3",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/5605392d-9643-4405-aeb0-3e885a736fbe-952.webp",
+          "url": "https://www.getafecf.com/jugadores/davinchi",
+          "position": null
+        },
+        {
+          "name": "Sazonov",
+          "number": "4",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/08/04/small-wp/c0e7711d-412e-4fd6-958d-58d32f1050a1-126.webp",
+          "url": "https://www.getafecf.com/jugadores/saba-andreyevich-sazonov",
+          "position": null
+        },
+        {
+          "name": "Abdel Abqar",
+          "number": "5",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/fc0bbfd6-c8b8-4fc5-bd4f-c21d22fa7604-202.webp",
+          "url": "https://www.getafecf.com/jugadores/abdel-abqar",
+          "position": null
+        },
+        {
+          "name": "Carvajal",
+          "number": "14",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/10/13/small-wp/c8f4f63f-2a83-4ad9-bde0-1d9618f1503c-26.webp",
+          "url": "https://www.getafecf.com/jugadores/daniel-carvajal-ramos",
+          "position": null
+        },
+        {
+          "name": "Boselli",
+          "number": "15",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/67cd37a3-ef60-49e6-a441-5d55b84a4222-856.webp",
+          "url": "https://www.getafecf.com/jugadores/juan-sebastian-boselli-graf",
+          "position": null
+        },
+        {
+          "name": "Kiko F.",
+          "number": "17",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/89bc8eb5-bdcb-4be5-9963-8c45fa6e36cc-573.webp",
+          "url": "https://www.getafecf.com/jugadores/kiko-f",
+          "position": null
+        },
+        {
+          "name": "Andrés García",
+          "number": "21",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/31/small-wp/5a609830-5bcd-47a6-be76-1d059c468bb8-87.webp",
+          "url": "https://www.getafecf.com/jugadores/andres-garcia-robledo",
+          "position": null
+        },
+        {
+          "name": "Mojica",
+          "number": "22",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/08/14/small-wp/f0dc6919-664f-453b-995c-40266bc9af11-878.webp",
+          "url": "https://www.getafecf.com/jugadores/johan-andres-mojica-palacio",
+          "position": null
+        },
+        {
+          "name": "Zaid Romero",
+          "number": "24",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/6578c3ec-d18d-4b20-9477-012404c99c66-324.webp",
+          "url": "https://www.getafecf.com/jugadores/zaid-romero",
+          "position": null
+        },
+        {
+          "name": "J. Ives Valou",
+          "number": "26",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/93bc2eb2-fd67-4c41-b875-30e63f0d938f-570.webp",
+          "url": "https://www.getafecf.com/jugadores/jean-ives-valou",
+          "position": null
+        },
+        {
+          "name": "Mario Martín",
+          "number": "6",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/03031377-9bc7-4441-9688-844bb6d67b02-857.webp",
+          "url": "https://www.getafecf.com/jugadores/mario-martin-rielves",
+          "position": null
+        },
+        {
+          "name": "Gudelj",
+          "number": "8",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/08/30/small-wp/1ab36802-b971-47f4-b1d4-2adf1fecbf43-900.webp",
+          "url": "https://www.getafecf.com/jugadores/nemanja-gudelj",
+          "position": null
+        },
+        {
+          "name": "R. Terrats",
+          "number": "11",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/ed91af2a-17ef-467f-9fef-b8e8cbedc243-67.webp",
+          "url": "https://www.getafecf.com/jugadores/ramon-terrats",
+          "position": null
+        },
+        {
+          "name": "Francho",
+          "number": "16",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/08/19/small-wp/bf1f0bf0-33ec-465d-85b8-691c8d962f30-954.webp",
+          "url": "https://www.getafecf.com/jugadores/francho-serrano",
+          "position": null
+        },
+        {
+          "name": "Uche",
+          "number": "18",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/939e8aff-34fd-41f0-8ef2-8e32f66f7b7c-992.webp",
+          "url": "https://www.getafecf.com/jugadores/uche",
+          "position": null
+        },
+        {
+          "name": "Mangala",
+          "number": "23",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/08/07/small-wp/809c1799-0090-430b-ab89-60d17cec786e-608.webp",
+          "url": "https://www.getafecf.com/jugadores/orel-mangala",
+          "position": null
+        },
+        {
+          "name": "Juanmi",
+          "number": "7",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/36ed3375-f288-4225-b11a-214c55a56b4b-841.webp",
+          "url": "https://www.getafecf.com/jugadores/juanmi",
+          "position": null
+        },
+        {
+          "name": "B. Mayoral",
+          "number": "9",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/7783d77e-e0e6-47b2-9273-d975983f32d5-674.webp",
+          "url": "https://www.getafecf.com/jugadores/borja-mayoral",
+          "position": null
+        },
+        {
+          "name": "Satriano",
+          "number": "10",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/07/13/small-wp/20144b5a-c73f-4439-ab9a-4662328a4ec2-629.webp",
+          "url": "https://www.getafecf.com/jugadores/martin-adrian-satriano-costa",
+          "position": null
+        },
+        {
+          "name": "Enes Ünal",
+          "number": "19",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/08/14/small-wp/dc1be9d1-b0a2-45e0-b615-37649205de99-497.webp",
+          "url": "https://www.getafecf.com/jugadores/enes-unal",
+          "position": null
+        },
+        {
+          "name": "Iván Azón",
+          "number": "20",
+          "image": "https://statics-maker.llt-services.com/get/images/2026/09/01/small-wp/b19e2cf2-c6e3-45ae-93bf-4912a37ed5a5-671.webp",
+          "url": "https://www.getafecf.com/jugadores/ivan-azon",
+          "position": null
+        }
+      ]
+    },
+    {
+      "name": "Girona FC",
+      "sourceUrl": "https://www.gironafc.cat/es/primer-equipo-masculino",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": null,
+      "managerSource": null,
+      "players": [
+        {
+          "name": "SERGI PUIG",
+          "number": "1",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/5495697a-cbf5-416f-a631-260922c5079a-200.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/sergi-puig-herrera",
+          "position": null
+        },
+        {
+          "name": "GAZZANIGA",
+          "number": "13",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/0bf6d3a9-fa41-4118-935e-48f2fe68acb8-28.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/gazzaniga",
+          "position": null
+        },
+        {
+          "name": "VLAD",
+          "number": "25",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/66844b46-f5f7-4688-98d9-5c1505b14bf1-178.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/vlad",
+          "position": null
+        },
+        {
+          "name": "MUMIN",
+          "number": "2",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/87ac7f55-c4ff-4a53-b359-18dfbdb0ad13-248.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/abdul-mumin-suleiman",
+          "position": null
+        },
+        {
+          "name": "MATE",
+          "number": "3",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/998b00bb-cae1-4145-95ba-c42a8b875a99-718.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/mateu-jaume-morey-bauza",
+          "position": null
+        },
+        {
+          "name": "BOÑAR",
+          "number": "4",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/4d60d6e2-ed3d-4455-92bd-b141972e7fa4-281.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/javier-bonar-franco",
+          "position": null
+        },
+        {
+          "name": "DAVID LÓPEZ",
+          "number": "5",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/42192cc5-9271-4003-8eaf-109b7c581d75-141.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/david-lopez",
+          "position": null
+        },
+        {
+          "name": "ÀLEX MORENO",
+          "number": "11",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/c89a88c7-4e8a-4d87-a676-a8fe9c5130e9-51.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/alex-moreno",
+          "position": null
+        },
+        {
+          "name": "FRANCÉS",
+          "number": "16",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/a047b579-0e8a-4ace-90cd-dd020c306025-350.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/frances",
+          "position": null
+        },
+        {
+          "name": "LANDIM",
+          "number": "33",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/61106784-d2b2-439d-b7cb-b6dff5219ff7-589.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/mauro-landim-furtado",
+          "position": null
+        },
+        {
+          "name": "VAN DE BEEK",
+          "number": "6",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/730ec909-6025-4fc3-b22c-37e94eb0bd75-980.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/van-de-beek",
+          "position": null
+        },
+        {
+          "name": "FRAN BELTRÁN",
+          "number": "8",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/e1f9ccda-8b69-4be9-beac-957133502d01-284.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/francisco-jose-beltran-peinado",
+          "position": null
+        },
+        {
+          "name": "MORANTE",
+          "number": "14",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/5398e93b-9cb4-4d9c-8e29-097333ae5b14-374.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/ivan-morante-ruiz",
+          "position": null
+        },
+        {
+          "name": "IZAN",
+          "number": "24",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/2f877a4e-baba-42bb-bae1-67484245efa8-735.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/izan-gonzalez-munoz",
+          "position": null
+        },
+        {
+          "name": "UNAI",
+          "number": "30",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/09ab4e12-af39-43a2-81e9-4f67c7046888-759.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/unai-hernandez-lorenzo",
+          "position": null
+        },
+        {
+          "name": "STUANI",
+          "number": "7",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/e2c4d471-ec36-45e0-a86d-9c04bd9f0a9e-724.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/stuani",
+          "position": null
+        },
+        {
+          "name": "ABEL RUIZ",
+          "number": "9",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/b10a0a3a-a051-4cc0-9c22-490544bed4e5-853.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/abel-ruiz",
+          "position": null
+        },
+        {
+          "name": "PORTU",
+          "number": "10",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/6e9dd23a-dc7e-4697-9419-384c0c99dd39-141.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/portu",
+          "position": null
+        },
+        {
+          "name": "PYSHCHUR",
+          "number": "15",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/198ca5a5-0ad8-4932-ad96-f10c339d6fe6-951.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/oleksandr-pyshchur",
+          "position": null
+        },
+        {
+          "name": "BRYAN",
+          "number": "17",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/3c052686-0afc-4c5c-b9b3-5804ddbd60c1-256.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/bryan",
+          "position": null
+        },
+        {
+          "name": "VANAT",
+          "number": "19",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/55564279-3d25-4670-bda6-0514c6a6ce8a-960.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/vanat",
+          "position": null
+        },
+        {
+          "name": "JASTIN",
+          "number": "21",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/737d89f7-518a-471d-9719-110407c4df2d-109.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/antonino-jastin-garcia-lopez",
+          "position": null
+        },
+        {
+          "name": "ASPRILLA",
+          "number": "22",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/4fd9c8a0-52ca-45ff-9353-bb51715ea4aa-875.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/asprilla",
+          "position": null
+        },
+        {
+          "name": "CARLES PÉREZ",
+          "number": "23",
+          "image": "https://statics-maker.llt-services.com/gir/images/2026/09/07/small-wp/d27033b4-93f7-4e74-a957-d05b2149d371-649.webp",
+          "url": "https://www.gironafc.cat/es/jugadores/carles-perez-sayol",
+          "position": null
+        }
+      ]
+    },
+    {
+      "name": "Deportivo Alavés",
+      "sourceUrl": "https://deportivoalaves.com/equipos/equipo-masculino",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": null,
+      "managerSource": null,
+      "players": [
+        {
+          "name": "Antonio Sivera",
+          "number": "1",
+          "image": null,
+          "url": null,
+          "position": "Portero"
+        },
+        {
+          "name": "Adrián Rodríguez",
+          "number": "13",
+          "image": null,
+          "url": null,
+          "position": "Portero"
+        },
+        {
+          "name": "Gregoire Swiderski",
+          "number": "31",
+          "image": null,
+          "url": null,
+          "position": "Portero"
+        },
+        {
+          "name": "Nicolás Valentini",
+          "number": "2",
+          "image": null,
+          "url": null,
+          "position": "Defensa"
+        },
+        {
+          "name": "Youssef Enriquez",
+          "number": "3",
+          "image": null,
+          "url": null,
+          "position": "Defensa"
+        },
+        {
+          "name": "Facundo Garcés",
+          "number": "5",
+          "image": null,
+          "url": null,
+          "position": "Defensa"
+        },
+        {
+          "name": "Hugo Novoa",
+          "number": "12",
+          "image": null,
+          "url": null,
+          "position": "Defensa"
+        },
+        {
+          "name": "Nahuel Tenaglia",
+          "number": "14",
+          "image": null,
+          "url": null,
+          "position": "Defensa"
+        },
+        {
+          "name": "Ville Koski",
+          "number": "16",
+          "image": null,
+          "url": null,
+          "position": "Defensa"
+        },
+        {
+          "name": "Jonny Otto",
+          "number": "17",
+          "image": null,
+          "url": null,
+          "position": "Defensa"
+        },
+        {
+          "name": "Xanet Olaiz",
+          "number": "27",
+          "image": null,
+          "url": null,
+          "position": "Defensa"
+        },
+        {
+          "name": "Denis Suárez",
+          "number": "4",
+          "image": null,
+          "url": null,
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Ander Guevara",
+          "number": "6",
+          "image": null,
+          "url": null,
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Ángel Pérez",
+          "number": "7",
+          "image": null,
+          "url": null,
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Antonio Blanco",
+          "number": "8",
+          "image": null,
+          "url": null,
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Carles Aleñá",
+          "number": "10",
+          "image": null,
+          "url": null,
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Mikel Rodríguez",
+          "number": "18",
+          "image": null,
+          "url": null,
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Pablo Ibañez",
+          "number": "19",
+          "image": null,
+          "url": null,
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Abderrahmane Rebbach",
+          "number": "21",
+          "image": null,
+          "url": null,
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Miguel Rodríguez",
+          "number": "22",
+          "image": null,
+          "url": null,
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Carlos Protesoni",
+          "number": "23",
+          "image": null,
+          "url": null,
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Selu Diallo",
+          "number": "24",
+          "image": null,
+          "url": null,
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Izei Hernández",
+          "number": "29",
+          "image": null,
+          "url": null,
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Mariano Díaz",
+          "number": "9",
+          "image": null,
+          "url": null,
+          "position": "Delantero"
+        },
+        {
+          "name": "Toni Martínez",
+          "number": "11",
+          "image": null,
+          "url": null,
+          "position": "Delantero"
+        },
+        {
+          "name": "Lucas Boyé",
+          "number": "15",
+          "image": null,
+          "url": null,
+          "position": "Delantero"
+        },
+        {
+          "name": "Aitor Mañas",
+          "number": "20",
+          "image": null,
+          "url": null,
+          "position": "Delantero"
+        }
+      ]
+    },
+    {
+      "name": "CA Osasuna",
+      "sourceUrl": "https://www.osasuna.es/plantilla",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": null,
+      "managerSource": null,
+      "players": [
+        {
+          "name": "S. Herrera",
+          "number": "1",
+          "image": "https://www.osasuna.es/public/Image/2026/8/s_herrera1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/sergio-herrera-2026",
+          "position": "Portero"
+        },
+        {
+          "name": "Aitor Fdez.",
+          "number": "13",
+          "image": "https://www.osasuna.es/public/Image/2026/8/aitorfdez_1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/aitor-fernandez-2026",
+          "position": "Portero"
+        },
+        {
+          "name": "Herrando",
+          "number": "5",
+          "image": "https://www.osasuna.es/public/Image/2026/8/herrando1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/jorge-herrando-2026",
+          "position": "Defensa"
+        },
+        {
+          "name": "Rico",
+          "number": "15",
+          "image": "https://www.osasuna.es/public/Image/2026/8/diegoricosinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/diego-rico",
+          "position": "Defensa"
+        },
+        {
+          "name": "V. Rosier",
+          "number": "19",
+          "image": "https://www.osasuna.es/public/Image/2026/8/v_rosier1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/valentin-rosier-2026",
+          "position": "Defensa"
+        },
+        {
+          "name": "Boyomo",
+          "number": "22",
+          "image": "https://www.osasuna.es/public/Image/2026/8/boyomo1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/enzo-boyomo-2026",
+          "position": "Defensa"
+        },
+        {
+          "name": "Abel Bretones",
+          "number": "23",
+          "image": "https://www.osasuna.es/public/Image/2026/8/abelbretones1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/abel-bretones-2026",
+          "position": "Defensa"
+        },
+        {
+          "name": "Catena",
+          "number": "24",
+          "image": "https://www.osasuna.es/public/Image/2026/8/catena1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/alejandro-catena-2026",
+          "position": "Defensa"
+        },
+        {
+          "name": "Arguibide",
+          "number": "27",
+          "image": "https://www.osasuna.es/public/Image/2026/8/arguibide1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/inigo-arguibide-2026",
+          "position": "Defensa"
+        },
+        {
+          "name": "Rockson",
+          "number": "48",
+          "image": "https://www.osasuna.es/public/Image/2026/8/rockson_png_Retrato.webp",
+          "url": "https://www.osasuna.es/rockson-yeboah-20262",
+          "position": "Defensa"
+        },
+        {
+          "name": "Torró",
+          "number": "6",
+          "image": "https://www.osasuna.es/public/Image/2026/8/torr1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/lucas-torro-2026",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Moncayola",
+          "number": "7",
+          "image": "https://www.osasuna.es/public/Image/2026/8/moncayola1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/jon-moncayola-2026",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Iker Muñoz",
+          "number": "8",
+          "image": "https://www.osasuna.es/public/Image/2026/8/ikermuoz1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/iker-munoz-2026",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Aimar",
+          "number": "10",
+          "image": "https://www.osasuna.es/public/Image/2026/8/aimar1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/aimar-oroz-2026",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Rubén García",
+          "number": "14",
+          "image": "https://www.osasuna.es/public/Image/2026/8/rubngarcasin1fondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/ruben-garcia-2026",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Moi Gómez",
+          "number": "16",
+          "image": "https://www.osasuna.es/public/Image/2026/8/moigmez1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/moi-gomez-2026",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Del Castillo",
+          "number": "20",
+          "image": "https://www.osasuna.es/public/Image/2026/9/partedn2026-09-03_r1jp9066copia_png_Retrato.webp",
+          "url": "https://www.osasuna.es/romain-del-castillo",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Mauro",
+          "number": "26",
+          "image": "https://www.osasuna.es/public/Image/2026/8/saiz7509copia_png_Retrato.webp",
+          "url": "https://www.osasuna.es/mauro-echegoyen-2026",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "A. Osambela",
+          "number": "29",
+          "image": "https://www.osasuna.es/public/Image/2026/8/osambela_png_Retrato.webp",
+          "url": "https://www.osasuna.es/asier-osambela-2026",
+          "position": "Centrocampista"
+        },
+        {
+          "name": "Raúl",
+          "number": "9",
+          "image": "https://www.osasuna.es/public/Image/2026/8/ral1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/raul-garcia-2026",
+          "position": "Delantero"
+        },
+        {
+          "name": "Kike Barja",
+          "number": "11",
+          "image": "https://www.osasuna.es/public/Image/2026/8/kikebarja1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/kike-barja-2026",
+          "position": "Delantero"
+        },
+        {
+          "name": "Budimir",
+          "number": "17",
+          "image": "https://www.osasuna.es/public/Image/2026/8/budimir1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/ante-budimir-2026",
+          "position": "Delantero"
+        },
+        {
+          "name": "Moro",
+          "number": "18",
+          "image": "https://www.osasuna.es/public/Image/2026/8/moro1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/raul-moro-2026",
+          "position": "Delantero"
+        },
+        {
+          "name": "Dubasin",
+          "number": "21",
+          "image": "https://www.osasuna.es/public/Image/2026/8/dubasin1sinfondo_png_Retrato.webp",
+          "url": "https://www.osasuna.es/jonathan-dubasin-2026",
+          "position": "Delantero"
+        }
+      ]
+    },
+    {
+      "name": "Elche CF",
+      "sourceUrl": "https://www.elchecf.es/plantilla",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": "Eduardo Coudet",
+      "managerSource": "https://www.elchecf.es/noticias/eduardo-coudet-nuevo-entrenador-del-elche-cf",
+      "players": [
+        {
+          "name": "M. Dituro",
+          "number": "1",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/dituro",
+          "position": null
+        },
+        {
+          "name": "A. Iturbe",
+          "number": "1",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/a-iturbe",
+          "position": null
+        },
+        {
+          "name": "Buba",
+          "number": "13",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/buba-sangare",
+          "position": null
+        },
+        {
+          "name": "Roy Revivo",
+          "number": "2",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/roy-revivo",
+          "position": null
+        },
+        {
+          "name": "Bambo Diaby",
+          "number": "3",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/bambodiaby",
+          "position": null
+        },
+        {
+          "name": "Bigas",
+          "number": "4",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/bigas",
+          "position": null
+        },
+        {
+          "name": "Lomonaco",
+          "number": "6",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/kevin-joel-lomonaco",
+          "position": null
+        },
+        {
+          "name": "Rubén Sánchez",
+          "number": "15",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/ruben-sanchez-saez",
+          "position": null
+        },
+        {
+          "name": "V. Chust",
+          "number": "22",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/v-chust",
+          "position": null
+        },
+        {
+          "name": "Mati Barzic",
+          "number": "23",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/mati",
+          "position": null
+        },
+        {
+          "name": "F. Redondo",
+          "number": "26",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/f-redondo",
+          "position": null
+        },
+        {
+          "name": "Y. Santiago",
+          "number": "5",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/yago-santiago",
+          "position": null
+        },
+        {
+          "name": "M. Aguado",
+          "number": "7",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/m-aguado",
+          "position": null
+        },
+        {
+          "name": "Buonanotte",
+          "number": "8",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/facundo-valentin-buonanotte",
+          "position": null
+        },
+        {
+          "name": "Germán V.",
+          "number": "10",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/german-v",
+          "position": null
+        },
+        {
+          "name": "Gonzalo Villar",
+          "number": "11",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/gonzalo-villar",
+          "position": null
+        },
+        {
+          "name": "M. Neto",
+          "number": "12",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/m-neto",
+          "position": null
+        },
+        {
+          "name": "Josan",
+          "number": "16",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/josan",
+          "position": null
+        },
+        {
+          "name": "Lemar",
+          "number": "17",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/thomas-benoit-lemar",
+          "position": null
+        },
+        {
+          "name": "Grady Diangana",
+          "number": "18",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/diang",
+          "position": null
+        },
+        {
+          "name": "Ali",
+          "number": "19",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/ali",
+          "position": null
+        },
+        {
+          "name": "Adam Boayar",
+          "number": "29",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/adam",
+          "position": null
+        },
+        {
+          "name": "Morcillo",
+          "number": "32",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/javier-morcillo-rodriguez",
+          "position": null
+        },
+        {
+          "name": "Ezequiel Ponce",
+          "number": "47",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/ezequiel-ponce",
+          "position": null
+        },
+        {
+          "name": "Fer Niño",
+          "number": "9",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/fernando-nino-rodriguez",
+          "position": null
+        },
+        {
+          "name": "Morente",
+          "number": "14",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/tete-morente-oliva",
+          "position": null
+        },
+        {
+          "name": "Cepeda",
+          "number": "20",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/lucas-antonio-cepeda-barturen",
+          "position": null
+        },
+        {
+          "name": "Osorio",
+          "number": "21",
+          "image": null,
+          "url": "https://www.elchecf.es/jugadores/abiel-alessio-osorio",
+          "position": null
+        }
+      ]
+    },
+    {
+      "name": "Levante UD",
+      "sourceUrl": "https://www.levanteud.com/plantilla",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": null,
+      "managerSource": null,
+      "players": [
+        {
+          "name": "P. Cuñat",
+          "number": "1",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/7120dfa9-5433-466a-b2ff-fb857692ba0a-209.webp",
+          "url": "https://www.levanteud.com/jugadores/p-campos",
+          "position": null
+        },
+        {
+          "name": "Ryan",
+          "number": "13",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/60e9d218-730f-414f-9cdc-38101ecc91f8-654.webp",
+          "url": "https://www.levanteud.com/jugadores/ryan",
+          "position": null
+        },
+        {
+          "name": "Álex Primo",
+          "number": "32",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/d41285d8-8146-4059-ad34-91b74134d34f-153.webp",
+          "url": "https://www.levanteud.com/jugadores/primo",
+          "position": null
+        },
+        {
+          "name": "Aïssa Mandi",
+          "number": "2",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/c86f5e3c-1e94-4cf8-b247-77a8e9ae82d9-817.webp",
+          "url": "https://www.levanteud.com/jugadores/aissa-mandi",
+          "position": null
+        },
+        {
+          "name": "Ndukwe",
+          "number": "3",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/18/small-wp/e20f9dba-f915-44a1-813c-8a50fef44ca1-259.webp",
+          "url": "https://www.levanteud.com/jugadores/ifeanyi-ndukwe",
+          "position": null
+        },
+        {
+          "name": "Dela",
+          "number": "4",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/cbc46bec-b8e5-42af-83f2-42caf24a3cab-23.webp",
+          "url": "https://www.levanteud.com/jugadores/dela",
+          "position": null
+        },
+        {
+          "name": "Cabello",
+          "number": "14",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/0b06ca06-6e37-465d-933f-abfb4fe16a51-758.webp",
+          "url": "https://www.levanteud.com/jugadores/cabello",
+          "position": null
+        },
+        {
+          "name": "Víctor García",
+          "number": "17",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/2e3f396e-9beb-44b0-bfc5-f8d5fc6e29b2-957.webp",
+          "url": "https://www.levanteud.com/jugadores/victor-garcia",
+          "position": null
+        },
+        {
+          "name": "Toljan",
+          "number": "22",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/e2322fce-64d1-4470-80cb-244c7757ef64-92.webp",
+          "url": "https://www.levanteud.com/jugadores/toljan",
+          "position": null
+        },
+        {
+          "name": "Manu Sánchez",
+          "number": "23",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/ea4810a6-808f-492c-a830-d30ba10f0f2f-398.webp",
+          "url": "https://www.levanteud.com/jugadores/manu-sanchez-delapena",
+          "position": null
+        },
+        {
+          "name": "Nacho Pérez",
+          "number": "29",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/d7a0276a-e30c-431c-bf19-f073f02b2048-823.webp",
+          "url": "https://www.levanteud.com/jugadores/nacho-perez-gomez",
+          "position": null
+        },
+        {
+          "name": "Marc Santos",
+          "number": "33",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/3727080f-0ac1-4ab8-8b21-52477bfaa3dd-388.webp",
+          "url": "https://www.levanteud.com/jugadores/marc-santos",
+          "position": null
+        },
+        {
+          "name": "Hugo Sotelo",
+          "number": "5",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/84fabeaa-36f0-47d4-b52a-52ef5692ad14-897.webp",
+          "url": "https://www.levanteud.com/jugadores/hugo-sotelo-gomez",
+          "position": null
+        },
+        {
+          "name": "Dani Requena",
+          "number": "6",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/83d17083-091e-482e-a7f1-367f92d68d1c-370.webp",
+          "url": "https://www.levanteud.com/jugadores/daniel-requena-sanchez",
+          "position": null
+        },
+        {
+          "name": "Olasagasti",
+          "number": "8",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/53c22255-0f7f-4ed5-a410-476987b5b766-373.webp",
+          "url": "https://www.levanteud.com/jugadores/olasa",
+          "position": null
+        },
+        {
+          "name": "Axel Tape",
+          "number": "16",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/18/small-wp/d4c6f866-218a-45c5-a121-6590a1ec2a17-71.webp",
+          "url": "https://www.levanteud.com/jugadores/axel-tape",
+          "position": null
+        },
+        {
+          "name": "Bardeli",
+          "number": "18",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/204bd12d-a543-4c4d-9246-b74931db20c8-36.webp",
+          "url": "https://www.levanteud.com/jugadores/enzo-bardeli",
+          "position": null
+        },
+        {
+          "name": "O. Rey",
+          "number": "20",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/b1e41ec3-d9b3-4188-b606-b867d36154b2-35.webp",
+          "url": "https://www.levanteud.com/jugadores/oriol-rey",
+          "position": null
+        },
+        {
+          "name": "Thiago",
+          "number": "24",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/18/small-wp/b44cc755-b48f-4a44-9365-9178a6cc6a9a-814.webp",
+          "url": "https://www.levanteud.com/jugadores/thiago-fernandez",
+          "position": null
+        },
+        {
+          "name": "Paco Cortés",
+          "number": "27",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/4d312b92-5748-421d-a844-8e58082f41f3-208.webp",
+          "url": "https://www.levanteud.com/jugadores/paco-cortes",
+          "position": null
+        },
+        {
+          "name": "R. Brugué",
+          "number": "7",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/73ab32a3-b28e-4e05-b7c2-77530bad40cf-723.webp",
+          "url": "https://www.levanteud.com/jugadores/roger-brugue",
+          "position": null
+        },
+        {
+          "name": "I. Romero",
+          "number": "9",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/b0dee6cb-6263-4a6c-aa74-61a96539668e-268.webp",
+          "url": "https://www.levanteud.com/jugadores/ivan-romero",
+          "position": null
+        },
+        {
+          "name": "Ratkov",
+          "number": "10",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/18/small-wp/42b74d04-e4f4-47a5-b55f-89cbf691f516-977.webp",
+          "url": "https://www.levanteud.com/jugadores/petar-ratkov",
+          "position": null
+        },
+        {
+          "name": "Musuayi",
+          "number": "11",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/023baa8d-b6a4-4748-9166-c5a4f2e941ce-398.webp",
+          "url": "https://www.levanteud.com/jugadores/yanis-musuayi",
+          "position": null
+        },
+        {
+          "name": "Etta Eyong",
+          "number": "21",
+          "image": "https://statics-maker.llt-services.com/lev/images/2026/09/01/small-wp/495a61b4-a2d1-43ce-b973-c1417f42cc5c-588.webp",
+          "url": "https://www.levanteud.com/jugadores/etta-eyong",
+          "position": null
+        }
+      ]
+    },
+    {
+      "name": "Málaga CF",
+      "sourceUrl": "https://www.malagacf.com/malaga-club-de-futbol",
+      "checkedAt": "2026-12-26T05:05:49.820Z",
+      "status": "captured",
+      "manager": null,
+      "managerSource": null,
+      "players": [
+        {
+          "name": "A. Herrero",
+          "number": "1",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/6583731e-f2c2-4731-a83b-d21723e611e8-913.webp",
+          "url": "https://www.malagacf.com/jugadores/alfonso-herrero",
+          "position": null
+        },
+        {
+          "name": "Carlos López",
+          "number": "13",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/bdd99eb2-ef98-4033-8200-83cae6a26219-597.webp",
+          "url": "https://www.malagacf.com/jugadores/carlos",
+          "position": null
+        },
+        {
+          "name": "C. Puga",
+          "number": "3",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/cf8fcf41-832d-4fbd-b1ee-92e240d4232e-372.webp",
+          "url": "https://www.malagacf.com/jugadores/c-puga",
+          "position": null
+        },
+        {
+          "name": "Einar",
+          "number": "4",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/73ea03f6-cce5-4ce8-b976-468d26db3ae1-114.webp",
+          "url": "https://www.malagacf.com/jugadores/galilea",
+          "position": null
+        },
+        {
+          "name": "Pastor",
+          "number": "5",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/a3d0e9ed-072d-4241-9dfb-973859a4b5e6-266.webp",
+          "url": "https://www.malagacf.com/jugadores/pastor",
+          "position": null
+        },
+        {
+          "name": "Salinas",
+          "number": "12",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/83e3663c-65bd-42ba-8bcf-8d873b0732cd-918.webp",
+          "url": "https://www.malagacf.com/jugadores/jose-salinas-moran",
+          "position": null
+        },
+        {
+          "name": "Recio",
+          "number": "15",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/d8663c8e-0cfc-4bff-aa1b-a92aaa650e3e-684.webp",
+          "url": "https://www.malagacf.com/jugadores/recio-1",
+          "position": null
+        },
+        {
+          "name": "Murillo",
+          "number": "16",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/6a08c470-852a-449f-97dc-1540862efb79-842.webp",
+          "url": "https://www.malagacf.com/jugadores/murillo",
+          "position": null
+        },
+        {
+          "name": "F. Calero",
+          "number": "20",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/f1fc59d6-e33b-492f-b535-e1366dba6ad2-711.webp",
+          "url": "https://www.malagacf.com/jugadores/fernando-calero-villa",
+          "position": null
+        },
+        {
+          "name": "J. Berrocal",
+          "number": "25",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/10/07/small-wp/0d88b6bd-4cd6-4f92-b461-b084cb54f53b-576.webp",
+          "url": "https://www.malagacf.com/jugadores/juan-berrocal-gonzalez",
+          "position": null
+        },
+        {
+          "name": "Rafita",
+          "number": "31",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/eafdbe11-143f-45d2-960c-5e2d213a0ccb-563.webp",
+          "url": "https://www.malagacf.com/jugadores/rafita",
+          "position": null
+        },
+        {
+          "name": "Aznou",
+          "number": "39",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/10/07/small-wp/63007a64-bbe9-46cc-86a3-7b7f7671cbaf-520.webp",
+          "url": "https://www.malagacf.com/jugadores/adam-aznou-ben-cheikh",
+          "position": null
+        },
+        {
+          "name": "Cajuste",
+          "number": "2",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/10/07/small-wp/bebcd8db-d107-4f54-903b-da0e2c857796-839.webp",
+          "url": "https://www.malagacf.com/jugadores/jens-lys-michel-cajuste",
+          "position": null
+        },
+        {
+          "name": "Ramón",
+          "number": "6",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/908725e0-395a-4262-8d98-84e80855aff7-464.webp",
+          "url": "https://www.malagacf.com/jugadores/ramon-1",
+          "position": null
+        },
+        {
+          "name": "Dotor",
+          "number": "8",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/abf1b291-339d-4321-99c6-a217e6bbed3f-861.webp",
+          "url": "https://www.malagacf.com/jugadores/dotor",
+          "position": null
+        },
+        {
+          "name": "D. Larrubia",
+          "number": "10",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/d50904f4-13ed-4d09-95d5-d8886312aaaa-396.webp",
+          "url": "https://www.malagacf.com/jugadores/larrubia",
+          "position": null
+        },
+        {
+          "name": "Rafa R.",
+          "number": "14",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/d33fbe28-07cd-4b1a-b209-a81700651014-635.webp",
+          "url": "https://www.malagacf.com/jugadores/rafa-3",
+          "position": null
+        },
+        {
+          "name": "Martínez",
+          "number": "18",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/10/07/small-wp/1e0ad3bd-c738-4e5c-9e74-a35b5efb2979-64.webp",
+          "url": "https://www.malagacf.com/jugadores/pablo-martinez-andres",
+          "position": null
+        },
+        {
+          "name": "Dani Lorenzo",
+          "number": "22",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/7979743e-bfd0-49ae-976b-a674129a779f-473.webp",
+          "url": "https://www.malagacf.com/jugadores/dani-lorenzo",
+          "position": null
+        },
+        {
+          "name": "Izan M.",
+          "number": "23",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/18/small-wp/e8d279ae-546f-415f-b774-d02c029646b7-164.webp",
+          "url": "https://www.malagacf.com/jugadores/izan",
+          "position": null
+        },
+        {
+          "name": "Aaron Ochoa",
+          "number": "35",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/fadec206-b26a-4675-b7ee-02a9da2ccd99-410.webp",
+          "url": "https://www.malagacf.com/jugadores/aaron-ochoa",
+          "position": null
+        },
+        {
+          "name": "Haitam",
+          "number": "7",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/505b9cd9-abb6-42d1-b4c3-ee1b188f66d8-256.webp",
+          "url": "https://www.malagacf.com/jugadores/haitam",
+          "position": null
+        },
+        {
+          "name": "Chupe",
+          "number": "9",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/415efa33-fae5-4a3f-a5d5-76bc6e0fd26b-773.webp",
+          "url": "https://www.malagacf.com/jugadores/chupe",
+          "position": null
+        },
+        {
+          "name": "Joaquín",
+          "number": "11",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/282c46c8-80d5-4484-8105-979d66e9c776-414.webp",
+          "url": "https://www.malagacf.com/jugadores/joaquin",
+          "position": null
+        },
+        {
+          "name": "Jauregi",
+          "number": "17",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/56bd5a6b-6ce4-40d3-8903-6ce3adbf38b9-677.webp",
+          "url": "https://www.malagacf.com/jugadores/jauregi",
+          "position": null
+        },
+        {
+          "name": "Cruz",
+          "number": "19",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/9c8c8ea2-630e-4caa-b3bc-46bb7966781e-881.webp",
+          "url": "https://www.malagacf.com/jugadores/juan-cruz-diaz-esposito",
+          "position": null
+        },
+        {
+          "name": "Niño",
+          "number": "21",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/7b7d95fc-64ee-4884-ab6a-5ee74eb14f75-870.webp",
+          "url": "https://www.malagacf.com/jugadores/nino",
+          "position": null
+        },
+        {
+          "name": "Lobete",
+          "number": "24",
+          "image": "https://statics-maker.llt-services.com/mga/images/2026/09/09/small-wp/305b5d4a-3d2c-470f-9af7-f95943760ad1-430.webp",
+          "url": "https://www.malagacf.com/jugadores/lobete",
+          "position": null
+        }
+      ]
+    }
+  ]
+}
