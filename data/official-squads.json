@@ -2,12 +2,12 @@
   "version": 1,
   "competition": "LaLiga EA Sports",
   "season": "2026/27",
-  "syncedAt": "2026-12-26T05:10:35.050Z",
+  "syncedAt": "2026-12-26T05:11:31.092Z",
   "clubs": [
     {
       "name": "Athletic Club",
       "sourceUrl": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/plantilla/",
-      "checkedAt": "2026-12-26T05:10:33.202Z",
+      "checkedAt": "2026-12-26T05:11:29.781Z",
       "status": "retained",
       "manager": "Edin Terzić",
       "managerSource": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/plantilla/",
@@ -227,7 +227,7 @@
     {
       "name": "Atlético de Madrid",
       "sourceUrl": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
-      "checkedAt": "2026-12-26T05:10:33.233Z",
+      "checkedAt": "2026-12-26T05:11:29.807Z",
       "status": "synced",
       "manager": "Diego Pablo Simeone",
       "managerSource": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
@@ -405,20 +405,20 @@
     {
       "name": "FC Barcelona",
       "sourceUrl": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
-      "checkedAt": "2026-12-26T05:10:33.234Z",
+      "checkedAt": "2026-12-26T05:11:29.808Z",
       "status": "synced",
       "manager": "Hansi Flick",
       "managerSource": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
       "players": [
         {
-          "name": "Joan Garcia BLUE",
+          "name": "Joan García",
           "number": "1",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/76e07caa-8cb7-47bb-8110-f83e5046b65e/01-Joan_Garcia-BLUE.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/110491/joan-garcia",
           "position": null
         },
         {
-          "name": "Szczesny RED",
+          "name": "Wojciech Szczesny",
           "number": "13",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/eb96038d-1fc9-4a98-8f40-b81944d057e6/25-Szczesny-RED.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/3543/wojciech-szczesny",
@@ -439,7 +439,7 @@
           "position": null
         },
         {
-          "name": "Balde BLUE",
+          "name": "Alejandro Balde",
           "number": "3",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/f8b0225c-2508-431c-baca-b66b97ec6e8e/03-Balde-BLUE.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/68906/alejandro-balde",
@@ -453,49 +453,49 @@
           "position": null
         },
         {
-          "name": "FUT MASC Web Fitxes Jugadors Banner Xavi A",
+          "name": "Xavi Espart",
           "number": "12",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/11/16/890da06f-42cc-493f-8a81-0d47cd1d674c/2610_FUT_MASC_Web_Fitxes_Jugadors_Banner_16_9_01_Xavi_A.png?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/141001/xavi-espart",
           "position": null
         },
         {
-          "name": "Christensen RED",
+          "name": "Andreas Christensen",
           "number": "15",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/7b358e10-138f-4526-8cf8-34a26d6797c8/15-Christensen-RED.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/4495/andreas-christensen",
           "position": null
         },
         {
-          "name": "Martin BLUE",
+          "name": "Gerard Martín",
           "number": "18",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/a37cf202-c22c-416d-87d7-e02cd73e39ad/18-Martin-BLUE.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/111861/gerard-martin",
           "position": null
         },
         {
-          "name": "Kounde RED",
+          "name": "Jules Koundé",
           "number": "23",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/a51ceaf6-fd5e-495d-8217-322e7c319888/23-Kounde-RED.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/15552/jules-kounde",
           "position": null
         },
         {
-          "name": "Eric Garcia BLUE",
+          "name": "Eric García",
           "number": "24",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/2c4c3fb0-3e14-472b-b002-cfcecaef4816/24-Eric_Garcia-BLUE.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/24635/eric-garcia",
           "position": null
         },
         {
-          "name": "Brian Farinas red",
+          "name": "Brian Fariñas",
           "number": "4",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/09/03/05fbff19-0b97-49bb-ac8b-92f1c816da51/04-Brian_Farinas-red.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/140515/brian-farinas",
           "position": null
         },
         {
-          "name": "Gavi BLUE",
+          "name": "Gavi",
           "number": "6",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/89503326-d9ec-4232-8505-35dfa9c7b9c5/06-Gavi-BLUE.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/116719/pablo-paez-gavira",
@@ -523,77 +523,77 @@
           "position": null
         },
         {
-          "name": "Olmo BLUE",
+          "name": "Dani Olmo",
           "number": "20",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/6649974a-bc02-497d-849d-c8116ab49a1e/20-Olmo-BLUE.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/16677/dani-olmo",
           "position": null
         },
         {
-          "name": "De Jong RED",
+          "name": "Frenkie de Jong",
           "number": "21",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/c6f44c49-1532-4041-bf76-0b80d48c2680/21-De_Jong-RED.png?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/16291/frenkie-de-jong",
           "position": null
         },
         {
-          "name": "Bernal BLUE",
+          "name": "Marc Bernal",
           "number": "22",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/e026c314-3284-4509-aae8-aac9f929c8e2/22-Bernal-BLUE.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/141411/marc-bernal",
           "position": null
         },
         {
-          "name": "Gabriel Jesus red",
+          "name": "Gabriel Jesus",
           "number": "9",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/09/03/20781c6e-5186-47ce-aa0c-f2d90c4d5085/09-Gabriel_Jesus-red.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/19680/gabriel-fernando-de-jesus",
           "position": null
         },
         {
-          "name": "Lamine BLUE",
+          "name": "Lamine Yamal",
           "number": "10",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/323ae443-f58c-4e3d-bad5-e026d3175e81/10-Lamine-BLUE.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/129404/lamine-yamal-nasraoui-ebana",
           "position": null
         },
         {
-          "name": "Raphinha RED",
+          "name": "Raphinha",
           "number": "11",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/52cf522f-f115-4e64-8b22-6979d3687fae/11-Raphinha-RED.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/24156/raphael-dias-belloli",
           "position": null
         },
         {
-          "name": "Adeyemi BLUE",
+          "name": "Karim Adeyemi",
           "number": "14",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/24/d7f6ac8e-1dd3-4cd5-9a79-6d2b1c3b21c0/00-Adeyemi-BLUE.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/52163/karim-adeyemi",
           "position": null
         },
         {
-          "name": "Gordon RED",
+          "name": "Anthony Gordon",
           "number": "17",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/bec22f26-c399-46d9-9527-b000cfd79617/00-Gordon-RED.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/23747/anthony-gordon",
           "position": null
         },
         {
-          "name": "Bardghji BLUE",
+          "name": "Roony Bardghji",
           "number": "19",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/07/21/bf80b46d-292c-4dea-b240-e63ad38d17b1/28-Bardghji-BLUE.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/123727/roony-bardghji",
           "position": null
         },
         {
-          "name": "Bisiwu red",
+          "name": "Jesse Bisiwu",
           "number": "27",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/08/04/63e8788b-a4e5-4d96-9dcb-718e9ef0f9c6/00-Bisiwu-red.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/136745/jesse-bisiwu",
           "position": null
         },
         {
-          "name": "Hamza blue",
+          "name": "Hamza Mohamed Abdelkarim Elsayed Selim",
           "number": "29",
           "image": "https://www.fcbarcelona.com/photo-resources/2026/09/03/15566d63-53d3-4b35-8077-437adcaa1ed2/29-Hamza-blue.jpg?width=470&height=470",
           "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores/572280/hamza-mohamed-abdelkarim-elsayed-selim",
@@ -618,7 +618,7 @@
     {
       "name": "Real Madrid",
       "sourceUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-      "checkedAt": "2026-12-26T05:10:33.235Z",
+      "checkedAt": "2026-12-26T05:11:29.809Z",
       "status": "synced",
       "manager": "José Mourinho",
       "managerSource": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
@@ -626,190 +626,183 @@
         {
           "name": "Courtois",
           "number": "1",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/COURTOIS_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/COURTOIS_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thibaut-courtois",
           "position": null
         },
         {
           "name": "Lunin",
           "number": "13",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/LUNIN_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/LUNIN_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/andriy-lunin",
           "position": null
         },
         {
           "name": "Asencio",
           "number": "2",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/ASENCIO_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/ASENCIO_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/raul-asencio-del-rosario",
           "position": null
         },
         {
           "name": "E. Militão",
           "number": "3",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/MILITAO_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/MILITAO_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eder-gabriel-militao",
           "position": null
         },
         {
           "name": "Huijsen",
           "number": "4",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/HUIJSEN_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/HUIJSEN_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/dean-huijsen",
           "position": null
         },
         {
           "name": "Trent",
           "number": "12",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/TRENT_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/TRENT_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/trent-alexander-arnold",
           "position": null
         },
         {
           "name": "Konaté",
           "number": "16",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/KONATE_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/KONATE_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ibrahima-konate",
           "position": null
         },
         {
           "name": "Cucurella",
           "number": "17",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/CUCURELLA_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/CUCURELLA_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/marc-cucurella-saseta",
           "position": null
         },
         {
           "name": "Á. Carreras",
           "number": "18",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/CARRERAS_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/CARRERAS_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/alvaro-fernandez-carreras",
           "position": null
         },
         {
           "name": "Rüdiger",
           "number": "22",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/RUDIGER_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/RUDIGER_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/antonio-rudiger",
           "position": null
         },
         {
           "name": "F. Mendy",
           "number": "23",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/MENDY_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/MENDY_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ferland-mendy",
           "position": null
         },
         {
           "name": "Dumfries",
           "number": "24",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/DUMFRIES_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/DUMFRIES_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/denzel-dumfries",
           "position": null
         },
         {
           "name": "Bellingham",
           "number": "5",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/BELLINGHAM_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/BELLINGHAM_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/jude-bellingham",
           "position": null
         },
         {
           "name": "Camavinga",
           "number": "6",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/CAMAVINGA_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/CAMAVINGA_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eduardo-camavinga",
           "position": null
         },
         {
           "name": "Valverde",
           "number": "8",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/VALVERDE_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/VALVERDE_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/federico-santiago-valverde-dipetta",
           "position": null
         },
         {
           "name": "Tchouameni",
           "number": "14",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/TCHOUAMENI_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/TCHOUAMENI_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/aurelien-tchouameni",
           "position": null
         },
         {
           "name": "Arda Güler",
           "number": "15",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/GULER_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/GULER_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/arda-guler",
           "position": null
         },
         {
           "name": "Bernardo",
           "number": "20",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/BERNARDO_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/BERNARDO_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/bernardo-silva",
           "position": null
         },
         {
           "name": "Thiago",
           "number": "27",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/THIAGO_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/THIAGO_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thiago-pitarch-pinar",
           "position": null
         },
         {
           "name": "Vini Jr.",
           "number": "7",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/VINI_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/VINI_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/vinicius-paixao-de-oliveira-junior",
           "position": null
         },
         {
           "name": "Endrick",
           "number": "9",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/ENDRICK_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/ENDRICK_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/endrick-felipe-moreira-de-sousa",
           "position": null
         },
         {
           "name": "Mbappé",
           "number": "10",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/MBAPPE_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/MBAPPE_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/kylian-mbappe",
           "position": null
         },
         {
           "name": "Rodrygo",
           "number": "11",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/RODRYGO_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/RODRYGO_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/rodrygo-goes",
           "position": null
         },
         {
           "name": "C. Espí",
           "number": "19",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/ESPI_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/ESPI_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/carlos-espi",
           "position": null
         },
         {
           "name": "Brahim",
           "number": "21",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/BRAHIM_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/BRAHIM_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/brahim-diaz",
           "position": null
         },
         {
           "name": "Yan Diomande",
           "number": "25",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/DIOMANDE_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/DIOMANDE_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/yan-diomande",
-          "position": null
-        },
-        {
-          "name": "José Mourinho",
-          "number": null,
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/Mourinho_EQUIPO_CARITA_380x501%20%E2%80%93%201?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
-          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/jose-mourinho",
           "position": null
         }
       ]
@@ -817,7 +810,7 @@
     {
       "name": "Real Betis",
       "sourceUrl": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
-      "checkedAt": "2026-12-26T05:10:33.236Z",
+      "checkedAt": "2026-12-26T05:11:29.810Z",
       "status": "synced",
       "manager": "Manuel Pellegrini",
       "managerSource": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
@@ -1016,7 +1009,7 @@
     {
       "name": "Rayo Vallecano",
       "sourceUrl": "https://www.rayovallecano.es/jugadores",
-      "checkedAt": "2026-12-26T05:10:33.237Z",
+      "checkedAt": "2026-12-26T05:11:29.811Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -1208,8 +1201,8 @@
     {
       "name": "RC Celta",
       "sourceUrl": "https://rccelta.es/equipos/primer-equipo/",
-      "checkedAt": "2026-12-26T05:10:33.238Z",
-      "status": "synced",
+      "checkedAt": "2026-12-26T05:11:29.812Z",
+      "status": "retained",
       "manager": null,
       "managerSource": null,
       "players": [
@@ -1386,7 +1379,7 @@
     {
       "name": "RCD Espanyol",
       "sourceUrl": "https://www.rcdespanyol.com/es/equipos/rcd-espanyol/1",
-      "checkedAt": "2026-12-26T05:10:33.239Z",
+      "checkedAt": "2026-12-26T05:11:29.812Z",
       "status": "source-only",
       "manager": null,
       "managerSource": null,
@@ -1395,7 +1388,7 @@
     {
       "name": "RCD Mallorca",
       "sourceUrl": "https://www.rcdmallorca.es/jugadores",
-      "checkedAt": "2026-12-26T05:10:33.239Z",
+      "checkedAt": "2026-12-26T05:11:29.813Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -1594,46 +1587,11 @@
     {
       "name": "Real Sociedad",
       "sourceUrl": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
-      "checkedAt": "2026-12-26T05:10:33.241Z",
+      "checkedAt": "2026-12-26T05:11:29.814Z",
       "status": "synced",
       "manager": "Pellegrino Matarazzo",
       "managerSource": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
       "players": [
-        {
-          "name": "Mi Real Entrar",
-          "number": null,
-          "image": null,
-          "url": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad#login-sidebar",
-          "position": null
-        },
-        {
-          "name": "Buscar Buscar",
-          "number": null,
-          "image": null,
-          "url": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad#",
-          "position": null
-        },
-        {
-          "name": "Plantilla",
-          "number": null,
-          "image": null,
-          "url": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
-          "position": null
-        },
-        {
-          "name": "Plantilla",
-          "number": null,
-          "image": null,
-          "url": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad-femenino",
-          "position": null
-        },
-        {
-          "name": "Plantilla",
-          "number": null,
-          "image": null,
-          "url": "https://www.realsociedad.eus/es/equipo/plantilla/sanse",
-          "position": null
-        },
         {
           "name": "A. Remiro",
           "number": "1",
@@ -1814,7 +1772,7 @@
     {
       "name": "Sevilla FC",
       "sourceUrl": "https://sevillafc.es/es/equipos/primer-equipo",
-      "checkedAt": "2026-12-26T05:10:33.242Z",
+      "checkedAt": "2026-12-26T05:11:29.815Z",
       "status": "retained",
       "manager": "Luis García",
       "managerSource": "https://sevillafc.es/es/equipos/primer-equipo",
@@ -2006,7 +1964,7 @@
     {
       "name": "Valencia CF",
       "sourceUrl": "https://www.valenciacf.com/plantilla-primer-equipo",
-      "checkedAt": "2026-12-26T05:10:33.242Z",
+      "checkedAt": "2026-12-26T05:11:29.816Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -2198,7 +2156,7 @@
     {
       "name": "Villarreal CF",
       "sourceUrl": "https://villarrealcf.es/primer-equipo/",
-      "checkedAt": "2026-12-26T05:10:33.243Z",
+      "checkedAt": "2026-12-26T05:11:29.816Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -2295,13 +2253,6 @@
           "position": null
         },
         {
-          "name": "MOURIÑO",
-          "number": null,
-          "image": "https://panel.villarrealcf.es/wp-content/uploads/2025/08/15-MOURINO.png",
-          "url": "https://villarrealcf.es/player/mourino/",
-          "position": null
-        },
-        {
           "name": "MACIÁ",
           "number": null,
           "image": "https://panel.villarrealcf.es/wp-content/uploads/2025/09/16-MACIA.png",
@@ -2376,7 +2327,7 @@
     {
       "name": "Getafe CF",
       "sourceUrl": "https://www.getafecf.com/plantilla",
-      "checkedAt": "2026-12-26T05:10:33.243Z",
+      "checkedAt": "2026-12-26T05:11:29.817Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -2554,7 +2505,7 @@
     {
       "name": "Girona FC",
       "sourceUrl": "https://www.gironafc.cat/es/primer-equipo-masculino",
-      "checkedAt": "2026-12-26T05:10:33.243Z",
+      "checkedAt": "2026-12-26T05:11:29.817Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -2732,7 +2683,7 @@
     {
       "name": "Deportivo Alavés",
       "sourceUrl": "https://deportivoalaves.com/equipos/equipo-masculino",
-      "checkedAt": "2026-12-26T05:10:33.244Z",
+      "checkedAt": "2026-12-26T05:11:29.817Z",
       "status": "retained",
       "manager": null,
       "managerSource": null,
@@ -2931,72 +2882,611 @@
     {
       "name": "CA Osasuna",
       "sourceUrl": "https://www.osasuna.es/plantilla",
-      "checkedAt": "2026-12-26T05:10:33.244Z",
+      "checkedAt": "2026-12-26T05:11:29.818Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
       "players": [
         {
-          "name": "Escudo Osasuna",
+          "name": "Equipos",
           "number": null,
-          "image": "https://www.osasuna.es/svg/main-logo.svg",
-          "url": "https://www.osasuna.es/",
+          "image": null,
+          "url": "https://www.osasuna.es/equipos",
           "position": null
         },
         {
-          "name": "Buscar",
+          "name": "Partidos",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/partidos-osasuna",
+          "position": null
+        },
+        {
+          "name": "Noticias",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/noticias",
+          "position": null
+        },
+        {
+          "name": "Osasuna TV",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/osasuna-tv",
+          "position": null
+        },
+        {
+          "name": "Iniciar sesión",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/login",
+          "position": null
+        },
+        {
+          "name": "Español",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/plantilla",
+          "position": null
+        },
+        {
+          "name": "Buscador",
           "number": null,
           "image": "https://www.osasuna.es/svg/ico-search.svg",
           "url": "https://www.osasuna.es/plantilla#",
           "position": null
         },
         {
-          "name": "TikTok",
+          "name": "Primer Equipo",
           "number": null,
-          "image": "https://www.osasuna.es/svg/socials/tiktok.svg",
-          "url": "https://www.tiktok.com/@caosasuna",
+          "image": null,
+          "url": "https://www.osasuna.es/primer-equipo",
           "position": null
         },
         {
-          "name": "Instagram",
+          "name": "Osasuna Promesas",
           "number": null,
-          "image": "https://www.osasuna.es/svg/socials/instagram.svg",
-          "url": "https://www.instagram.com/caosasuna/",
+          "image": null,
+          "url": "https://www.osasuna.es/plantilla-osasunapromesas",
           "position": null
         },
         {
-          "name": "Weibo",
+          "name": "Osasuna Femenino",
           "number": null,
-          "image": "https://www.osasuna.es/svg/socials/weibo.svg",
-          "url": "https://www.weibo.com/u/5492120876?refer_flag=1001030103_",
+          "image": null,
+          "url": "https://www.osasuna.es/plantilla-femenino",
           "position": null
         },
         {
-          "name": "Youtube",
+          "name": "Subiza",
           "number": null,
-          "image": "https://www.osasuna.es/svg/socials/youtube.svg",
-          "url": "https://www.youtube.com/@caosasunatv",
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-subiza",
           "position": null
         },
         {
-          "name": "Facebook",
+          "name": "Juvenil A",
           "number": null,
-          "image": "https://www.osasuna.es/svg/socials/facebook.svg",
-          "url": "https://www.facebook.com/Osasuna/",
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-juvenil-a",
           "position": null
         },
         {
-          "name": "Apple",
+          "name": "Juvenil Valle de Aranguren",
           "number": null,
-          "image": "https://www.osasuna.es/svg/socials/apple.svg",
-          "url": "https://apps.apple.com/es/app/osasuna-official-app/id6450509028",
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-juvenil-valle-aranguren",
           "position": null
         },
         {
-          "name": "Google",
+          "name": "Juvenil B",
           "number": null,
-          "image": "https://www.osasuna.es/svg/socials/google.svg",
-          "url": "https://play.google.com/store/apps/details?id=com.onefan.osasuna&hl=es_419",
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-juvenil-b",
+          "position": null
+        },
+        {
+          "name": "Cadete A",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-cadetea",
+          "position": null
+        },
+        {
+          "name": "Cadete Valle de Aranguren",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-cadeteb",
+          "position": null
+        },
+        {
+          "name": "Cadete B",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-cadetec",
+          "position": null
+        },
+        {
+          "name": "Infantil A",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-infantila",
+          "position": null
+        },
+        {
+          "name": "Infantil B",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-infantil-b",
+          "position": null
+        },
+        {
+          "name": "Alevín A",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-alevina",
+          "position": null
+        },
+        {
+          "name": "Alevín B",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-alevinb",
+          "position": null
+        },
+        {
+          "name": "Alevín C",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-alevinc",
+          "position": null
+        },
+        {
+          "name": "Alevín D",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-alevind",
+          "position": null
+        },
+        {
+          "name": "Femenino B",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadoras-femeninob",
+          "position": null
+        },
+        {
+          "name": "Femenino C",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadoras-femeninoc",
+          "position": null
+        },
+        {
+          "name": "Femenino Cadete-Juvenil",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores22",
+          "position": null
+        },
+        {
+          "name": "Femenino Cadete",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadoras-infantil",
+          "position": null
+        },
+        {
+          "name": "Femenino Alevín",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadoras-femeninof8",
+          "position": null
+        },
+        {
+          "name": "Genuine",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores-genuine",
+          "position": null
+        },
+        {
+          "name": "Radio Osasuna",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/radio-osasuna",
+          "position": null
+        },
+        {
+          "name": "Equipos Tajonar",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/equipos-tajonar",
+          "position": null
+        },
+        {
+          "name": "Club",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/club",
+          "position": null
+        },
+        {
+          "name": "Institucional",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/institucional",
+          "position": null
+        },
+        {
+          "name": "Historia",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/historia",
+          "position": null
+        },
+        {
+          "name": "Instalaciones",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/instalaciones",
+          "position": null
+        },
+        {
+          "name": "Transparencia",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/transparencia",
+          "position": null
+        },
+        {
+          "name": "Fundación",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/fundacion3",
+          "position": null
+        },
+        {
+          "name": "Afición",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/aficion",
+          "position": null
+        },
+        {
+          "name": "Área de Socio",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/area-de-socio",
+          "position": null
+        },
+        {
+          "name": "APP Osasuna",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/app-osasuna",
+          "position": null
+        },
+        {
+          "name": "Cuenta Osasuna",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuenta-osasuna1",
+          "position": null
+        },
+        {
+          "name": "Abono NFC Android",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/abono-nfc-android",
+          "position": null
+        },
+        {
+          "name": "Abono NFC Apple",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/abono-nfc-apple",
+          "position": null
+        },
+        {
+          "name": "Carnet Soy Rojillo",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/carnet-soy-rojillo",
+          "position": null
+        },
+        {
+          "name": "El Sadar",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/el-sadar",
+          "position": null
+        },
+        {
+          "name": "Historia de El Sadar",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/historia-de-el-sadar",
+          "position": null
+        },
+        {
+          "name": "Reforma",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/reforma-el-sadar",
+          "position": null
+        },
+        {
+          "name": "Tour",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/tour",
+          "position": null
+        },
+        {
+          "name": "Áreas VIP",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/areas-vip",
+          "position": null
+        },
+        {
+          "name": "Eventos",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/eventos",
+          "position": null
+        },
+        {
+          "name": "Experiencias",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/experiencias3",
+          "position": null
+        },
+        {
+          "name": "Internacional",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/internacional",
+          "position": null
+        },
+        {
+          "name": "Osasuna Internacional",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/osasunainternacional",
+          "position": null
+        },
+        {
+          "name": "Programas deportivos",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/programasdeportivos",
+          "position": null
+        },
+        {
+          "name": "Tajonar experience",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/tajonarexperience",
+          "position": null
+        },
+        {
+          "name": "Osasuna academy",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/osasunaacademy",
+          "position": null
+        },
+        {
+          "name": "Campus Y Clinics",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/campusyclinics",
+          "position": null
+        },
+        {
+          "name": "Empresas",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/empresas",
+          "position": null
+        },
+        {
+          "name": "Club de Empresas",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/club-de-empresas",
+          "position": null
+        },
+        {
+          "name": "DESCUENTOS SOCIOS",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/descuentos-socios",
+          "position": null
+        },
+        {
+          "name": "Bares Rojillos",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/bares-rojillos",
+          "position": null
+        },
+        {
+          "name": "Zona rojilla",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/osasunistasdesdelacuna",
+          "position": null
+        },
+        {
+          "name": "Juegos",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/juegos",
+          "position": null
+        },
+        {
+          "name": "Cuerpo técnico",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico",
+          "position": null
+        },
+        {
+          "name": "Resultados",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/resultados-osasuna",
+          "position": null
+        },
+        {
+          "name": "Clasificaciones",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/clasificacion",
+          "position": null
+        },
+        {
+          "name": "Noticias",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/noticias-primer-equipo",
+          "position": null
+        },
+        {
+          "name": "Subiza",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico1",
+          "position": null
+        },
+        {
+          "name": "Juvenil A",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico-juvenil-a",
+          "position": null
+        },
+        {
+          "name": "Juvenil Valle de Aranguren",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico-valle-aranguren",
+          "position": null
+        },
+        {
+          "name": "Juvenil B",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico-juvenil-b",
+          "position": null
+        },
+        {
+          "name": "Cadete A",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico5",
+          "position": null
+        },
+        {
+          "name": "Cadete Valle de Aranguren",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico6",
+          "position": null
+        },
+        {
+          "name": "Cadete B",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico7",
+          "position": null
+        },
+        {
+          "name": "Infantil A",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico8",
+          "position": null
+        },
+        {
+          "name": "Alevín A",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico-alevin-a",
+          "position": null
+        },
+        {
+          "name": "Alevín B",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores18",
+          "position": null
+        },
+        {
+          "name": "Alevín C",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores19",
+          "position": null
+        },
+        {
+          "name": "Alevín D",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico10",
+          "position": null
+        },
+        {
+          "name": "Femenino B",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico12",
+          "position": null
+        },
+        {
+          "name": "Femenino Alevín",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico11",
+          "position": null
+        },
+        {
+          "name": "Femenino Cadete",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores20",
+          "position": null
+        },
+        {
+          "name": "Femenino C",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/jugadores21",
+          "position": null
+        },
+        {
+          "name": "Genuine",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico14",
+          "position": null
+        },
+        {
+          "name": "Infantil B",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico-infantil-b",
+          "position": null
+        },
+        {
+          "name": "Femenino Cadete-Juvenil",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/cuerpo-tecnico13",
           "position": null
         },
         {
@@ -3168,38 +3658,45 @@
           "position": null
         },
         {
-          "name": "Saltoki Home",
+          "name": "Aviso Legal",
           "number": null,
-          "image": "https://www.osasuna.es/public/Image/2025/8/capturadepantalla2025-08-04alas19_31_50.png",
-          "url": "https://www.saltokihome.com/",
+          "image": null,
+          "url": "https://www.osasuna.es/aviso-legal",
           "position": null
         },
         {
-          "name": "Crypto",
+          "name": "Política de Privacidad",
           "number": null,
-          "image": "https://www.osasuna.es/public/Image/2025/7/logocrypto1.png",
-          "url": "https://cryptofundtrader.com/",
+          "image": null,
+          "url": "https://www.osasuna.es/politica-de-privacidad",
           "position": null
         },
         {
-          "name": "Caixabank",
+          "name": "Política de Cookies",
           "number": null,
-          "image": "https://www.osasuna.es/public/Image/2026/7/caixabank_logo_patrocini_vertical_rgb_blanco222.png",
-          "url": "https://www.caixabank.es/particular/home/particulares_es.html",
+          "image": null,
+          "url": "https://www.osasuna.es/politica-de-cookies",
           "position": null
         },
         {
-          "name": "San Miguel",
+          "name": "Ejercicio de derechos Arsol",
           "number": null,
-          "image": "https://www.osasuna.es/public/Image/2026/9/sanmiguellogocolorblanco.png",
-          "url": "https://www.sanmiguel.com/es/",
+          "image": null,
+          "url": "https://www.osasuna.es/ejercicio-de-derechos-arsol",
           "position": null
         },
         {
-          "name": "ATP",
+          "name": "Política de gestión",
           "number": null,
-          "image": "https://www.osasuna.es/public/Image/2026/9/atplogotipoblanco2.png",
-          "url": "https://www.atpiluminacion.com/",
+          "image": null,
+          "url": "https://www.osasuna.es/politica-de-gestion",
+          "position": null
+        },
+        {
+          "name": "Declaración accesibilidad",
+          "number": null,
+          "image": null,
+          "url": "https://www.osasuna.es/accesibilidad",
           "position": null
         }
       ]
@@ -3207,7 +3704,7 @@
     {
       "name": "Elche CF",
       "sourceUrl": "https://www.elchecf.es/plantilla",
-      "checkedAt": "2026-12-26T05:10:33.245Z",
+      "checkedAt": "2026-12-26T05:11:29.818Z",
       "status": "synced",
       "manager": "Eduardo Coudet",
       "managerSource": "https://www.elchecf.es/noticias/eduardo-coudet-nuevo-entrenador-del-elche-cf",
@@ -3413,7 +3910,7 @@
     {
       "name": "Levante UD",
       "sourceUrl": "https://www.levanteud.com/plantilla",
-      "checkedAt": "2026-12-26T05:10:33.245Z",
+      "checkedAt": "2026-12-26T05:11:29.818Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -3598,7 +4095,7 @@
     {
       "name": "Málaga CF",
       "sourceUrl": "https://www.malagacf.com/malaga-club-de-futbol",
-      "checkedAt": "2026-12-26T05:10:33.245Z",
+      "checkedAt": "2026-12-26T05:11:29.819Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
