@@ -6,221 +6,228 @@
   "clubs": [
     {
       "name": "Athletic Club",
-      "sourceUrl": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/plantilla/",
-      "checkedAt": "2026-12-26T05:11:29.781Z",
-      "status": "retained",
-      "manager": "Edin Terzić",
-      "managerSource": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/plantilla/",
+      "sourceUrl": "https://www.laliga.com/en-US/clubs/athletic-club/squad",
+      "checkedAt": "2026-12-26T05:11:30.000Z",
+      "status": "synced-laliga-fallback",
+      "manager": "Terzic",
+      "managerSource": "https://www.laliga.com/en-US/clubs/athletic-club/squad",
       "players": [
         {
-          "name": "Unai Simón",
+          "name": "Unai Simon",
           "number": "1",
+          "position": "Portero",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/unai-simon-mendibil.png",
-          "url": "https://www.athletic-club.eus/jugadores/unai-simon-mendibil",
-          "position": "Portero"
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Padilla",
           "number": "13",
+          "position": "Portero",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alex-padilla-perez.png",
-          "url": "https://www.athletic-club.eus/jugadores/alex-padilla-perez",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Vivian",
           "number": "3",
+          "position": "Defensa",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/daniel-vivian-moreno.png",
-          "url": "https://www.athletic-club.eus/jugadores/daniel-vivian-moreno",
-          "position": "Defensa"
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Paredes",
           "number": "4",
+          "position": "Defensa",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/aitor-paredes-casamichana.png",
-          "url": "https://www.athletic-club.eus/jugadores/aitor-paredes-casamichana",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Yeray",
           "number": "5",
+          "position": "Defensa",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/yeray-alvarez-lopez_L.png",
-          "url": "https://www.athletic-club.eus/jugadores/yeray-alvarez-lopez",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Areso",
           "number": "12",
+          "position": "Defensa",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/jesus-areso-blanco.png",
-          "url": "https://www.athletic-club.eus/jugadores/jesus-areso-blanco",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Laporte",
           "number": "14",
+          "position": "Defensa",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/aymeric-laporte.png",
-          "url": "https://www.athletic-club.eus/jugadores/aymeric-laporte",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "H. Rincón",
           "number": "15",
+          "position": "Defensa",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/hugo-rincon-lumbreras.png",
-          "url": "https://www.athletic-club.eus/jugadores/hugo-rincon-lumbreras",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Yuri",
           "number": "17",
+          "position": "Defensa",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/yuri-berchiche-izeta.png",
-          "url": "https://www.athletic-club.eus/jugadores/yuri-berchiche-izeta",
-          "position": null
-        },
-        {
-          "name": "Johaneko",
-          "number": "31",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/johaneko-louis-jean_L.png",
-          "url": "https://www.athletic-club.eus/jugadores/johaneko-louis-jean",
-          "position": null
-        },
-        {
-          "name": "Egiluz",
-          "number": null,
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/unai-eguiluz-arroyo.png",
-          "url": "https://www.athletic-club.eus/jugadores/unai-eguiluz-arroyo",
-          "position": null
-        },
-        {
-          "name": "Prados",
-          "number": "6",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/benat-prados-diaz.png",
-          "url": "https://www.athletic-club.eus/jugadores/benat-prados-diaz",
-          "position": "Centrocampista"
-        },
-        {
-          "name": "O. Sancet",
-          "number": "8",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/oihan-sancet-tirapu.png",
-          "url": "https://www.athletic-club.eus/jugadores/oihan-sancet-tirapu",
-          "position": null
-        },
-        {
-          "name": "R. de Galarreta",
-          "number": "16",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/inigo-ruiz-de-galarreta-etxeberria.png",
-          "url": "https://www.athletic-club.eus/jugadores/inigo-ruiz-de-galarreta-etxeberria",
-          "position": null
-        },
-        {
-          "name": "Jauregizar",
-          "number": "18",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/mikel-jauregizar-alboniga.png",
-          "url": "https://www.athletic-club.eus/jugadores/mikel-jauregizar-alboniga",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Rego",
           "number": "20",
+          "position": "Defensa",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alejandro-rego-mora.png",
-          "url": "https://www.athletic-club.eus/jugadores/alejandro-rego-mora",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Gerenabarrena",
-          "number": "24",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/benat-gerenabarrena-zendoia.png",
-          "url": "https://www.athletic-club.eus/jugadores/benat-gerenabarrena-zendoia",
-          "position": null
+          "name": "Monreal",
+          "number": "30",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Canales",
-          "number": "28",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/peio-canales-urtasun.png",
-          "url": "https://www.athletic-club.eus/jugadores/peio-canales-urtasun",
-          "position": null
+          "name": "Johaneko",
+          "number": "31",
+          "position": "Defensa",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/johaneko-louis-jean_L.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Selton",
-          "number": "44",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/selton-sued-sanchez-camilo.png",
-          "url": "https://www.athletic-club.eus/jugadores/selton-sued-sanchez-camilo",
-          "position": null
+          "name": "Larrea",
+          "number": "36",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Berenguer",
-          "number": "7",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alejandro-berenguer-remiro.png",
-          "url": "https://www.athletic-club.eus/jugadores/alejandro-berenguer-remiro",
-          "position": "Delantero"
+          "name": "Prados",
+          "number": "6",
+          "position": "Centrocampista",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/benat-prados-diaz.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Williams",
-          "number": "9",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/inaki-williams-arthuer.png",
-          "url": "https://www.athletic-club.eus/jugadores/inaki-williams-arthuer",
-          "position": null
+          "name": "O. Sancet",
+          "number": "8",
+          "position": "Centrocampista",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/oihan-sancet-tirapu.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Nico Williams",
-          "number": "10",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/nicholas-williams-arthuer.png",
-          "url": "https://www.athletic-club.eus/jugadores/nicholas-williams-arthuer",
-          "position": null
+          "name": "R. De Galarreta",
+          "number": "16",
+          "position": "Centrocampista",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/inigo-ruiz-de-galarreta-etxeberria.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Guruzeta",
-          "number": "11",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/gorka-guruzeta-rodriguez.png",
-          "url": "https://www.athletic-club.eus/jugadores/gorka-guruzeta-rodriguez",
-          "position": null
-        },
-        {
-          "name": "Maroan",
-          "number": "21",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/maroan-sannadi-harrouch.png",
-          "url": "https://www.athletic-club.eus/jugadores/maroan-sannadi-harrouch",
-          "position": null
-        },
-        {
-          "name": "Nico Serrano",
-          "number": "22",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/nicolas-serrano-galdeano.png",
-          "url": "https://www.athletic-club.eus/jugadores/nicolas-serrano-galdeano",
-          "position": null
+          "name": "Jauregizar",
+          "number": "18",
+          "position": "Centrocampista",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/mikel-jauregizar-alboniga.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Navarro",
           "number": "23",
+          "position": "Centrocampista",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/robert-navarro-munoz.png",
-          "url": "https://www.athletic-club.eus/jugadores/robert-navarro-munoz",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Djaló",
+          "name": "Gerenabarrena",
+          "number": "24",
+          "position": "Centrocampista",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/benat-gerenabarrena-zendoia.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
+        },
+        {
+          "name": "Selton",
+          "number": "44",
+          "position": "Centrocampista",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/selton-sued-sanchez-camilo.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
+        },
+        {
+          "name": "Berenguer",
+          "number": "7",
+          "position": "Delantero",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alejandro-berenguer-remiro.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
+        },
+        {
+          "name": "Williams",
+          "number": "9",
+          "position": "Delantero",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/inaki-williams-arthuer.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
+        },
+        {
+          "name": "Williams Jr",
+          "number": "10",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
+        },
+        {
+          "name": "Guruzeta",
+          "number": "11",
+          "position": "Delantero",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/gorka-guruzeta-rodriguez.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
+        },
+        {
+          "name": "Maroan",
+          "number": "21",
+          "position": "Delantero",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/maroan-sannadi-harrouch.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
+        },
+        {
+          "name": "Nico Serrano",
+          "number": "22",
+          "position": "Delantero",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/nicolas-serrano-galdeano.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
+        },
+        {
+          "name": "Djalo",
           "number": "25",
+          "position": "Delantero",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alvaro-djalo-dias-fernandes.png",
-          "url": "https://www.athletic-club.eus/jugadores/alvaro-djalo-dias-fernandes",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
+        },
+        {
+          "name": "Canales",
+          "number": "28",
+          "position": "Delantero",
+          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/peio-canales-urtasun.png",
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Imga",
           "number": "33",
+          "position": "Delantero",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/christian-imga-mitogo.png",
-          "url": "https://www.athletic-club.eus/jugadores/christian-imga-mitogo",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Vizcay",
           "number": "34",
+          "position": "Delantero",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/jesus-vizcay-hurtado.png",
-          "url": "https://www.athletic-club.eus/jugadores/jesus-vizcay-hurtado",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Conde",
           "number": "35",
+          "position": "Delantero",
           "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/aritz-conde-albiol.png",
-          "url": "https://www.athletic-club.eus/jugadores/aritz-conde-albiol",
-          "position": null
+          "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         }
       ]
     },
@@ -1378,12 +1385,237 @@
     },
     {
       "name": "RCD Espanyol",
-      "sourceUrl": "https://www.rcdespanyol.com/es/equipos/rcd-espanyol/1",
-      "checkedAt": "2026-12-26T05:11:29.812Z",
-      "status": "source-only",
-      "manager": null,
-      "managerSource": null,
-      "players": []
+      "sourceUrl": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad",
+      "checkedAt": "2026-12-26T05:11:30.000Z",
+      "status": "synced-laliga-fallback",
+      "manager": "Eder Sarabia",
+      "managerSource": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad",
+      "players": [
+        {
+          "name": "Àngel Fortuño",
+          "number": "1",
+          "position": "Portero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Dmitrovic",
+          "number": "13",
+          "position": "Portero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Llorenç",
+          "number": "31",
+          "position": "Portero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Gorosabel",
+          "number": "2",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Quilindschy",
+          "number": "3",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Urko",
+          "number": "4",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Riedel",
+          "number": "5",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Cabrera",
+          "number": "6",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Nuñez",
+          "number": "14",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Vanja",
+          "number": "16",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "R. Hinojo",
+          "number": "21",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "El Hilali",
+          "number": "23",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Timera",
+          "number": "27",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Jose Angel",
+          "number": "32",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Puado",
+          "number": "7",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Edu Expósito",
+          "number": "8",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Pol Lozano",
+          "number": "10",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Bryan",
+          "number": "15",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "G. Moscardo",
+          "number": "20",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Bauza",
+          "number": "26",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Jan Peries",
+          "number": "33",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "A. Santiago",
+          "number": "36",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Roberto",
+          "number": "9",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Pere Milla",
+          "number": "11",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Jofre",
+          "number": "17",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Marcos",
+          "number": "18",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Kike G.",
+          "number": "19",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Cala",
+          "number": "22",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Dolan",
+          "number": "24",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Javi H.",
+          "number": "28",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Mullerat",
+          "number": "29",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        },
+        {
+          "name": "Makar",
+          "number": "34",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
+        }
+      ]
     },
     {
       "name": "RCD Mallorca",
@@ -1771,193 +2003,263 @@
     },
     {
       "name": "Sevilla FC",
-      "sourceUrl": "https://sevillafc.es/es/equipos/primer-equipo",
-      "checkedAt": "2026-12-26T05:11:29.815Z",
-      "status": "retained",
-      "manager": "Luis García",
-      "managerSource": "https://sevillafc.es/es/equipos/primer-equipo",
+      "sourceUrl": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad",
+      "checkedAt": "2026-12-26T05:11:30.000Z",
+      "status": "synced-laliga-fallback",
+      "manager": "Luis Garcia",
+      "managerSource": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad",
       "players": [
         {
           "name": "Odysseas",
           "number": "1",
+          "position": "Portero",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19731c/VLAHODIMOS.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/o-vlachodimos",
-          "position": "Portero"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Fran González",
           "number": "13",
+          "position": "Portero",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197346/FRAN.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/fran-gonzalez",
-          "position": "Portero"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Rafa Romero",
           "number": "33",
+          "position": "Portero",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19736d/RAFA_ROMERO.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/rafael-romero",
-          "position": "Portero"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Iglesias",
           "number": "2",
+          "position": "Defensa",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197398/JUAN_IGLESIAS.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/juan-iglesias",
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Julio Díaz",
           "number": "3",
+          "position": "Defensa",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1973bb/JULIO_DIAZ.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/julio-diaz",
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Kike Salas",
           "number": "4",
+          "position": "Defensa",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1973de/KIKE_SALAS.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/kike-salas",
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
-          "name": "A. CASTRÍN",
+          "name": "A. Castrin",
           "number": "5",
+          "position": "Defensa",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/08/14/6a7ecca3/Castrin.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/andres-castrin",
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Sangante",
           "number": "12",
+          "position": "Defensa",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19743e/SANGANTE.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/a-sangante",
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
-          "name": "Fábio Cardoso",
+          "name": "Cardoso",
           "number": "15",
+          "position": "Defensa",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19746e/CARDOSO.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/fabio-cardoso",
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Suazo",
           "number": "17",
+          "position": "Defensa",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19748e/SUAZO.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/g-suazo",
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Carmona",
           "number": "22",
+          "position": "Defensa",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1974ac/CARMONA.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/jose-angel-carmona",
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Marcao",
           "number": "23",
+          "position": "Defensa",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1974f0/MARCAO.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/marcao",
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
+        },
+        {
+          "name": "Manuel Ángel",
+          "number": "26",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
+        },
+        {
+          "name": "Iker Muñoz",
+          "number": "34",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
+        },
+        {
+          "name": "Tamiou K.",
+          "number": "45",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
+        },
+        {
+          "name": "Adrian",
+          "number": "48",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Agoumé",
           "number": "6",
+          "position": "Centrocampista",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197511/AGOUME.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/l-agoume",
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Kochorashvili",
           "number": "8",
+          "position": "Centrocampista",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197532/KOCHORASHVILI.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/g-kochorashvili",
-          "position": "Centrocampista"
-        },
-        {
-          "name": "Vargas",
-          "number": "11",
-          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19754f/VARGAS.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/r-vargas",
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Manu Bueno",
           "number": "14",
+          "position": "Centrocampista",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197574/MANU_BUENO.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/manu-bueno",
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Guridi",
           "number": "18",
+          "position": "Centrocampista",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19758c/GURIDI.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/jon-guridi",
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Fofana",
           "number": "24",
+          "position": "Centrocampista",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1975ac/FOFANA.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/y-fofana",
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
+        },
+        {
+          "name": "Nico Guillen",
+          "number": "27",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
+        },
+        {
+          "name": "Edu Altozano",
+          "number": "39",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Alfon",
           "number": "7",
+          "position": "Delantero",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1975c0/ALFON.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/alfon-gonzalez",
-          "position": "Delantero"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Robbie Ure",
           "number": "9",
+          "position": "Delantero",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1975df/ROBBIE_URE.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/r-ure",
-          "position": "Delantero"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Peque",
           "number": "10",
+          "position": "Delantero",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197652/PEQUE.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/peque-fernandez",
-          "position": "Delantero"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
+        },
+        {
+          "name": "Vargas",
+          "number": "11",
+          "position": "Delantero",
+          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19754f/VARGAS.png?webp&q=70&size=-x640",
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Isaac",
           "number": "16",
+          "position": "Delantero",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b197677/ISAAC.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/isaac-romero",
-          "position": "Delantero"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Stassin",
           "number": "19",
+          "position": "Delantero",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b19769f/STASSIN.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/l-stassin",
-          "position": "Delantero"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
-          "name": "Félix",
+          "name": "Felix",
           "number": "20",
+          "position": "Delantero",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1976ba/FELIX.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/felix-correia",
-          "position": "Delantero"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
           "name": "Ejuke",
           "number": "21",
+          "position": "Delantero",
           "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1976db/EJUKE.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/c-ejuke",
-          "position": "Delantero"
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         },
         {
-          "name": "M.Sierra",
+          "name": "Jesús Cruz",
+          "number": "29",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
+        },
+        {
+          "name": "Miguel Sierra",
           "number": "30",
-          "image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/09/6b1976f4/MIGUEL_SIERRA.png?webp&q=70&size=-x640",
-          "url": "https://sevillafc.es/equipos/jugadores/miguel-angel",
-          "position": "Delantero"
+          "position": "Delantero",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
+        },
+        {
+          "name": "Ibra",
+          "number": "37",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
+        },
+        {
+          "name": "Jesuly",
+          "number": "38",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
+        },
+        {
+          "name": "Scuri",
+          "number": "46",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
         }
       ]
     },
@@ -2682,200 +2984,221 @@
     },
     {
       "name": "Deportivo Alavés",
-      "sourceUrl": "https://deportivoalaves.com/equipos/equipo-masculino",
-      "checkedAt": "2026-12-26T05:11:29.817Z",
-      "status": "retained",
-      "manager": null,
-      "managerSource": null,
+      "sourceUrl": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla",
+      "checkedAt": "2026-12-26T05:11:30.000Z",
+      "status": "synced-laliga-fallback",
+      "manager": "Sanchez Flores",
+      "managerSource": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla",
       "players": [
         {
-          "name": "Antonio Sivera",
+          "name": "Sivera",
           "number": "1",
+          "position": "Portero",
           "image": null,
-          "url": null,
-          "position": "Portero"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Adrián Rodríguez",
+          "name": "A. Rodriguez",
           "number": "13",
+          "position": "Portero",
           "image": null,
-          "url": null,
-          "position": "Portero"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Gregoire Swiderski",
+          "name": "Swiderski",
           "number": "31",
+          "position": "Portero",
           "image": null,
-          "url": null,
-          "position": "Portero"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Nicolás Valentini",
+          "name": "Montero",
+          "number": "33",
+          "position": "Portero",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
+        },
+        {
+          "name": "Valentini",
           "number": "2",
+          "position": "Defensa",
           "image": null,
-          "url": null,
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Youssef Enriquez",
+          "name": "Youssef",
           "number": "3",
+          "position": "Defensa",
           "image": null,
-          "url": null,
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Facundo Garcés",
+          "name": "F. Garcés",
           "number": "5",
+          "position": "Defensa",
           "image": null,
-          "url": null,
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Hugo Novoa",
+          "name": "Ángel P.",
+          "number": "7",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
+        },
+        {
+          "name": "Novoa",
           "number": "12",
+          "position": "Defensa",
           "image": null,
-          "url": null,
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Nahuel Tenaglia",
+          "name": "N. Tenaglia",
           "number": "14",
+          "position": "Defensa",
           "image": null,
-          "url": null,
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Ville Koski",
+          "name": "Koski",
           "number": "16",
+          "position": "Defensa",
           "image": null,
-          "url": null,
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Jonny Otto",
+          "name": "J. Otto",
           "number": "17",
+          "position": "Defensa",
           "image": null,
-          "url": null,
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
+        },
+        {
+          "name": "Mikel R.",
+          "number": "18",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
           "name": "Xanet Olaiz",
           "number": "27",
+          "position": "Defensa",
           "image": null,
-          "url": null,
-          "position": "Defensa"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
+        },
+        {
+          "name": "Ballestero",
+          "number": "30",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
+        },
+        {
+          "name": "M. De Aramaiona",
+          "number": "32",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
           "name": "Denis Suárez",
           "number": "4",
+          "position": "Centrocampista",
           "image": null,
-          "url": null,
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Ander Guevara",
+          "name": "Guevara",
           "number": "6",
+          "position": "Centrocampista",
           "image": null,
-          "url": null,
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Ángel Pérez",
-          "number": "7",
-          "image": null,
-          "url": null,
-          "position": "Centrocampista"
-        },
-        {
-          "name": "Antonio Blanco",
+          "name": "Blanco",
           "number": "8",
+          "position": "Centrocampista",
           "image": null,
-          "url": null,
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Carles Aleñá",
+          "name": "C. Aleñá",
           "number": "10",
+          "position": "Centrocampista",
           "image": null,
-          "url": null,
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Mikel Rodríguez",
-          "number": "18",
-          "image": null,
-          "url": null,
-          "position": "Centrocampista"
-        },
-        {
-          "name": "Pablo Ibañez",
+          "name": "Ibáñez",
           "number": "19",
+          "position": "Centrocampista",
           "image": null,
-          "url": null,
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Abderrahmane Rebbach",
+          "name": "A. Rebbach",
           "number": "21",
+          "position": "Centrocampista",
           "image": null,
-          "url": null,
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Miguel Rodríguez",
-          "number": "22",
-          "image": null,
-          "url": null,
-          "position": "Centrocampista"
-        },
-        {
-          "name": "Carlos Protesoni",
+          "name": "C. Protesoni",
           "number": "23",
+          "position": "Centrocampista",
           "image": null,
-          "url": null,
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
           "name": "Selu Diallo",
           "number": "24",
+          "position": "Centrocampista",
           "image": null,
-          "url": null,
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Izei Hernández",
+          "name": "Izei",
           "number": "29",
+          "position": "Centrocampista",
           "image": null,
-          "url": null,
-          "position": "Centrocampista"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Mariano Díaz",
+          "name": "Mariano",
           "number": "9",
+          "position": "Delantero",
           "image": null,
-          "url": null,
-          "position": "Delantero"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Toni Martínez",
+          "name": "T. Martínez",
           "number": "11",
+          "position": "Delantero",
           "image": null,
-          "url": null,
-          "position": "Delantero"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
           "name": "Lucas Boyé",
           "number": "15",
+          "position": "Delantero",
           "image": null,
-          "url": null,
-          "position": "Delantero"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         },
         {
-          "name": "Aitor Mañas",
+          "name": "Mañas",
           "number": "20",
+          "position": "Delantero",
           "image": null,
-          "url": null,
-          "position": "Delantero"
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
+        },
+        {
+          "name": "Miguel",
+          "number": "22",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
         }
       ]
     },
