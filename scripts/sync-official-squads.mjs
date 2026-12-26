@@ -23,16 +23,24 @@ function parsePlayers(html, base, club) {
     const inner = match[3] || "";
     const imgMatch = inner.match(/<img\b[^>]*(?:src|data-src)=["']([^"']+)["'][^>]*>/i);
     const alt = inner.match(/<img\b[^>]*alt=["']([^"']*)["'][^>]*>/i)?.[1] || "";
-    const normalProfile = /\/jugadores\/|\/jugador\/|\/player\/|\/equipo\/jugador\/|\/primer-equipo\/jugador\/|\/equipos\/jugadores\/|\/plantilla\//.test(path);
-    const specialProfile = (club.name === "Valencia CF" || club.name === "CA Osasuna") && Boolean(imgMatch);
+    const normalProfile = club.name === "Real Sociedad"
+      ? path.startsWith("/es/equipo/jugador/")
+      : /\/jugadores\/|\/jugador\/|\/player\/|\/equipo\/jugador\/|\/primer-equipo\/jugador\/|\/equipos\/jugadores\/|\/plantilla\//.test(path);
+    const osasunaProfile = club.name === "CA Osasuna" && url.hostname === "www.osasuna.es" && /^\/[a-z0-9-]+$/.test(path) && /title=["']/.test(match[1]);
+    const specialProfile = (club.name === "Valencia CF" && Boolean(imgMatch)) || osasunaProfile;
     if (!normalProfile && !specialProfile) continue;
     const image = imgMatch ? absolute(imgMatch[1], base) : null;
     const visible = clean(inner).replace(/\b(Portero|Defensa|Delantero|Centrocampista|Mediocampista|Atacante)\b/gi, " ")
       .replace(/\b(Spain|Argentina|England|France|Brazil|Netherlands|Germany|Portugal|Uruguay|North Macedonia)\b/gi, " ")
-      .replace(/\b\d{1,2}\b/g, " ").replace(/\s+/g, " ").trim();
+      .replace(/^\d+\s*/, "").replace(/\b\d{1,2}\b/g, " ").replace(/\s+/g, " ").trim();
+    const anchorTitle = match[1].match(/title=["']([^"']+)["']/i)?.[1] || "";
     let name = clean(alt).replace(/^\d+[-_ ]*/, "").replace(/[-_]+/g, " ").trim();
+    if (club.name === "CA Osasuna" && anchorTitle) name = clean(anchorTitle);
+    if (club.name === "FC Barcelona" && /blue|red|banner|fitxes/i.test(name)) name = visible;
+    if (club.name === "RC Celta" && (!name || name === "Ver ficha")) name = decode(path.split("/").filter(Boolean).pop() || "").replace(/-/g, " ");
     if (!name || name === "#" || name.toLowerCase() === "null" || name.length > 50) name = visible;
-    name = name.replace(/\b\d{1,2}\b/g, " ").replace(/\s+/g, " ").trim();
+    name = name.replace(/([a-záéíóúñ])([A-ZÁÉÍÓÚÑ])/g, "$1 $2");
+    if (/tickets|sponsor|partner|store|shop|entradas|tienda|patrocinador|camiseta|buscar|entrar|escudo|plantilla|mouri|entrenador|coach/i.test(name)) continue;
     if (!name || name.length < 2 || name.length > 50 || /tickets|sponsor|partner|store|shop|entradas|tienda|patrocinador|camiseta|buscar|entrar|escudo|plantilla|mouri|entrenador|coach/i.test(name)) continue;
     if (seen.has(href)) continue;
     seen.add(href);
