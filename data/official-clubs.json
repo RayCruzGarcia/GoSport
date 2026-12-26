@@ -179,5 +179,7 @@
       "website": "https://www.malagacf.com/",
       "squad": "https://www.malagacf.com/malaga-club-de-futbol"
     }
-  ]
+  ],
+  "syncIntervalHours": 6,
+  "lastRegistryRevision": "1"
 }
