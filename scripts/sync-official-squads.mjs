@@ -52,18 +52,25 @@ function parsePlayers(html, base, club) {
 
 const results = await Promise.all(registry.clubs.map(async club => {
   const checkedAt = new Date().toISOString();
-  const sourceUrl = club.squad || club.website;
-  try {
-    const response = await fetch(sourceUrl, {
-      headers: { "user-agent": "GoSportOfficialSync/1.0 (+https://gosport-github-restored.vercel.app)" },
-      redirect: "follow", signal: AbortSignal.timeout(25000)
-    });
-    const html = await response.text();
-    if (!response.ok) throw new Error("HTTP " + response.status);
-    return { club, checkedAt, sourceUrl, finalUrl: response.url, players: parsePlayers(html, response.url, club), status: "ok" };
-  } catch (error) {
-    return { club, checkedAt, sourceUrl, players: [], status: "error", error: String(error?.message || error).slice(0, 250) };
+  const sources = [club.squad || club.website, club.fallbackSquad].filter(Boolean);
+  let lastError = null, lastResult = null;
+  for (const sourceUrl of sources) {
+    try {
+      const response = await fetch(sourceUrl, {
+        headers: { "user-agent": "GoSportOfficialSync/1.0 (+https://gosport-github-restored.vercel.app)" },
+        redirect: "follow", signal: AbortSignal.timeout(25000)
+      });
+      const html = await response.text();
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      const players = parsePlayers(html, response.url, club);
+      lastResult = { club, checkedAt, sourceUrl, finalUrl: response.url, players, status: "ok" };
+      if (players.length) return lastResult;
+    } catch (error) {
+      lastError = String(error?.message || error).slice(0, 250);
+    }
   }
+  if (lastResult) return lastResult;
+  return { club, checkedAt, sourceUrl: sources[0], players: [], status: "error", error: lastError || "No se pudo leer ninguna fuente" };
 }));
 
 const clubs = results.map(result => {
