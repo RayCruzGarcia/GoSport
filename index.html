@@ -106,8 +106,8 @@ const OFFICIAL_CLUBS={
 function clubOfficial(name){const n=String(name||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/\\s+/g," ").trim();return OFFICIAL_CLUBS[n]||OFFICIAL_CLUBS[n.replace(/ sad$/,"")]||null}
 async function loadClubFacts(name,title,key){
  const normOfficial=v=>String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\s+/g," ").trim();
- let registry=null,snapshot=null,squadData=null;
- try{const [a,b,c]=await Promise.all([fetch("/data/official-clubs.json",{cache:"no-store"}),fetch("/data/official-clubs-sync.json",{cache:"no-store"}),fetch("/data/official-squads.json",{cache:"no-store"})]);if(a.ok)registry=await a.json();if(b.ok)snapshot=await b.json();if(c.ok)squadData=await c.json()}catch(e){}
+ let registry=null,snapshot=null,squadData=null,honoursData=null;
+ try{const [a,b,c,d]=await Promise.all([fetch("/data/official-clubs.json",{cache:"no-store"}),fetch("/data/official-clubs-sync.json",{cache:"no-store"}),fetch("/data/official-squads.json",{cache:"no-store"}),fetch("/data/club-honours.json",{cache:"no-store"})]);if(a.ok)registry=await a.json();if(b.ok)snapshot=await b.json();if(c.ok)squadData=await c.json();if(d.ok)honoursData=await d.json()}catch(e){}
  const legacy=clubOfficial(name);
  const record=registry?.clubs?.find(c=>(c.aliases||[]).some(a=>normOfficial(a)===normOfficial(name))||normOfficial(c.name)===normOfficial(name));
  const squadRecord=squadData?.clubs?.find(c=>normOfficial(c.name)===normOfficial(record?.name||legacy?.name||name));
@@ -120,7 +120,9 @@ async function loadClubFacts(name,title,key){
  put("club-meta",(source?.founded?"Fundado en "+source.founded:"Año de fundación pendiente de verificación")+" · "+(source?.name||name)+" · "+(syncRecord?.status==="ok"?"Ficha institucional sincronizada":"Datos institucionales en actualización"));
  put("club-ground",ground?ground[0]+" · "+ground[1]:"Estadio y ciudad pendientes de verificación.");
  put("manager",source?.manager?"Entrenador: "+source.manager+" · Dato registrado en la sincronización del club ("+stamp+").":"Entrenador pendiente de confirmación en la última sincronización.");
- put("club-honours","El palmarés histórico se incorporará aquí con títulos, temporadas y trofeos verificados. No se mostrarán cifras sin confirmar.");
+ const honoursRecord=honoursData?.clubs?.find(c=>normOfficial(c.name)===normOfficial(source?.name||name));
+ const honoursEl=document.getElementById("club-honours-"+key);
+ if(honoursEl){const entries=(honoursRecord?.titles||[]).filter(t=>Number(t.count)>0);honoursEl.innerHTML=entries.length?entries.map(t=>'<div class="trophy-row"><div><b>'+esc(t.competition)+'</b><p>'+esc(String(t.count))+' '+(Number(t.count)===1?'título':'títulos')+(t.lastSeason?' · Último: '+esc(t.lastSeason):'')+'</p>'+(t.seasons?.length?'<small>Temporadas: '+esc(t.seasons.join(' · '))+'</small>':'')+'</div></div>').join('')+'<p><small>Conteos separados por competición. Solo se muestran títulos con respaldo documental. Corte: '+esc(honoursData?.seasonReference||'sin fecha')+'.</small></p>':'<p>No se han encontrado títulos en las competiciones nacionales e internacionales incluidas en el registro. Esto no significa que el club carezca de otros trofeos regionales o históricos.</p>';} 
  const info=document.querySelector("#clubDetailContent .club-info:nth-child(4)");
  if(info)info.innerHTML="<h3>📊 Información del club</h3><p>"+(syncRecord?.description?esc(syncRecord.description):"Perfil deportivo de "+esc(source?.name||name)+".")+"</p><p><small>Última sincronización: "+esc(stamp)+". Datos integrados en GoSport.</small></p>";
  const img=document.getElementById("stadium-image-"+key);
