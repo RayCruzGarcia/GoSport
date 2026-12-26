@@ -2,12 +2,12 @@
   "version": 1,
   "competition": "LaLiga EA Sports",
   "season": "2026/27",
-  "syncedAt": "2026-12-26T05:14:43.609Z",
+  "syncedAt": "2026-12-26T13:20:40.190Z",
   "clubs": [
     {
       "name": "Athletic Club",
       "sourceUrl": "https://www.laliga.com/en-US/clubs/athletic-club/squad",
-      "checkedAt": "2026-12-26T05:14:41.896Z",
+      "checkedAt": "2026-12-26T13:20:38.409Z",
       "status": "retained",
       "manager": "Terzic",
       "managerSource": "https://www.laliga.com/en-US/clubs/athletic-club/squad",
@@ -234,7 +234,7 @@
     {
       "name": "Atlético de Madrid",
       "sourceUrl": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
-      "checkedAt": "2026-12-26T05:14:41.923Z",
+      "checkedAt": "2026-12-26T13:20:38.446Z",
       "status": "synced",
       "manager": "Diego Pablo Simeone",
       "managerSource": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
@@ -412,7 +412,7 @@
     {
       "name": "FC Barcelona",
       "sourceUrl": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
-      "checkedAt": "2026-12-26T05:14:41.924Z",
+      "checkedAt": "2026-12-26T13:20:38.447Z",
       "status": "synced",
       "manager": "Hansi Flick",
       "managerSource": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
@@ -625,7 +625,7 @@
     {
       "name": "Real Madrid",
       "sourceUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-      "checkedAt": "2026-12-26T05:14:41.925Z",
+      "checkedAt": "2026-12-26T13:20:38.448Z",
       "status": "synced",
       "manager": "José Mourinho",
       "managerSource": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
@@ -817,7 +817,7 @@
     {
       "name": "Real Betis",
       "sourceUrl": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
-      "checkedAt": "2026-12-26T05:14:41.926Z",
+      "checkedAt": "2026-12-26T13:20:38.450Z",
       "status": "synced",
       "manager": "Manuel Pellegrini",
       "managerSource": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
@@ -1016,7 +1016,7 @@
     {
       "name": "Rayo Vallecano",
       "sourceUrl": "https://www.rayovallecano.es/jugadores",
-      "checkedAt": "2026-12-26T05:14:41.927Z",
+      "checkedAt": "2026-12-26T13:20:38.451Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -1208,7 +1208,7 @@
     {
       "name": "RC Celta",
       "sourceUrl": "https://rccelta.es/equipos/primer-equipo/",
-      "checkedAt": "2026-12-26T05:14:41.928Z",
+      "checkedAt": "2026-12-26T13:20:38.452Z",
       "status": "retained",
       "manager": null,
       "managerSource": null,
@@ -1386,7 +1386,7 @@
     {
       "name": "RCD Espanyol",
       "sourceUrl": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad",
-      "checkedAt": "2026-12-26T05:14:41.929Z",
+      "checkedAt": "2026-12-26T13:20:38.453Z",
       "status": "retained",
       "manager": "Eder Sarabia",
       "managerSource": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad",
@@ -1620,7 +1620,7 @@
     {
       "name": "RCD Mallorca",
       "sourceUrl": "https://www.rcdmallorca.es/jugadores",
-      "checkedAt": "2026-12-26T05:14:41.929Z",
+      "checkedAt": "2026-12-26T13:20:38.454Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -1819,7 +1819,7 @@
     {
       "name": "Real Sociedad",
       "sourceUrl": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
-      "checkedAt": "2026-12-26T05:14:41.931Z",
+      "checkedAt": "2026-12-26T13:20:38.456Z",
       "status": "synced",
       "manager": "Pellegrino Matarazzo",
       "managerSource": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
@@ -2004,7 +2004,7 @@
     {
       "name": "Sevilla FC",
       "sourceUrl": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad",
-      "checkedAt": "2026-12-26T05:14:41.932Z",
+      "checkedAt": "2026-12-26T13:20:38.457Z",
       "status": "retained",
       "manager": "Luis Garcia",
       "managerSource": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad",
@@ -2266,7 +2266,7 @@
     {
       "name": "Valencia CF",
       "sourceUrl": "https://www.valenciacf.com/plantilla-primer-equipo",
-      "checkedAt": "2026-12-26T05:14:41.932Z",
+      "checkedAt": "2026-12-26T13:20:38.458Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -2458,7 +2458,7 @@
     {
       "name": "Villarreal CF",
       "sourceUrl": "https://villarrealcf.es/primer-equipo/",
-      "checkedAt": "2026-12-26T05:14:41.933Z",
+      "checkedAt": "2026-12-26T13:20:38.459Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -2629,7 +2629,7 @@
     {
       "name": "Getafe CF",
       "sourceUrl": "https://www.getafecf.com/plantilla",
-      "checkedAt": "2026-12-26T05:14:41.934Z",
+      "checkedAt": "2026-12-26T13:20:38.459Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -2807,7 +2807,7 @@
     {
       "name": "Girona FC",
       "sourceUrl": "https://www.gironafc.cat/es/primer-equipo-masculino",
-      "checkedAt": "2026-12-26T05:14:41.934Z",
+      "checkedAt": "2026-12-26T13:20:38.460Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -2985,7 +2985,7 @@
     {
       "name": "Deportivo Alavés",
       "sourceUrl": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla",
-      "checkedAt": "2026-12-26T05:14:41.935Z",
+      "checkedAt": "2026-12-26T13:20:38.461Z",
       "status": "retained",
       "manager": "Sanchez Flores",
       "managerSource": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla",
@@ -3205,7 +3205,7 @@
     {
       "name": "CA Osasuna",
       "sourceUrl": "https://www.laliga.com/clubes/c-a-osasuna/plantilla",
-      "checkedAt": "2026-12-26T05:14:41.935Z",
+      "checkedAt": "2026-12-26T13:20:38.461Z",
       "status": "retained",
       "manager": "Jagoba Arrasate",
       "managerSource": "https://www.laliga.com/clubes/c-a-osasuna/plantilla",
@@ -3411,7 +3411,7 @@
     {
       "name": "Elche CF",
       "sourceUrl": "https://www.elchecf.es/plantilla",
-      "checkedAt": "2026-12-26T05:14:41.936Z",
+      "checkedAt": "2026-12-26T13:20:38.462Z",
       "status": "synced",
       "manager": "Eduardo Coudet",
       "managerSource": "https://www.elchecf.es/noticias/eduardo-coudet-nuevo-entrenador-del-elche-cf",
@@ -3617,7 +3617,7 @@
     {
       "name": "Levante UD",
       "sourceUrl": "https://www.levanteud.com/plantilla",
-      "checkedAt": "2026-12-26T05:14:41.936Z",
+      "checkedAt": "2026-12-26T13:20:38.462Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -3802,7 +3802,7 @@
     {
       "name": "Málaga CF",
       "sourceUrl": "https://www.malagacf.com/malaga-club-de-futbol",
-      "checkedAt": "2026-12-26T05:14:41.937Z",
+      "checkedAt": "2026-12-26T13:20:38.463Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
