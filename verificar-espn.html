@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<title>GoSport | Verificación ESPN Deportes</title>
+<style>
+:root{color-scheme:dark;--bg:#07111f;--panel:#111e30;--line:#293b53;--muted:#a6b5c9;--red:#ed174c;--green:#26c281}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 20% 0%,#142943 0,#07111f 55%);color:#f5f7fb;font:16px system-ui,Arial,sans-serif}
+header{border-bottom:1px solid var(--line);padding:18px 16px}.wrap{max-width:1000px;margin:auto;padding:18px}
+.brand{font-weight:900;letter-spacing:.12em;color:#fff}.brand span{color:var(--red)}h1{font-size:clamp(27px,5vw,42px);margin:12px 0 6px}.muted{color:var(--muted);line-height:1.55}
+.layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,1fr);gap:16px}
+.card{background:rgba(17,30,48,.96);border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}
+.player{aspect-ratio:16/9;background:linear-gradient(135deg,#050a12,#101b2a);border:1px solid #344b67;border-radius:12px;display:grid;place-items:center;text-align:center;padding:20px}
+.play{height:62px;width:62px;border-radius:50%;background:var(--red);display:grid;place-items:center;margin:0 auto 14px;font-size:25px}
+.btn{display:inline-block;text-decoration:none;background:var(--red);color:white;padding:12px 16px;border-radius:10px;font-weight:750;margin:8px 6px 0 0}.btn.alt{background:#263c57}
+.tag{display:inline-block;padding:5px 9px;border-radius:30px;background:#3b202d;color:#ff9ab2;font-size:12px;font-weight:800}
+.row{padding:13px 0;border-top:1px solid var(--line)}a{color:#9bc8ff;overflow-wrap:anywhere}
+.note{font-size:13px;color:var(--muted)}footer{text-align:center;padding:20px;color:var(--muted);font-size:12px}
+@media(max-width:720px){.layout{grid-template-columns:1fr}.wrap{padding:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand">GO<span>SPORT</span></div><div class="muted">Centro de verificación de señales deportivas</div></div></header>
+<main class="wrap">
+<h1>ESPN Deportes</h1>
+<p class="muted">Comprobación de identidad de canal y documentación de posibles retransmisiones no autorizadas.</p>
+<div class="layout">
+<section class="card">
+<span class="tag">Reproductor de referencia</span><h2>Vista de reproducción</h2>
+<div class="player"><div><div class="play">▶</div><strong>ESPN · acceso oficial</strong><p class="muted">La emisión oficial se abre en el sitio de ESPN. Esta página no retransmite ni incorpora señales de terceros.</p><a class="btn" href="https://www.espn.com/watch/" target="_blank" rel="noopener noreferrer">Abrir ESPN Watch</a></div></div>
+<p class="note">Si tienes acceso autorizado, compara allí el nombre, el logotipo y la programación de ESPN Deportes. El reproductor oficial puede requerir inicio de sesión o proveedor de TV.</p>
+</section>
+<aside class="card">
+<span class="tag">Fuente investigada</span><h2>Referencia de GitHub</h2>
+<div class="row"><b>Proyecto</b><p class="muted">IPTV-org · catálogo de streams públicos</p></div>
+<div class="row"><b>Entrada reportada</b><p>ESPN Deportes HD (720p)</p></div>
+<div class="row"><b>Archivo de Estados Unidos</b><p><a href="https://github.com/iptv-org/iptv/blob/master/streams/us.m3u" target="_blank" rel="noopener noreferrer">Consultar us.m3u</a></p></div>
+<div class="row"><b>Repositorio</b><p><a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener noreferrer">Abrir IPTV-org</a></p></div>
+<p class="note">La etiqueta de un canal en un catálogo no confirma que el flujo funcione ni que su retransmisión esté autorizada. Por eso no se carga aquí una URL de reproducción de terceros.</p>
+</aside>
+</div>
+<section class="card" style="margin-top:16px"><h2>Documentar una posible infracción</h2><p class="muted">Guarda la URL de la página que ofrece la señal, fecha y hora, nombre exacto del canal y capturas de la oferta. No introduzcas credenciales en páginas sospechosas.</p><a class="btn" href="https://www.alliance4creativity.com/" target="_blank" rel="noopener noreferrer">ACE · información para denunciar</a></section>
+</main>
+<footer>GoSport · Herramienta de documentación. No aloja, almacena ni retransmite emisiones.</footer>
+</body></html>
