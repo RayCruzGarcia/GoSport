@@ -790,13 +790,6 @@
           "image": "https://assets.realmadrid.com/is/image/realmadrid/DIOMANDE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/yan-diomande",
           "position": "Delantero"
-        },
-        {
-          "name": "José Mourinho",
-          "number": null,
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/Mourinho_EQUIPO_CARITA_380x501%20%E2%80%93%201?$Desktop$&fit=wrap&wid=288&hei=384",
-          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/jose-mourinho",
-          "position": null
         }
       ]
     },
@@ -1752,13 +1745,6 @@
           "image": "https://cdn.realsociedad.eus//Uploads/jugadores/_3_job-ochieng.png",
           "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/job-nguono-ochieng",
           "position": "Delantero"
-        },
-        {
-          "name": "Pellegrino Matarazzo",
-          "number": null,
-          "image": "https://cdn.realsociedad.eus//Uploads/jugadores/matarazzo-copia250.png",
-          "url": "https://www.realsociedad.eus/es/equipo/jugador/real-sociedad/pellegrino-matarazzo",
-          "position": null
         }
       ]
     },
