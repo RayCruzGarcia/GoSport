@@ -20,6 +20,7 @@ function meta(html) {
   return decode(tag.match(/content=["']([^"']*)/i)?.[1] || "");
 }
 async function syncClub(club) {
+  const checkedAt = new Date().toISOString();
   const sources = [club.squad || club.website, club.fallbackSquad].filter(Boolean);
   let lastError = null;
   for (const sourceUrl of sources) {
