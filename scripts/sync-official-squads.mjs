@@ -33,7 +33,7 @@ function parsePlayers(html, base, club) {
     let name = clean(alt).replace(/^\d+[-_ ]*/, "").replace(/[-_]+/g, " ").trim();
     if (!name || name === "#" || name.toLowerCase() === "null" || name.length > 50) name = visible;
     name = name.replace(/\b\d{1,2}\b/g, " ").replace(/\s+/g, " ").trim();
-    if (!name || name.length < 2 || name.length > 50 || /tickets|sponsor|partner|store|shop|entradas|tienda|patrocinador|camiseta/i.test(name)) continue;
+    if (!name || name.length < 2 || name.length > 50 || /tickets|sponsor|partner|store|shop|entradas|tienda|patrocinador|camiseta|buscar|entrar|escudo|plantilla|mouri|entrenador|coach/i.test(name)) continue;
     if (seen.has(href)) continue;
     seen.add(href);
     const number = (clean(inner).match(/\b(\d{1,2})\b/) || [])[1] || null;
