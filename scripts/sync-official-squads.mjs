@@ -76,7 +76,7 @@ const output = {
   version: 1, competition: registry.competition, season: registry.season,
   syncedAt: new Date().toISOString(), clubs
 };
-await fs.writeFile(dataPath, JSON.stringify(output, null, 2) + "\\n");
+await fs.writeFile(dataPath, JSON.stringify(output, null, 2) + "\n");
 const freshCount = results.filter(x => x.players.length).length;
 console.log("GoSport official squads: " + freshCount + "/" + results.length + " pages returned player cards.");
 for (const result of results) console.log((result.players.length ? "SYNCED " : "NO NEW PLAYERS ") + result.club.name + ": " + result.players.length);
