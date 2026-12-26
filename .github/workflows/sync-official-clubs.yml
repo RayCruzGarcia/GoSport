@@ -8,7 +8,7 @@ on:
       - '.github/workflows/sync-official-clubs.yml'
   workflow_dispatch:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "19 */6 * * *"
 
 permissions:
   contents: write
