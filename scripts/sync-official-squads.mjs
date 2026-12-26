@@ -34,8 +34,9 @@ function parsePlayers(html, base, club) {
       .replace(/\b(Spain|Argentina|England|France|Brazil|Netherlands|Germany|Portugal|Uruguay|North Macedonia)\b/gi, " ")
       .replace(/^\d+\s*/, "").replace(/\b\d{1,2}\b/g, " ").replace(/\s+/g, " ").trim();
     const anchorTitle = match[1].match(/title=["']([^"']+)["']/i)?.[1] || "";
-    let name = clean(alt).replace(/^\d+[-_ ]*/, "").replace(/[-_]+/g, " ").trim();
+    let name = club.name === "RC Celta" ? decode(path.split("/").filter(Boolean).pop() || "").replace(/-/g, " ") : clean(alt).replace(/^\\d+[-_ ]*/, "").replace(/[-_]+/g, " ").trim();
     if (club.name === "CA Osasuna" && anchorTitle) name = clean(anchorTitle);
+    if (club.name === "CA Osasuna" && /jagoba|alkiza/i.test(name)) continue;
     if (club.name === "FC Barcelona" && /blue|red|banner|fitxes/i.test(name)) name = visible;
     if (club.name === "RC Celta" && (!name || name === "Ver ficha")) name = decode(path.split("/").filter(Boolean).pop() || "").replace(/-/g, " ");
     if (!name || name === "#" || name.toLowerCase() === "null" || name.length > 50) name = visible;
