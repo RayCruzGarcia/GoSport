@@ -1,0 +1,1406 @@
+{
+  "version": 1,
+  "competition": "LaLiga EA Sports",
+  "season": "2026/27",
+  "syncedAt": "2026-12-26T05:05:41.352Z",
+  "total": 20,
+  "successful": 19,
+  "failed": 1,
+  "clubs": [
+    {
+      "name": "Athletic Club",
+      "sourceUrl": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/plantilla/",
+      "checkedAt": "2026-12-26T05:05:39.104Z",
+      "status": "error",
+      "error": "HTTP 403"
+    },
+    {
+      "name": "Atlético de Madrid",
+      "sourceUrl": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
+      "finalUrl": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
+      "canonical": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
+      "checkedAt": "2026-12-26T05:05:39.145Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Plantilla del Atlético de Madrid: temporada 2026-2027",
+      "description": "",
+      "headings": [
+        "Atlético de Madrid",
+        "&Uacute;LTIMAS NOTICIAS"
+      ],
+      "jsonLd": [],
+      "text": "Plantilla del Atlético de Madrid: temporada 2026-2027 Patrocinadores principales Atlético de Madrid ENTRADAS TIENDAS HAZTE SOCIO HOSPITALITY & EVENTS TOUR Y MUSEO ES --> Ir a atleticodemadrid.com EN ENTRADAS TIENDAS HAZTE SOCIO HOSPITALITY & EVENTS TOUR Y MUSEO ENTRADAS TIENDAS HAZTE SOCIO HOSPITALITY & EVENTS TOUR Y MUSEO EQUIPOS Primer equipo masculino Primer equipo femenino Academia AFICIONADOS Hazte socio Abonos Área personal Senado Peñas Normativa Noticias VIP Y EVENTOS ACADEMIA ¿Qué es la Academia? Campus Escuelas de Tecnificación Experiencias internacionales Sistema de Protección a la Infancia RIYADH AIR METROPOLITANO Nuestro estadio Cómo llegar Tour, Museo y Fan Moments Vip y eventos Restauración Galerías Vídeos Noticias CLUB Historia Ética y Cumplimiento Sede electrónica Fundación Atlético de Madrid Sostenibilidad ¡Contamos contigo! Contacto y horarios Noticias Galerías Vídeos FUNDACIÓN ATLÉTICO DE MADRID WE LOVE FOOTBALL TOUR, MUSEO Y FAN MOMENTS INDI PARK ATLETI LAB EQUIPOS Primer equipo masculino Plantilla y estadísticas Calendario completo Noticias Fotogalerías Vídeos Patrocinadores Histórico de Plantillas Primer equipo femenino Academia EQUIPOS Primer equipo masculino Primer equipo femenino Academia Primer equipo masculino Plantilla y estadísticas Calendario completo Noticias Fotogalerías Vídeos Patrocinadores Histórico de Plantillas 1 J. MUSSO 13 OBLAK 25 ESQUIVEL 17 HANCKO 18 MARC PUBILL 21 ROMERO 22 GRIMALDO 24 LE NORMAND 30 D. MARTÍNEZ 3 OBED VARGAS 4 MENDOZA 5 JOHNNY 6 KOKE 7 KANG IN 8 BARRIOS 10 ÁLEX B. 14 M. LLORENTE 16 ARNAU ORTIZ 20 GIULIANO 23 HJULMAND 9 SØRLOTH 11 LOOKMAN 15 J. DAVID 19 J. ALVAREZ CUERPO TÉCNICO Diego Pablo Simeone Entrenador Pablo Vercellone Preparador de porteros Luis Piñedo Betrián Preparador físico Gustavo López Asistente de entrenador Hernán Bonvicini Asistente de entrenador Gabriel Fernández Arenas Asistente de entrenador ESTADÍSTICAS DEL EQUIPO LaLiga &Uacute;LTIMAS NOTICIAS 24 de diciembre, 2026 - 12:00 ¡Os deseamos una feliz y rojiblanca Navidad! 23 de diciembre, 2026 - 13:00 ‘Desmond 5.0’: estrenamos nuestro spot de Navidad 23 de diciembre, 2026 - 9:03 Se cumplen 15 años de Simeone al frente del banquillo rojiblanco 22 de diciembre, 2026 - 16:00 Celebramos nuestra tradicional comida de Navidad 22 de diciembre, 2026 - 12:00 Xènia Pérez recibió su placa por sus 100 partidos como rojiblanca CLASIFICACIÓN LaLiga Ver clasificación completa Ver clasificación completa UEFA Champions League Ver todos los patrocinadores ATLETI ENTRADAS HAZTE SOCIO TIENDAS TOUR & MUSEUM EN PRIMER EQUIPO MASCULINO PRIMER EQUIPO FEMENINO ACADEMIA AFICIONADOS PATROCINADORES CLUB RIYADH AIR METROPOLITANO FUNDACIÓN UNIVERSIDAD DESCARGA LA APP AVISO LEGAL BUZÓN ÉTICO POLÍTICA DE PRIVACIDAD POLÍTICA DE COOKIES CONTACTO Y HORARIOS ÁREA DE PRENSA"
+    },
+    {
+      "name": "FC Barcelona",
+      "sourceUrl": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
+      "finalUrl": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
+      "canonical": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
+      "checkedAt": "2026-12-26T05:05:39.147Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Jugadores -  Canal Oficial FC Barcelona",
+      "description": "Descubre la plantilla oficial del FC Barcelona. Te contamos todo lo que hay que saber sobre tus jugadores favoritos y el cuerpo técnico del Barça.",
+      "headings": [
+        "FC Barcelona - Primer Equipo",
+        "FC Barcelona First Team",
+        "Porteros",
+        "Defensas",
+        "Centrocampistas",
+        "Delanteros",
+        "Productos Barça",
+        "Club",
+        "Historia",
+        "Relacionado Con este contenido"
+      ],
+      "jsonLd": [
+        {
+          "@context": "http://schema.org",
+          "@type": "Organization",
+          "name": "FC Barcelona",
+          "logo": "https://www.fcbarcelona.es/resources/v14.2.2-9645/i/elements/fcb-meta-logo.png",
+          "url": "https://www.fcbarcelona.es",
+          "sameAs": [
+            "https://www.facebook.com/fcbarcelona",
+            "https://twitter.com/FCBarcelona_es",
+            "http://instagram.com/fcbarcelona",
+            "https://www.youtube.com/fcbarcelona",
+            "https://plus.google.com/116151548242653888082/posts",
+            "https://www.linkedin.com/company-beta/37347/",
+            "https://www.pinterest.es/fcbarcelona/"
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Barcelona, España",
+            "postalCode": "08028",
+            "streetAddress": "C. d'Aristides Maillol, 12"
+          }
+        },
+        {
+          "@context": "http://schema.org/",
+          "@type": "SportsTeam",
+          "sport": "Football",
+          "name": "FC Barcelona",
+          "athlete": [
+            {
+              "@type": "Person",
+              "name": "Marc ter Stegen",
+              "nationality": "Germany",
+              "birthDate": "30 April 1992",
+              "height": "187cm",
+              "weight": "88kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Iñaki Peña",
+              "nationality": "Spain",
+              "birthDate": "2 March 1999",
+              "height": "184cm",
+              "weight": "78kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Héctor Bellerín",
+              "nationality": "Spain",
+              "birthDate": "19 March 1995",
+              "height": "178cm",
+              "weight": "74kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Gerard Piqué",
+              "nationality": "Spain",
+              "birthDate": "2 February 1987",
+              "height": "194cm",
+              "weight": "85kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Ronald Araujo",
+              "nationality": "Uruguay",
+              "birthDate": "7 March 1999",
+              "height": "191cm",
+              "weight": "96kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Andreas Christensen",
+              "nationality": "Denmark",
+              "birthDate": "10 April 1996",
+              "height": "189cm",
+              "weight": "84kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Marcos Alonso",
+              "nationality": "Spain",
+              "birthDate": "28 December 1990",
+              "height": "188cm",
+              "weight": "84kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Jordi Alba",
+              "nationality": "Spain",
+              "birthDate": "21 March 1989",
+              "height": "170cm",
+              "weight": "68kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Jules Koundé",
+              "nationality": "France",
+              "birthDate": "12 November 1998",
+              "height": "181cm",
+              "weight": "84kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Eric García",
+              "nationality": "Spain",
+              "birthDate": "9 January 2001",
+              "height": "180cm",
+              "weight": "77kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Sergio Busquets",
+              "nationality": "Spain",
+              "birthDate": "16 July 1988",
+              "height": "189cm",
+              "weight": "74kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Pedri",
+              "nationality": "Spain",
+              "birthDate": "25 November 2002",
+              "height": "174cm",
+              "weight": "68kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Franck Kessie",
+              "nationality": "Cote D’Ivoire",
+              "birthDate": "19 December 1996",
+              "height": "183cm",
+              "weight": "90kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Sergi Roberto",
+              "nationality": "Spain",
+              "birthDate": "7 February 1992",
+              "height": "178cm",
+              "weight": "68kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Frenkie de Jong",
+              "nationality": "Netherlands",
+              "birthDate": "12 May 1997",
+              "height": "181cm",
+              "weight": "74kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Ousmane Dembélé",
+              "nationality": "France",
+              "birthDate": "15 May 1997",
+              "height": "178cm",
+              "weight": "67kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Robert Lewandowski",
+              "nationality": "Poland",
+              "birthDate": "21 August 1988",
+              "height": "186cm",
+              "weight": "81kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Ansu Fati",
+              "nationality": "Spain",
+              "birthDate": "31 October 2002",
+              "height": "178cm",
+              "weight": "66kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Ferran Torres",
+              "nationality": "Spain",
+              "birthDate": "29 February 2000",
+              "height": "182cm",
+              "weight": "80kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Memphis Depay",
+              "nationality": "Netherlands",
+              "birthDate": "13 February 1994",
+              "height": "178cm",
+              "weight": "78kg"
+            },
+            {
+              "@type": "Person",
+              "name": "Raphinha",
+              "nationality": "Brazil",
+              "birthDate": "14 December 1996",
+              "height": "176cm",
+              "weight": "69kg"
+            }
+          ]
+        }
+      ],
+      "text": "Jugadores - Canal Oficial FC Barcelona ⚽¡No te pierdas los próximos partidos! COMPRAR ENTRADAS FC Barcelona club badge user Culers Culers Culer Culer Premium Socio user Culers Login barca-monochrome Regístrate como Culer close Cerca Menu b-play Barça Play uniform Tienda ticket-full Entradas y Museo culers-ball Culers ticket-vip BARÇA BUSINESS Enlace externo document Barça Education ⚽¡No te pierdas los próximos partidos! COMPRAR ENTRADAS user Culers Culers Culer Culer Premium Socio user Culers Login barca-monochrome Regístrate como Culer close Cerca ES Escoge tu idioma Cerca English Català Castellano Visualizando Français 日本語 中文 filled-badge www Barça Escola El modelo de escuela del FC Barcelona dirigida a niños y niñas. Barça Fundació Web oficial de la Barça Foundation Barça Innovation Hub Barça Innovation Hub. El centro del conocimiento y la innovación deportiva. Barça Mobile La operadora de telefonia móvil virtual del FC Barcelona Espai Barça El espacio de deportes y entretenimiento más grande e innovador Memorial FC Barcelona Web Oficial del Memorial FC Barcelona Barça Vision Barça Vision revoluciona la experiencia de la afición con nuevos productos y servicios basados en los activos digitales del FC Barcelona a través de diversos formatos como NFTs, tokens de utilidad y metaverso. Barça Official Store Camp Nou Visita ahora la Barça Official Store Camp Nou Barça Penyes Toda la información oficial de las Peñas del FC Barcelona Agrupació Jugadors La entidad que une ex futbolistas de todas las categorías del FC Barcelona. Barça Players ¡Encuentra todos los jugadores/as que han pasado por la historia del Barça! FC Barcelona Desplaçaments Viaja con el Barça y preocúpate sólo de animar a tu equipo. Barça Rookies Los fans más especiales del Barça! FC Barcelona club badge Entradas y Museo label.share.caretdown Fútbol masculino VIP Fútbol masculino Tours & Museo Baloncesto masculino Fútbol femenino Balonmano Fútbol Sala Hockey Patines Barça Atlètic Pista de hielo Packs y promociones Barça Business Barçaland Todo sobre entradas Tienda Culers Barça Play Primer equipo label.aria.caretdown Actualidad Calendario Entradas Resultados Clasificación Jugadores Fotos Palmarés Club label.aria.caretdown Cómo llegar Cat Culer Actualidad Agenda Revista Barça Organización Identidad Historia Fundación Centro de documentación Sostenibilidad La Masia Estatutos Instalaciones Barça Innovation Hub Transparencia y Compliance Protección infancia Servicios Prensa Accesibilidad Patrocinadores Nuestro olor Barça y Mujer Punt Lila Espai Barça Socios label.aria.caretdown Actualidad Renovación Carné 2027 Pase Temporada 2026/27 Atención al socio Trámites Online Trámites y gestiones Abonos Hacerse socio Ventajas y servicios Galería fotográfica OAE Síndico de Socios Seient Lliure FC Barcelona Desplaçaments Entradas fuera de casa Peñas Gol1957 Preguntas frecuentes Más equipos label.aria.caretdown Más equipos Fútbol Primer equipo Femenino Barça Atlètic Barça Legends Formativo masculino Formativo femenino F. Barça Genuine Campus Verano Baloncesto Primer Equipo Base Campus Verano Balonmano Primer Equipo Barça Atlètic Base Campus Verano Fútbol sala Primer equipo Barça Atlètic Base Campus Verano Hockey Patines Primer equipo Barça Atlètic Base Campus Verano Deportes Amateurs Información general Atletismo Baloncesto en silla de ruedas Hockey sobre hielo Hockey hierba Patinaje artístico Escuela de Patinaje Rugby Voleibol Apúntate a las amateurs Esports Noticias Jugadores Palmarés caret-down label.aria.caretdown Elige tu idioma English Català Castellano Français 日本語 中文 caret-down Webs del Barça Web Oficial del FC Barcelona Barça Escola Barça Fundació Espai Barça Barça Mobile Memorial FC Barcelona Barça Vision Barça Innovation Hub Descarga la App oficial del FC Barcelona label.aria.search Buscar Cerca Jugadores caret-down Primer equipo Actualidad Calendario Entradas Resultados Clasificación Jugadores Fotos Palmarés caret-down Club Cómo llegar Cat Culer Actualidad Agenda Revista Barça Organización plusicon más Junta Directiva Estructura ejecutiva Organigramas chevron-right label.aria.chevronright Órganos chevron-right label.aria.chevronright Documents chevron-right label.aria.chevronright Comisiones y órganos chevron-right label.aria.chevronright Organización Identidad plusicon más Barça Academy Más que un club Masia 360 La Masia Identidad Historia plusicon más Década a década Presidentes Jugadores de leyenda Entrenadores Centro de documentación Historia Fundación Centro de documentación Sostenibilidad La Masia Estatutos Instalaciones plusicon más Instalaciones Spotify Camp Nou Palau Blaugrana Estadi Johan Cruyff Barça Cafe Ciutat Esportiva La Masia Instalaciones Barça Innovation Hub Transparencia y Compliance Protección infancia Servicios plusicon más Servicios Servicios Médicos Accesibilidad Servicios Prensa plusicon más Acreditaciones Instalaciones Prensa Accesibilidad Patrocinadores Nuestro olor Barça y Mujer Punt Lila Política de Privacidad caret-down Socios Actualidad Renovación Carné 2027 Pase Temporada 2026/27 Atención al socio Trámites Online Trámites y gestiones Abonos Hacerse socio Ventajas y servicios OAE Síndico de Socios Seient Lliure FC Barcelona Desplaçaments Entradas fuera de casa Peñas Gol1957 Preguntas frecuentes Galería fotográfica caret-down Más equipos Fútbol plusicon más Primer equipo Femenino plusicon más Actualidad Calendario Entradas Resultados Clasificaciones Jugadoras Palmarés Fotos Jugadoras históricas Barça Atlètic plusicon más Actualidad Calendario Entradas Resultados Clasificaciones Jugadores Fotos Historia Barça Legends plusicon más Contacto Jugadores Partidos Noticias Sobre Nosotros Formativo masculino plusicon más Actualidad Fotos Juvenil A Juvenil B SUB16 SUB15 SUB14 SUB13 SUB12 SUB11 A SUB11 B SUB10 A SUB10 B SUB9 A SUB9 B SUB8 A SUB8 B Formativo femenino plusicon más Actualidad Fotos Femenino B Femenino C Juvenil SUB14 B SUB13 B SUB12 C SUB11 C F. Barça Genuine Campus Verano Fútbol Baloncesto plusicon más Primer Equipo plusicon más Actualidad Calendario Entradas Resultados Clasificación Jugadores Fotos Historia Palmarés Base plusicon más Base Barça Atlètic Junior Cadete A Cadete B Infantil A Infantil B Mini Campus Verano Baloncesto Balonmano plusicon más Primer Equipo plusicon más Actualidad Calendario Entradas Resultados Clasificaciones Jugadores Fotos Historia Palmarés Barça Atlètic plusicon más Actualidad Calendario Resultados Clasificaciones Jugadores Fotos Base plusicon más Actualidad Juvenil Cadete A Cadete B Infantil A Infantil B Balonmano Fútbol sala plusicon más Primer equipo plusicon más Actualidad Calendario Entradas Resultados Clasificaciones Jugadors Fotos Palmarés Historia Barça Atlètic plusicon más Actualidad Calendario Resultados Jugadores Clasificaciones Base plusicon más Actualidad Juvenil Cadete Infantil Alevín Campus Verano Fútbol sala Hockey Patines plusicon más Primer equipo plusicon más Actualidad Calendario Entradas Resultados Clasificaciones Jugadores Fotos Historia Palmarés Barça Atlètic plusicon más Actualidad Calendario Resultados Jugadores Clasificaciones Base plusicon más Actualidad Barça C Junior Juvenil Infantil Alevín Campus Verano Hockey Patines Deportes Amateurs plusicon más Información general plusicon más Noticias Atletismo plusicon más Actualidad Masculino Femenino Agenda Baloncesto en silla de ruedas plusicon más Actualidad Jugadores Calendario Resultados Clasificaciones Hockey sobre hielo plusicon más Actualidad Jugadores Calendario Resultados Clasificaciones Hockey hierba plusicon más Noticias Hockey Hierba Masculino Hockey Hierba Femenino Patinaje artístico plusicon más Actualidad Plantilla Agenda Escuela de Patinaje Rugby plusicon más Actualidad Jugadores Calendario Resultados Clasificaciones Fotos Voleibol plusicon más Noticias Voleibol masculino Voleibol femenino Apúntate a las amateurs plusicon más Apúntate a las amateurs Carnet de las Secciones Amateurs Deportes Amateurs Esports plusicon más Noticias Jugadores Palmarés Esports caret-down Entradas y Museo Fútbol masculino VIP Fútbol masculino Tours & Museo Baloncesto masculino Fútbol femenino Balonmano Fútbol Sala Hockey Patines Barça Atlètic Pista de hielo Packs y promociones Barça Business Barçaland Todo sobre entradas caret-down Tienda caret-down Culers caret-down Barça Play double-caret-down label.aria.caretdown FC Barcelona - Primer Equipo FC Barcelona First Team Presentado por efootball Porteros Defensas Centrocampistas Delanteros Cuerpo técnico Porteros 1 Joan García Portero 13 Wojciech Szczesny Portero 25 Dominik Livakovic Portero Defensas 2 João Cancelo Defensa 3 Alejandro Balde Defensa 5 Pau Cubarsí Defensa 12 Xavi Espart Defensa 15 Andreas Christensen Defensa 18 Gerard Martín Defensa 23 Jules Koundé Defensa 24 Eric García Defensa Centrocampistas 4 Brian Fariñas Centrocampista 6 Gavi Centrocampista 7 Fermín López Centrocampista 8 Pedri Centrocampista 16 Rodri Centrocampista 20 Dani Olmo Centrocampista 21 Frenkie de Jong Centrocampista 2"
+    },
+    {
+      "name": "Real Madrid",
+      "sourceUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
+      "finalUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
+      "canonical": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
+      "checkedAt": "2026-12-26T05:05:39.148Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Real Madrid CF | Web oficial del Real Madrid CF",
+      "description": "meta_description-home",
+      "headings": [
+        "Primer equipo",
+        "Porteros",
+        "Courtois",
+        "Lunin",
+        "Defensas",
+        "Asencio",
+        "E. Militão",
+        "Huijsen",
+        "Trent",
+        "Konaté",
+        "Cucurella",
+        "Á. Carreras",
+        "Rüdiger",
+        "F. Mendy",
+        "Dumfries",
+        "Centrocampistas",
+        "Bellingham",
+        "Camavinga",
+        "Valverde",
+        "Tchouameni",
+        "Arda Güler",
+        "Bernardo",
+        "Thiago",
+        "Delanteros",
+        "Vini Jr.",
+        "Endrick",
+        "Mbappé",
+        "Rodrygo",
+        "C. Espí",
+        "Brahim",
+        "Yan Diomande",
+        "Cuerpo técnico",
+        "José Mourinho",
+        "João Tralhão",
+        "Pedro Machado"
+      ],
+      "jsonLd": [
+        {
+          "sport": "futbol",
+          "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
+          "sameAs": [
+            "https://www.facebook.com/RealMadrid",
+            "https://www.instagram.com/realmadrid/",
+            "https://x.com/realmadrid",
+            "https://x.com/realmadriden",
+            "https://x.com/realmadridarab",
+            "https://x.com/realmadridfra",
+            "https://x.com/realmadridjapan?lang=es",
+            "https://x.com/realmadridpt",
+            "https://www.tiktok.com/@realmadrid",
+            "https://www.youtube.com/@realmadrid",
+            "https://www.snapchat.com/@realmadrid",
+            "https://www.twitch.tv/realmadrid",
+            "https://www.linkedin.com/company/realmadrid/",
+            "https://whatsapp.com/channel/0029VZzjvDWIt5s5EgORWP0q",
+            "https://www.threads.com/@realmadrid",
+            "https://weibo.com/1006063855731810"
+          ],
+          "member": [
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Portero",
+              "member": {
+                "@type": "Person",
+                "name": "Courtois",
+                "identifier": "1",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/thibaut-courtois/assets/COURTOIS_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thibaut-courtois"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Portero",
+              "member": {
+                "@type": "Person",
+                "name": "Lunin",
+                "identifier": "13",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/andriy-lunin/assets/LUNIN_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/andriy-lunin"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Defensa",
+              "member": {
+                "@type": "Person",
+                "name": "Asencio",
+                "identifier": "2",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/raul-asencio/assets/ASENCIO_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/raul-asencio-del-rosario"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Defensa",
+              "member": {
+                "@type": "Person",
+                "name": "E. Militão",
+                "identifier": "3",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/eder-gabriel-militao/assets/MILITAO_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eder-gabriel-militao"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Defensa",
+              "member": {
+                "@type": "Person",
+                "name": "Huijsen",
+                "identifier": "4",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/dean-huijsen/fotos/HUIJSEN_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/dean-huijsen"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Defensa",
+              "member": {
+                "@type": "Person",
+                "name": "Trent",
+                "identifier": "12",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/alexander-arnold/fotos/TRENT_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/trent-alexander-arnold"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Defensa",
+              "member": {
+                "@type": "Person",
+                "name": "Konaté",
+                "identifier": "16",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/konate/fotos/KONATE_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ibrahima-konate"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Defensa",
+              "member": {
+                "@type": "Person",
+                "name": "Cucurella",
+                "identifier": "17",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/cucurella/fotos/CUCURELLA_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/marc-cucurella-saseta"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Defensa",
+              "member": {
+                "@type": "Person",
+                "name": "Á. Carreras",
+                "identifier": "18",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/alvaro-carreras/assets/CARRERAS_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/alvaro-fernandez-carreras"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Defensa",
+              "member": {
+                "@type": "Person",
+                "name": "Rüdiger",
+                "identifier": "22",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/antonio-rudiger/assets/RUDIGER_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/antonio-rudiger"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Defensa",
+              "member": {
+                "@type": "Person",
+                "name": "F. Mendy",
+                "identifier": "23",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/ferland-mendy/assets/MENDY_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ferland-mendy"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Defensa",
+              "member": {
+                "@type": "Person",
+                "name": "Dumfries",
+                "identifier": "24",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/denzel-dumfries/assets/DUMFRIES_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/denzel-dumfries"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Centrocampista",
+              "member": {
+                "@type": "Person",
+                "name": "Bellingham",
+                "identifier": "5",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/jude-bellingham/assets/BELLINGHAM_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/jude-bellingham"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Centrocampista",
+              "member": {
+                "@type": "Person",
+                "name": "Camavinga",
+                "identifier": "6",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/eduardo-camavinga/assets/CAMAVINGA_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eduardo-camavinga"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Centrocampista",
+              "member": {
+                "@type": "Person",
+                "name": "Valverde",
+                "identifier": "8",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/federico-santiago-valverde-dipetta/assets/VALVERDE_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/federico-santiago-valverde-dipetta"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Centrocampista",
+              "member": {
+                "@type": "Person",
+                "name": "Tchouameni",
+                "identifier": "14",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/aurelien-tchouameni/assets/TCHOUAMENI_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/aurelien-tchouameni"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Centrocampista",
+              "member": {
+                "@type": "Person",
+                "name": "Arda Güler",
+                "identifier": "15",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/arda-guler/assets/GULER_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/arda-guler"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Centrocampista",
+              "member": {
+                "@type": "Person",
+                "name": "Bernardo",
+                "identifier": "20",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/bernardo-silva/fotos/BERNARDO_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/bernardo-silva"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Centrocampista",
+              "member": {
+                "@type": "Person",
+                "name": "Thiago",
+                "identifier": "27",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/thiago-pitarch-pinar/assets/THIAGO_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thiago-pitarch-pinar"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Delantero",
+              "member": {
+                "@type": "Person",
+                "name": "Vini Jr.",
+                "identifier": "7",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/vinicius-paixao-de-oliveira-junior-/assets/VINI_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/vinicius-paixao-de-oliveira-junior"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Delantero",
+              "member": {
+                "@type": "Person",
+                "name": "Endrick",
+                "identifier": "9",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/endrick/assets/ENDRICK_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/endrick-felipe-moreira-de-sousa"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Delantero",
+              "member": {
+                "@type": "Person",
+                "name": "Mbappé",
+                "identifier": "10",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/mbappe/assets/MBAPPE_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/kylian-mbappe"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Delantero",
+              "member": {
+                "@type": "Person",
+                "name": "Rodrygo",
+                "identifier": "11",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/rodrygo-goes/assets/RODRYGO_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/rodrygo-goes"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Delantero",
+              "member": {
+                "@type": "Person",
+                "name": "C. Espí",
+                "identifier": "19",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/carlos-espi/fotos/ESPI_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/carlos-espi"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Delantero",
+              "member": {
+                "@type": "Person",
+                "name": "Brahim",
+                "identifier": "21",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/brahim-diaz/assets/BRAHIM_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/brahim-diaz"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "Delantero",
+              "member": {
+                "@type": "Person",
+                "name": "Yan Diomande",
+                "identifier": "25",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/yan-diomande/fotos/DIOMANDE_CARITA_1500X2000.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/yan-diomande"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "technical-staff",
+              "member": {
+                "@type": "Person",
+                "name": "José Mourinho",
+                "identifier": "",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/trainers/jose-mourinho/assets/Mourinho_EQUIPO_CARITA_380x501%20%E2%80%93%201.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/jose-mourinho"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "technical-staff",
+              "member": {
+                "@type": "Person",
+                "name": "João Tralhão",
+                "identifier": "",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/trainers/jo%C3%A3o-tralh%C3%A3o/JOAO%20TRAVALHO%202%20ENTRENADOR_EQUIPO_CARITA_380x501%20%E2%80%93%203.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/joao-tralhao"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "technical-staff",
+              "member": {
+                "@type": "Person",
+                "name": "Pedro Machado",
+                "identifier": "",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/trainers/pedro-machado/PEDRO%20MACHADO%20ASISTENTE%20TECNICO%20_EQUIPO_CARITA_380x501%20%E2%80%93%205.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/pedro-machado"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "technical-staff",
+              "member": {
+                "@type": "Person",
+                "name": "Sami Khedira",
+                "identifier": "",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/trainers/khedira-entrenador/SAMI%20KHEDIRA%20ASISTENTE%20TECNICO_EQUIPO_CARITA_380x501%20%E2%80%93%208.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/sami-khedira"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "technical-staff",
+              "member": {
+                "@type": "Person",
+                "name": "Nuno Santos",
+                "identifier": "",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/trainers/nuno-santos/NUNO%20SANTOS%20PREPARADOR%20FISICO_EQUIPO_CARITA_380x501%20%E2%80%93%204.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/nuno-santos"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "technical-staff",
+              "member": {
+                "@type": "Person",
+                "name": "Antonio Dias",
+                "identifier": "",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/trainers/antonio-d%C3%ADas/ANTONIO%20DIAS%20PREPARADOR%20FISICO_EQUIPO_CARITA_380x501%20%E2%80%93%202.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/antonio-dias"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "technical-staff",
+              "member": {
+                "@type": "Person",
+                "name": "Antonio Pintus",
+                "identifier": "",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/trainers/antonio-pintus/assets/PINTUS_2%20_EQUIPO_CARITA_380x501%20%E2%80%93%206.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/antonio-pintus"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "technical-staff",
+              "member": {
+                "@type": "Person",
+                "name": "Sandro Carriço",
+                "identifier": "",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/trainers/sandro-carri%C3%A7o/SANDRO%20CARRI%C3%87O_EQUIPO_CARITA_380x501%20%E2%80%93%209.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/sandro-carrico"
+              }
+            },
+            {
+              "@type": "OrganizationRole",
+              "roleName": "technical-staff",
+              "member": {
+                "@type": "Person",
+                "name": "Roberto Merella",
+                "identifier": "",
+                "image": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/trainers/roberto-merella/ROBETO%20MERELLA%20ANALISTA_EQUIPO_CARITA_380x501%20%E2%80%93%207.png",
+                "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/roberto-merella"
+              }
+            }
+          ],
+          "@context": "https://schema.org",
+          "@type": "SportsTeam",
+          "name": "Real Madrid Club",
+          "logo": "https://www.realmadrid.com/favicon-128x128.png",
+          "alternateName": "Real Madrid",
+          "foundingDate": "1902-03-06",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Avenida Concha Espina 1",
+            "addressLocality": "Madrid",
+            "postalCode": "28036",
+            "addressCountry": "ES"
+          }
+        }
+      ],
+      "text": "Real Madrid CF | Web oficial del Real Madrid CF Real Madrid Socios Madridistas Entradas Área VIP Tour Tienda RM Play Acceder Primer equipo Inicio Plantilla Clasificación Porteros 1 Courtois Portero 13 Lunin Portero Defensas 2 Asencio Defensa 3 E. Militão Defensa 4 Huijsen Defensa 12 Trent Defensa 16 Konaté Defensa 17 Cucurella Defensa 18 Á. Carreras Defensa 22 Rüdiger Defensa 23 F. Mendy Defensa 24 Dumfries Defensa Centrocampistas 5 Bellingham Centrocampista 6 Camavinga Centrocampista 8 Valverde Centrocampista 14 Tchouameni Centrocampista 15 Arda Güler Centrocampista 20 Bernardo Centrocampista 27 Thiago Centrocampista Delanteros 7 Vini Jr. Delantero 9 Endrick Delantero 10 Mbappé Delantero 11 Rodrygo Delantero 19 C. Espí Delantero 21 Brahim Delantero 25 Yan Diomande Delantero Cuerpo técnico José Mourinho Entrenador João Tralhão Segundo entrenador Pedro Machado Asistente técnico Sami Khedira Asistente técnico Nuno Santos Entrenador porteros Antonio Dias Preparador físico Antonio Pintus Preparador físico Sandro Carriço Sports Sciences Roberto Merella Analista jefe Fútbol Primer Equipo Primer Equipo Femenino Cantera Cantera Femenina Baloncesto Primer Equipo Baloncesto Cantera Baloncesto Socios Atención al Socio Tu área personal Entradas Ventajas exclusivas Ofertas Club Calendario Transparencia y Sostenibilidad Patrocinadores Valores Palmarés Historia Peñas Real Madrid Publicaciones Estadio Bernabéu Ciudad Real Madrid Movistar Arena Contacto Estadio Bernabéu RMTV en directo Noticias Fundación Real Madrid Escuela Universitaria Real Madrid RM Next Madridistas Área VIP Tienda Tour Entradas RM Play Descarga ahora Real Madrid App Real Madrid © 2026 Todos los derechos reservados Ver todos los patrocinadores Aviso Legal Política de Privacidad Política de Cookies Canal de información realmadrid.com"
+    },
+    {
+      "name": "Real Betis",
+      "sourceUrl": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
+      "finalUrl": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
+      "canonical": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
+      "checkedAt": "2026-12-26T05:05:39.149Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Plantilla - Real Betis Balompié",
+      "description": "listado de jugadores ordenados por su rol de juego que conforman la plantilla de Real Betis Balompié",
+      "headings": [
+        "porteros",
+        "defensas",
+        "centrocampistas",
+        "delanteros",
+        "cuerpo técnico",
+        "Nuestros partners"
+      ],
+      "jsonLd": [],
+      "text": "Plantilla - Real Betis Balompié Balomplay Hola ES EN JP | Mi Betis Tienda Taquilla VIP Club Actualidad Equipos RTV Betis Atención al Bético Academy Fundación Accionistas Entradas Vip Club De Negocio Eventos Abonos Vip La Cartuja Nuevo El Club: Real Betis Balompié Historia Estadio Benito Villamarín Estadio La Cartuja Ciudad Deportiva Luis Del Sol Ciudad Deportiva Rafael Gordillo Consejo De Administración Ley De Transparencia Patrocinadores Real Betis Club De Negocios Eventos Sostenibilidad Actualidad Partidos Área Social Cantera Fútbol Femenino Primer Equipo Plantilla Partidos Clasificación Noticias Cantera Plantilla Partidos Clasificación Noticias Femenino Plantilla Partidos Clasificación Noticias TV TV En Directo TV A La Carta Programación TV Radio Radio En Directo Radio A La Carta Programación Radio Área De Socios Alta Socio No Abonado Contactar Solicitar Cita Fotos Con El Equipo Área De Peñas Peñas Béticas Accesibilidad FAQs Fundación Voluntarios Fines De La Fundación Saludo Del Presidente Patronato Estatutos Colaboraciones Equipos Contacto La Revista Ods ES EN JP Hola Mi Betis promociones Balomplay Tienda Taquilla Vip Entradas Vip Club De Negocio Eventos Abonos Vip La Cartuja Nuevo Club El Club: Real Betis Balompié Historia Estadio Benito Villamarín Estadio La Cartuja Ciudad Deportiva Luis Del Sol Ciudad Deportiva Rafael Gordillo Consejo De Administración Ley De Transparencia Patrocinadores Real Betis Club De Negocios Eventos Sostenibilidad Actualidad Actualidad Partidos Área Social Cantera Fútbol Femenino Equipos Primer Equipo Plantilla Partidos Clasificación Noticias Cantera Plantilla Partidos Clasificación Noticias Femenino Plantilla Partidos Clasificación Noticias RTV Betis TV TV En Directo TV A La Carta Programación TV Radio Radio En Directo Radio A La Carta Programación Radio Atención Al Bético Área De Socios Alta Socio No Abonado Contactar Solicitar Cita Fotos Con El Equipo Área De Peñas Peñas Béticas Accesibilidad FAQs Academy Fundación Fundación Voluntarios Fines De La Fundación Saludo Del Presidente Patronato Estatutos Colaboraciones Equipos Contacto La Revista Ods Accionistas Hola X Datos personales Comunicados Inscripciones Gestión de pagos Servicios del abonado Beneficios soy Bético Procesos activos Cerrar sesión Datos personales Membresía Comunicados Cerrar sesión Portada Plantilla Partidos Clasificación Agenda Noticias Entradas próximo partido local Primera División // Rd. 18 Real Betis 04 ene 2027, 21:00 Deportivo Alavés Clasificación Primera División // Rd. 23 pos equipo pts pj dg 1 FC Barcelona 51 18 53 2 Real Madrid 43 18 33 3 Atlético de Madrid 38 18 17 4 Real Betis 31 17 4 5 Sevilla 29 17 9 6 Athletic Club 27 17 10 7 Villarreal 27 17 8 8 Real Sociedad 25 18 -9 9 Deportivo Alavés 24 17 3 10 Espanyol 21 17 2 11 Rayo Vallecano 21 17 -11 12 Racing 21 17 -15 13 RC Deportivo 19 17 -7 14 Osasuna 19 17 -15 15 Valencia 17 17 -10 16 Getafe 16 17 -17 17 Celta 14 17 -7 18 Levante 13 17 -9 19 Elche 12 17 -11 20 Málaga 5 17 -28 leyenda Campeón Champions league Europa league Fase eliminatoria conference league Descenso plantilla Real Betis Balompié porteros 1 Álvaro Valles Portero 13 Diego Conde Portero 31 Manu González Portero defensas 2 Héctor Bellerín Lateral Der. 3 Diego Llorente Lateral Der. 4 Natan Central 5 Marc Bartra Central 11 Fran García Lateral Izq. 12 Ángel Ortiz Lateral Der. 16 Valentín Gómez Central 23 Junior Firpo Lateral Izq. centrocampistas 6 F. Bernal Medio Def. 8 Pablo Fornals Mediapunta 14 Iker Losada Mediapunta 15 Á. Fidalgo Mediapunta 18 N. Deossa Centrocampista 20 G. Lo Celso Mediapunta 21 Marc Roca Medio Def. 22 Isco Mediapunta 25 Dani Ceballos Mediapunta delanteros 7 Antony Extremo Der. 9 Cucho Mediapunta 10 Ez Abde Extremo Izq. 17 R. Riquelme Extremo Izq. 19 Troy Parrott Delantero 24 Aitor Ruibal Extremo Der. 27 J. Morante Extremo Der. cuerpo técnico Manuel Pellegrini Entrenador Rubén Cousillas Segundo entrenador Nuestros partners Estadio Benito Villamarín Avda. de Heliópolis s/n, 41012 Sevilla atención al bético Real Betis en redes sociales Descarga nuestra app &copy; REAL BETIS BALOMPIE. Esta página web es la única oficial del Real Betis Balompie. Todos los derechos reservados.. Avisos legales Política de privacidad Cookies Accesibilidad Canal ético"
+    },
+    {
+      "name": "Rayo Vallecano",
+      "sourceUrl": "https://www.rayovallecano.es/jugadores",
+      "finalUrl": "https://www.rayovallecano.es/jugadores",
+      "canonical": "https://www.rayovallecano.es/jugadores",
+      "checkedAt": "2026-12-26T05:05:39.150Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Jugadores | Rayo Vallecano | Web Oficial",
+      "description": "Saber más acerca de Jugadores - Rayo Vallecano",
+      "headings": [],
+      "jsonLd": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "SportsTeam",
+            "name": "Rayo Vallecano",
+            "url": "www.rayovallecano.es",
+            "logo": "https://statics-maker.llt-services.com/ray/images/2023/01/05/xsmall/210d1efa38fab17403999e2211980f7a.png",
+            "sameAs": [
+              "https://www.facebook.com/rvmoficial",
+              "https://www.instagram.com/rayovallecano/",
+              "https://www.tiktok.com/@rayovallecano",
+              "https://twitter.com/RayoVallecano",
+              "https://www.youtube.com/user/rayovallecanotv"
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "WebSite",
+            "url": "www.rayovallecano.es",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "www.rayovallecano.es/busqueda?search={search_term_string}"
+              },
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      ],
+      "text": "Jugadores | Rayo Vallecano | Web Oficial Skip to main content Jugadores Jugadores Cuerpo técnico Cuerpo médico Porteros Portero 1 Cárdenas Portero 13 A. Batalla Portero 25 Audero Defensas Defensa 2 Andrei Defensa 3 Kumbulla Defensa 5 Luiz Felipe Defensa 15 Mujaid Defensa 17 Pedrosa Defensa 20 Balliu Defensa 22 Pelayo Defensa 24 Lejeune Defensa 33 Jozhua V. Centrocampistas Centrocampista 4 Pedro Díaz Centrocampista 6 Pathé I. Ciss Centrocampista 7 Isi Centrocampista 8 Unai López Centrocampista 14 Tsitaishvili Centrocampista 18 Álvaro Centrocampista 23 Óscar V. Centrocampista 36 G.Bouare Delanteros Delantero 9 Alemão Delantero 10 Camello Delantero 11 Nteka Delantero 19 De Frutos Delantero 21 Fran Pérez Delantero 37 Rayane CLUB Ley de transparencia Historia Estadio Himno Datos del Club NOTICIAS EQUIPO Plantilla RVM TV Galería de Fotos Academia Plantilla Rayo Vallecano B Academia Fundación Rayo Vallecano AGENDA Entrenamientos FUNDACIÓN International Academy Tienda oficial Aviso Legal y Condiciones de Uso Política de Privacidad Política de cookies Canal de Denuncias PÁGINA OFICIAL © Rayo Vallecano 2023"
+    },
+    {
+      "name": "RC Celta",
+      "sourceUrl": "https://rccelta.es/equipos/primer-equipo/",
+      "finalUrl": "https://rccelta.es/equipos/primer-equipo/",
+      "canonical": "https://rccelta.es/equipos/primer-equipo/",
+      "checkedAt": "2026-12-26T05:05:39.151Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Primer equipo | Jugadores de la plantilla oficial de Celta",
+      "description": "Consulta la plantilla oficial del primer equipo de Celta. Todos los jugadores por posición: porteros, defensas, centrocampistas y delanteros.",
+      "headings": [
+        "Celta",
+        "Jugadores",
+        "Porteros",
+        "A. Bayindir",
+        "Andrei Radu",
+        "Iván Villar",
+        "Defensas",
+        "Carl Starfelt",
+        "Marcos Alonso",
+        "Abdoulaye Faye",
+        "Sergio Carreira",
+        "Álvaro Núñez",
+        "Javi Rueda",
+        "Yoel Lago",
+        "Javi Rodríguez",
+        "S. Cáceres",
+        "Javi Galán",
+        "Centrocampistas",
+        "Ilaix Moriba",
+        "Miguel Román",
+        "Aleix Febas",
+        "Delanteros",
+        "Borja Iglesias",
+        "Ferran Jutglà",
+        "Iago Aspas",
+        "Pablo Durán",
+        "Hugo González",
+        "W. Swedberg",
+        "Hugo Álvarez",
+        "C. Driouech",
+        "Síguenos en las redes"
+      ],
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebSite",
+              "@id": "https://rccelta.es/#website",
+              "url": "https://rccelta.es/",
+              "name": "Celta",
+              "description": "",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": "https://rccelta.es/?s={search_term_string}",
+                  "query-input": "required name=search_term_string"
+                }
+              ],
+              "inLanguage": "es"
+            },
+            {
+              "@type": "ImageObject",
+              "@id": "https://rccelta.es/equipos/primer-equipo/#primaryimage",
+              "inLanguage": "es",
+              "url": "https://rccelta.es/app/uploads/2020/05/generic-page-bg.jpg",
+              "width": 1200,
+              "height": 843
+            },
+            {
+              "@type": "WebPage",
+              "@id": "https://rccelta.es/equipos/primer-equipo/#webpage",
+              "url": "https://rccelta.es/equipos/primer-equipo/",
+              "name": "Primer equipo | Jugadores de la plantilla oficial de Celta",
+              "isPartOf": {
+                "@id": "https://rccelta.es/#website"
+              },
+              "primaryImageOfPage": {
+                "@id": "https://rccelta.es/equipos/primer-equipo/#primaryimage"
+              },
+              "datePublished": "2020-05-12T14:40:48+00:00",
+              "dateModified": "2026-09-01T22:38:36+00:00",
+              "description": "Consulta la plantilla oficial del primer equipo de Celta. Todos los jugadores por posición: porteros, defensas, centrocampistas y delanteros.",
+              "inLanguage": "es",
+              "potentialAction": [
+                {
+                  "@type": "ReadAction",
+                  "target": [
+                    "https://rccelta.es/equipos/primer-equipo/"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "text": "Primer equipo | Jugadores de la plantilla oficial de Celta Síguenos Twitter Instagram Facebook Buscar Prensa Escoitamos Compromiso ambiental Grupo RC Celta Quiénes Somos Certificaciones Reconocimientos Organigrama Ley de transparencia Información económica, presupuestaria y estadística Información institucional, organizativa y de planificación INFUT 2019 Compromiso ambiental Cumplimiento y buen gobierno Trabaja con el Grupo RC Celta Junta de Accionistas Portal del Celtista ES EN GL ES EN GL cerrar El Club El Club Actualidad Instalaciones Historia Patrocinadores Imagen corporativa Celta Media Equipos Equipos Primer equipo Celta Fortuna As Celtas As Celtas Sporting Celta Integra eSports A Canteira Juvenil A Juvenil B Cadete A Cadete B Infantil A Infantil B Alevín A Alevín B Benjamín A Benjamín B Cadete As Celtas Infantil As Celtas Celtismo Celtismo Celtistas Celtistas Carné Celtista Carné Celtista Abonado Beneficios ofrecidos por colaboradores Himno Peñas Formación Fundación Hospitality Empresas Grupo RC Celta Grupo RC Celta Quiénes Somos Proveedores Trabaja con el Grupo RC Celta Reconocimientos Ley de transparencia Certificaciones Junta de Accionistas Escoitamos Portal del Celtista Síguenos en las redes Entradas Tienda Empresas Buscar Actualidad Equipos Primer equipo Jugadores Porteros 1 Ver ficha A. Bayindir Portero 13 Ver ficha Andrei Radu Portero 25 C Ver ficha Iván Villar Portero Defensas 2 C Ver ficha Carl Starfelt Defensa 3 Ver ficha Marcos Alonso Defensa 4 Ver ficha Abdoulaye Faye Defensa 5 Ver ficha Sergio Carreira Defensa 15 Ver ficha Álvaro Núñez Defensa 17 Ver ficha Javi Rueda Defensa 18 Ver ficha Yoel Lago Defensa 20 Ver ficha Javi Rodríguez Defensa 21 Ver ficha S. Cáceres Defensa 22 Ver ficha Javi Galán Defensa Centrocampistas 6 Ver ficha Ilaix Moriba Centrocampista 8 Ver ficha Miguel Román Centrocampista 14 Ver ficha Aleix Febas Centrocampista Delanteros 7 C Ver ficha Borja Iglesias Delantero 9 Ver ficha Ferran Jutglà Delantero 10 C Ver ficha Iago Aspas Delantero 11 Ver ficha Pablo Durán Delantero 16 Ver ficha Hugo González Delantero 19 Ver ficha W. Swedberg Delantero 23 Ver ficha Hugo Álvarez Delantero 24 Ver ficha C. Driouech Delantero Síguenos en las redes Primer equipo Clasificación Partidos Parte médico Plan de trabajo El Club Actualidad Instalaciones Imagen corporativa Historia Patrocinadores Celtismo Celtistas Carné celtista Información de celtistas Peñas Himno Grupo RC Celta Quiénes Somos Certificaciones Reconocimientos Ley de transparencia Información económica, presupuestaria y estadística Información institucional, organizativa y de planificación INFUT Calidad, Medio ambiente y Prevención de riesgos laborales Cumplimiento y buen gobierno Proveedores Trabaja con el Grupo RC Celta Junta de Accionistas Tienda online Visita nuestra tienda online Aviso legal y Condiciones de Uso Política de privacidad Política de cookies Reglamento interno Prensa Canal de denuncias Copyright ®2026 Derechos reservados RC Celta"
+    },
+    {
+      "name": "RCD Espanyol",
+      "sourceUrl": "https://www.rcdespanyol.com/es/equipos/rcd-espanyol/1",
+      "finalUrl": "https://www.rcdespanyol.com/es/equipos/rcd-espanyol/1",
+      "canonical": "https://www.rcdespanyol.com/es/equipos/rcd-espanyol/1",
+      "checkedAt": "2026-12-26T05:05:39.152Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "RCD Espanyol - Equipos",
+      "description": "Equipos",
+      "headings": [
+        "Primer Equipo Masculino",
+        "Plantilla",
+        "Àngel Fortuño",
+        "Dmitrović",
+        "Gorosabel",
+        "Quilindschy",
+        "Riedel",
+        "Cabrera",
+        "Nuñez",
+        "Drkušić",
+        "Hinojo",
+        "El Hilali",
+        "Urko",
+        "Edu Expósito",
+        "Pol Lozano",
+        "Moscardo",
+        "Cala",
+        "Bauza",
+        "Javi Hdez.",
+        "Puado",
+        "Roberto",
+        "Pere Milla",
+        "Bryan",
+        "Jofre",
+        "Marcos",
+        "Kike G.",
+        "Dolan",
+        "Eder Sarabia",
+        "Jon López",
+        "Aitor Unzué",
+        "Jon Moreno",
+        "Álvaro González",
+        "Josep Pascual",
+        "Quique Pérez",
+        "Adrià García"
+      ],
+      "jsonLd": [],
+      "text": "--> RCD Espanyol - Equipos --> Primer Equipo Masculino Plantilla Partidos Clasificación Plantilla Porteros Defensas Centrocampistas Delanteros Cuerpo técnico Porteros Àngel Fortuño Portero 1 Dmitrović Portero 13 Defensas Gorosabel Defensa 2 Quilindschy Defensa 3 Riedel Defensa 5 Cabrera Defensa 6 Nuñez Defensa 14 Drkušić Defensa 16 Hinojo Defensa 21 El Hilali Defensa 23 Centrocampistas Urko Centrocampista 4 Edu Expósito Centrocampista 8 Pol Lozano Centrocampista 10 Moscardo Centrocampista 20 Cala Centrocampista 22 Bauza Centrocampista 26 Javi Hdez. Centrocampista 28 Delanteros Puado Delantero 7 Roberto Delantero 9 Pere Milla Delantero 11 Bryan Delantero 15 Jofre Delantero 17 Marcos Delantero 18 Kike G. Delantero 19 Dolan Delantero 24 Cuerpo técnico Eder Sarabia Cuerpo técnico Entrenador Jon López Cuerpo técnico Segundo entrenador Aitor Unzué Cuerpo técnico Asistente técnico Jon Moreno Cuerpo técnico Asistente técnico - Analista Álvaro González Cuerpo técnico Asistente técnico Josep Pascual Cuerpo técnico Entrenador de porteros Quique Pérez Cuerpo técnico Médico Adrià García Cuerpo técnico Fisioterapeuta Daniel Marco Cuerpo técnico Fisioterapeuta Francesc Soriano Cuerpo técnico Fisioterapeuta David González Cuerpo técnico Fisioterapeuta Antoni Pajuelo Cuerpo técnico Readaptador Robert Bausells Cuerpo técnico Nutricionista Ángel Inac Cuerpo técnico Utillero Víctor Ruiz Cuerpo técnico Utillero Oscar Busquet Cuerpo técnico Utilero Guillem Calzón Cuerpo técnico Delegado Partidos LALIGA EA SPORTS 2026/08/16 19:00 Jornada 1 Espanyol Espanyol 3 · 0 Levante Levante 2026/08/22 21:30 Jornada 2 Espanyol Espanyol 1 · 2 Real Madrid Real Madrid 2026/08/29 19:00 Jornada 3 Real Sociedad Real Sociedad 2 · 1 Espanyol Espanyol 2026/09/06 21:00 Jornada 4 Espanyol Espanyol 1 · 1 Sevilla Sevilla 2026/09/12 16:15 Jornada 5 Osasuna Osasuna 0 · 2 Espanyol Espanyol 2026/09/15 19:00 Jornada 6 Rayo Vallecano Rayo Vallecano 2 · 1 Espanyol Espanyol 2026/09/18 21:00 Jornada 7 Espanyol Espanyol 1 · 3 Elche Elche 2026/10/09 21:00 Jornada 8 Málaga Málaga 1 · 1 Espanyol Espanyol 2026/10/17 14:00 Jornada 9 Espanyol Espanyol 0 · 1 Atlético de Madrid Atlético de Madrid 2026/10/24 16:15 Jornada 10 Racing Racing 2 · 1 Espanyol Espanyol 2026/10/30 21:00 Jornada 11 Villarreal Villarreal 0 · 1 Espanyol Espanyol 2026/11/07 16:15 Jornada 12 Espanyol Espanyol 0 · 0 RC Deportivo RC Deportivo 2026/11/20 21:00 Jornada 13 Athletic Club Athletic Club 0 · 1 Espanyol Espanyol 2026/11/30 21:00 Jornada 14 Espanyol Espanyol 0 · 0 Getafe Getafe 2026/12/04 21:00 Jornada 15 Deportivo Alavés Deportivo Alavés 2 · 2 Espanyol Espanyol 2026/12/14 21:00 Jornada 16 Espanyol Espanyol 1 · 1 Celta Celta 2026/12/19 16:15 Jornada 17 Valencia Valencia 0 · 2 Espanyol Espanyol 2027/01/02 21:00 Jornada 18 Espanyol Espanyol · FC Barcelona FC Barcelona Tickets 2027/01/10 16:15 Jornada 19 Espanyol Espanyol · Real Betis Real Betis Tickets 2027/01/17 00:00 Jornada 20 Levante Levante · Espanyol Espanyol 2027/01/24 00:00 Jornada 21 Espanyol Espanyol · Villarreal Villarreal Tickets 2027/01/31 00:00 Jornada 22 Atlético de Madrid Atlético de Madrid · Espanyol Espanyol 2027/02/07 00:00 Jornada 23 Espanyol Espanyol · Rayo Vallecano Rayo Vallecano Tickets 2027/02/14 00:00 Jornada 24 Sevilla Sevilla · Espanyol Espanyol 2027/02/21 00:00 Jornada 25 Espanyol Espanyol · Osasuna Osasuna Tickets 2027/02/28 00:00 Jornada 26 Celta Celta · Espanyol Espanyol 2027/03/07 00:00 Jornada 27 Espanyol Espanyol · Racing Racing Tickets 2027/03/14 00:00 Jornada 28 Real Madrid Real Madrid · Espanyol Espanyol 2027/03/21 00:00 Jornada 29 Espanyol Espanyol · Athletic Club Athletic Club Tickets 2027/04/04 00:00 Jornada 30 Getafe Getafe · Espanyol Espanyol 2027/04/11 00:00 Jornada 31 Espanyol Espanyol · Málaga Málaga Tickets 2027/04/18 00:00 Jornada 32 FC Barcelona FC Barcelona · Espanyol Espanyol 2027/04/21 00:00 Jornada 33 Espanyol Espanyol · Real Sociedad Real Sociedad Tickets 2027/05/02 00:00 Jornada 34 Elche Elche · Espanyol Espanyol 2027/05/09 00:00 Jornada 35 Real Betis Real Betis · Espanyol Espanyol 2027/05/16 00:00 Jornada 36 Espanyol Espanyol · Valencia Valencia Tickets 2027/05/23 00:00 Jornada 37 RC Deportivo RC Deportivo · Espanyol Espanyol 2027/05/30 00:00 Jornada 38 Espanyol Espanyol · Deportivo Alavés Deportivo Alavés Tickets Copa del Rey 2026/10/27 19:00 Jornada 2 Sestao River Sestao River 4 · 3 Espanyol Espanyol Partidos Amistosos 2026/07/18 20:00 UE Olot UE Olot 0 · 3 Espanyol Espanyol 2026/07/21 19:30 Espanyol Espanyol 4 · 0 Pau FC Pau FC 2026/07/25 10:30 Espanyol Espanyol 1 · 1 CE Sabadell CE Sabadell 2026/07/29 20:45 Burnley Burnley 2 · 2 Espanyol Espanyol 2026/08/01 16:00 Middlesbrough Middlesbrough 3 · 3 Espanyol Espanyol 2026/08/08 18:30 Coventry City Coventry City 3 · 1 Espanyol Espanyol 2026/10/02 12:00 Espanyol Espanyol 0 · 1 Ipswich Town Ipswich Town 2026/11/13 11:30 Espanyol Espanyol 6 · 1 Inter Escaldes Inter Escaldes Jornadas No hay resultados Resultados Primera División 2026/08/16 19:00 Jornada 1 Espanyol 3 · 0 Levante 2026/08/22 21:30 Jornada 2 Espanyol 1 · 2 Real Madrid 2026/08/29 19:00 Jornada 3 Real Sociedad 2 · 1 Espanyol 2026/09/06 21:00 Jornada 4 Espanyol 1 · 1 Sevilla 2026/09/12 16:15 Jornada 5 Osasuna 0 · 2 Espanyol 2026/09/15 19:00 Jornada 6 Rayo Vallecano 2 · 1 Espanyol 2026/09/18 21:00 Jornada 7 Espanyol 1 · 3 Elche 2026/10/09 21:00 Jornada 8 Málaga 1 · 1 Espanyol 2026/10/17 14:00 Jornada 9 Espanyol 0 · 1 Atlético de Madrid 2026/10/24 16:15 Jornada 10 Racing 2 · 1 Espanyol 2026/10/30 21:00 Jornada 11 Villarreal 0 · 1 Espanyol 2026/11/07 16:15 Jornada 12 Espanyol 0 · 0 RC Deportivo 2026/11/20 21:00 Jornada 13 Athletic Club 0 · 1 Espanyol 2026/11/30 21:00 Jornada 14 Espanyol 0 · 0 Getafe 2026/12/04 21:00 Jornada 15 Deportivo Alavés 2 · 2 Espanyol 2026/12/14 21:00 Jornada 16 Espanyol 1 · 1 Celta 2026/12/19 16:15 Jornada 17 Valencia 0 · 2 Espanyol 2027/01/02 21:00 Jornada 18 Espanyol x · x FC Barcelona 2027/01/10 16:15 Jornada 19 Espanyol x · x Real Betis 2027/01/17 00:00 Jornada 20 Levante x · x Espanyol 2027/01/24 00:00 Jornada 21 Espanyol x · x Villarreal 2027/01/31 00:00 Jornada 22 Atlético de Madrid x · x Espanyol 2027/02/07 00:00 Jornada 23 Espanyol x · x Rayo Vallecano 2027/02/14 00:00 Jornada 24 Sevilla x · x Espanyol 2027/02/21 00:00 Jornada 25 Espanyol x · x Osasuna 2027/02/28 00:00 Jornada 26 Celta x · x Espanyol 2027/03/07 00:00 Jornada 27 Espanyol x · x Racing 2027/03/14 00:00 Jornada 28 Real Madrid x · x Espanyol 2027/03/21 00:00 Jornada 29 Espanyol x · x Athletic Club 2027/04/04 00:00 Jornada 30 Getafe x · x Espanyol 2027/04/11 00:00 Jornada 31 Espanyol x · x Málaga 2027/04/18 00:00 Jornada 32 FC Barcelona x · x Espanyol 2027/04/21 00:00 Jornada 33 Espanyol x · x Real Sociedad 2027/05/02 00:00 Jornada 34 Elche x · x Espanyol 2027/05/09 00:00 Jornada 35 Real Betis x · x Espanyol 2027/05/16 00:00 Jornada 36 Espanyol x · x Valencia 2027/05/23 00:00 Jornada 37 RC Deportivo x · x Espanyol 2027/05/30 00:00 Jornada 38 Espanyol x · x Deportivo Alavés Copa del Rey 2026/10/27 19:00 Jornada 2 Sestao River 4 · 3 Espanyol Partidos Amistosos 2026/07/18 20:00 UE Olot 0 · 3 Espanyol 2026/07/21 19:30 Espanyol 4 · 0 Pau FC 2026/07/25 10:30 Espanyol 1 · 1 CE Sabadell 2026/07/29 20:45 Burnley 2 · 2 Espanyol 2026/08/01 16:00 Middlesbrough 3 · 3 Espanyol 2026/08/08 18:30 Coventry City 3 · 1 Espanyol 2026/10/02 12:00 Espanyol 0 · 1 Ipswich Town 2026/11/13 11:30 Espanyol 6 · 1 Inter Escaldes Clasificación Posición Equipo Pts Jug Gan Emp Per Fav Con +/- 1 FC Barcelona 51 18 17 0 1 71 18 53 2 Real Madrid 43 18 14 1 3 47 14 33 3 Atlético de Madrid 38 18 12 2 4 39 22 17 4 Real Betis 31 17 9 4 4 29 25 4 5 Sevilla 29 17 8 5 4 32 23 9 6 Athletic Club 27 17 7 6 4 28 18 10 7 Villarreal 27 17 8 3 6 29 21 8 8 Real Sociedad 25 18 8 1 9 28 37 -9 9 Deportivo Alavés 24 17 6 6 5 27 24 3 10 Espanyol 21 17 5 6 6 19 17 2 11 Rayo Vallecano 21 17 6 3 8 21 32 -11 12 Racing 21 17 6 3 8 25 40 -15 13 RC Deportivo 19 17 4 7 6 20 27 -7 14 Osasuna 19 17 5 4 8 17 32 -15 15 Valencia 17 17 4 5 8 15 25 -10 16 Getafe 16 17 4 4 9 9 26 -17 17 Celta 14 17 2 8 7 14 21 -7 18 Levante 13 17 2 7 8 22 31 -9 19 Elche 12 17 2 6 9 17 28 -11 20 Málaga 5 17 0 5 12 15 43 -28"
+    },
+    {
+      "name": "RCD Mallorca",
+      "sourceUrl": "https://www.rcdmallorca.es/jugadores",
+      "finalUrl": "https://www.rcdmallorca.es/jugadores",
+      "canonical": "https://www.rcdmallorca.es/jugadores",
+      "checkedAt": "2026-12-26T05:05:39.153Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Jugadores | RCD Mallorca | Web Oficial",
+      "description": "Saber más acerca de Jugadores - RCD Mallorca",
+      "headings": [],
+      "jsonLd": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "SportsTeam",
+            "name": "RCD Mallorca",
+            "url": "www.rcdmallorca.es",
+            "logo": "https://statics-maker.llt-services.com/mll/images/2026/01/01/xsmall/121fe9a2-2f7a-46fc-87ef-3edb6a42283c-321.png",
+            "sameAs": [
+              "https://www.facebook.com/RCDMallorcaOficial",
+              "https://www.instagram.com/rcdmallorcaoficial/",
+              "https://www.linkedin.com/company/real-mallorca/mycompany/",
+              "https://www.tiktok.com/@realmallorcaoficial?lang=es",
+              "https://twitter.com/rcd_mallorca",
+              "https://weibo.com/u/7054655815",
+              "https://www.youtube.com/user/OficialRCDMallorca"
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "WebSite",
+            "url": "www.rcdmallorca.es",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "www.rcdmallorca.es/busqueda?search={search_term_string}"
+              },
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      ],
+      "text": "Jugadores | RCD Mallorca | Web Oficial Skip to main content Jugadores Cuerpo técnico Jugadores Cuerpo médico Porteros Portero 1 Arnau Tenas Portero 13 Lucas Bergström Portero 25 &#x27;Pichu&#x27; Cuéllar Defensas Defensa 3 Toni Lato Defensa 4 David López Defensa 5 Alberto Moreno Defensa 15 John Chetauya Donald Defensa 17 Arnau Puigmal Defensa 21 Antonio Raíllo Defensa 22 Aboubaka Soumahoro Defensa 24 Martin Valjent Mediocentros Mediocentro 2 Guillermo Fernández Mediocentro 6 Antonio Sánchez Mediocentro 7 Alex Sala Mediocentro 8 Manu Morlanes Mediocentro 10 Sergi Darder Mediocentro 20 Pablo Torre Mediocentro 28 Jan Salas Delanteros Delantero 9 Abdón Prats Delantero 11 Zito Luvumbo Delantero 14 Dani Luna Delantero 16 Adam Buksa Delantero 18 Adrián Fuentes Delantero 19 Josep Cerdà Delantero 23 Antoniu Roca Delantero 30 Justin Kalumba Delantero 33 Adrián Liso Aviso Legal y Condiciones de Uso Política de cookies Política de Privacidad Canal Interno de Información Condiciones generales de Compra de Entradas Contacto PÀGINA OFICIAL © 2026 ✕"
+    },
+    {
+      "name": "Real Sociedad",
+      "sourceUrl": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
+      "finalUrl": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
+      "canonical": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
+      "checkedAt": "2026-12-26T05:05:39.154Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Plantilla Real Sociedad - Real Sociedad de Fútbol S.A.D.",
+      "description": "Plantilla de la temporada de Real Sociedad",
+      "headings": [
+        "Real Sociedad",
+        "Real Sociedad",
+        "Guardametas",
+        "A. Remiro",
+        "Marrero",
+        "Defensas",
+        "Aramburu",
+        "Aihen",
+        "Zubeldia",
+        "Jon Martín",
+        "Pacheco",
+        "Sergio Gómez",
+        "M. Sarr",
+        "Odriozola",
+        "H. Fort",
+        "Centrocampistas",
+        "Gorrotxa",
+        "Turrientes",
+        "Marín",
+        "C. Soler",
+        "Herrera",
+        "Zakharyan",
+        "Sučić",
+        "Atacantes",
+        "Barrene",
+        "Oyarzabal",
+        "Take",
+        "Óskarsson",
+        "Guedes",
+        "Ochieng",
+        "Entrenador",
+        "Pellegrino Matarazzo",
+        "Bienvenido a tu área privada de la Real Sociedad",
+        "Actualidad",
+        "Fútbol"
+      ],
+      "jsonLd": [],
+      "text": "Plantilla Real Sociedad - Real Sociedad de Fútbol S.A.D. --> You are using an outdated browser. Please upgrade your browser to improve your experience. Fundazioa RS Store Entradas Hospitality Eventos Mi Real Buscar ES Euskara Castellano English Français 中文 日本語 menú Real Sociedad C.A. Osasuna 02 ene. | 18:30 menú Eu Ca En Fr Zh Ja Actualidad Fútbol Primer equipo Portada Noticias Partidos Plantilla Femenino Portada Noticias Partidos Plantilla Sanse Portada Noticias Partidos Plantilla Zubieta Liga Genuine Secciones Hockey hierba Atletismo Pelota Subacuáticas Secciones históricas Veteranos Club Institucional Ley de transparencia Canal Interno Historia Alianzas Prensa Instalaciones Fan Realzale Programa Socios Accionistas RSFan Peñas RS Txiki Fan Wall Te Escuchamos Anoeta Descúbrelo Keler Espazioa Tour guiado Buscar Portada Noticias Partidos Plantilla Real Sociedad Real Sociedad Guardametas A. Remiro 1 Marrero 13 Defensas Aramburu 2 Aihen 3 Zubeldia 5 Jon Martín 6 Pacheco 16 Sergio Gómez 17 M. Sarr 19 Odriozola 20 H. Fort 22 Centrocampistas Gorrotxa 4 Turrientes 8 Marín 15 C. Soler 18 Herrera 21 Zakharyan 23 Sučić 24 Atacantes Barrene 7 Oyarzabal 10 Take 14 Óskarsson 9 Guedes 11 Ochieng 12 Entrenador Pellegrino Matarazzo Cargar más Bienvenido a tu área privada de la Real Sociedad Te invitamos a entrar para disfrutar de contenidos exclusivos para ti. 20.106.55.67 Entrar Disfruta de tu nuevo carnet digital Gestiona y consulta tus datos de perfil Participa en actividades exclusivas y promociones especiales Concursos, premios, vídeos 360º... Estadísticas de nuestros equipos y futbolistas Consulta nuestro archivo histórico Material descargable (audios, postales, pósters, boletines...) Descárgate 'tu foto con el equipo' Actualidad Fútbol Primer equipo Femenino Sanse Cantera Zubieta Liga Genuine Secciones Hockey hierba Atletismo Pelota Subacuáticas Secciones históricas Veteranos Club Institucional Ley de transparencia Canal Interno Historia Alianzas Prensa Instalaciones Fan Realzale Programa Socios Accionistas RSFan Peñas RS Txiki Fan Wall Te Escuchamos Anoeta Descúbrelo Información proceso Avance obras Keler Espazioa Tour guiado Teléfono 943 46 28 33 Fax 943 45 89 41 Aviso legal Política de privacidad Política de cookies Copyright Todos los derechos reservados. Real Sociedad no se hace responsable del contenido introducido por los usuarios."
+    },
+    {
+      "name": "Sevilla FC",
+      "sourceUrl": "https://sevillafc.es/es/equipos/primer-equipo",
+      "finalUrl": "https://sevillafc.es/equipos/primer-equipo",
+      "canonical": "https://sevillafc.es/es/equipos/primer-equipo",
+      "checkedAt": "2026-12-26T05:05:39.155Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Primer equipo | Sevilla FC",
+      "description": "Consulta la plantilla, jugadores y cuerpo técnico del primer equipo del Sevilla FC. Estadísticas, resultados y clasificación.",
+      "headings": [
+        "Primer equipo | Sevilla FC"
+      ],
+      "jsonLd": [],
+      "text": "Primer equipo | Sevilla FC Primer equipo | Sevilla FC"
+    },
+    {
+      "name": "Valencia CF",
+      "sourceUrl": "https://www.valenciacf.com/plantilla-primer-equipo",
+      "finalUrl": "https://www.valenciacf.com/plantilla-primer-equipo",
+      "canonical": "https://www.valenciacf.com/plantilla-primer-equipo",
+      "checkedAt": "2026-12-26T05:05:39.156Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Plantilla Primer Equipo - Valencia CF",
+      "description": "Plantilla Primer Equipo",
+      "headings": [
+        "Equipo",
+        "Porteros",
+        "Defensas",
+        "Centrocampistas",
+        "Delanteros"
+      ],
+      "jsonLd": [],
+      "text": "Plantilla Primer Equipo - Valencia CF Valencia CF Partners principales Nou Mestalla Tienda Entradas Tour Mestalla Hazte Socio VCF Noticias Portal del socio Acceder Valencia CF Partners principales ESP VAL ENG Equipos Primer Equipo VCF Mestalla VCF Femenino e-sports Academia Estadio DE MESTALLA AL NOU MESTALLA Entradas Eventos Hospitality Tour Mestalla Normativa Acceso Estadio Portal del socio ABONO COLECCIONISTA WELCOME TO MESTALLA Noticias Todas Primer Equipo VCF Femenino Nou Mestalla Academia VCF Fundació VCF Club Partners Business Club VCF Media Radio Club Units Com Sempre Nuestra Historia Fundació VCF Sostenibilidad Consejo de administración Instalaciones Asociación futbolistas VCF AGRUPACIÓ PENYES VALENCIANISTES APAVCF Canal de denuncias Reglamento Interno Sede Electrónica Accionistas Transparencia RRHH Terra de Valentia Empresas Business Club Partners Academia CAMPUS OFICIALES VALENCIA CF VCF Academy Programs Escoles VCF Equipo de Dirección Filosofía Academia VCF Hall Of Fame LaLiga FC Futures Afición SOCIO VCF Portal del Socio Registro de peñas VCF Kids Preguntas frecuentes Tiendas oficiales App Oficial Valencia CF Zona Valencianista VCF GAMES Eventos Celebra tu evento en Mestalla Eventos privados Cumpleaños Teambuilding Espacios de Mestalla REPORTAJES FOTOGRÁFICOS Valencia CF Partners principales Cerrar Partners principales Nou Mestalla Tienda Entradas Tour Mestalla Hazte Socio VCF Equipos Primer Equipo VCF Mestalla VCF Femenino e-sports Academia Estadio DE MESTALLA AL NOU MESTALLA Entradas Eventos Hospitality Tour Mestalla Normativa Acceso Estadio Portal del socio ABONO COLECCIONISTA WELCOME TO MESTALLA Noticias Todas Primer Equipo VCF Femenino Nou Mestalla Academia VCF Fundació VCF Club Partners Business Club VCF Media Radio Club Units Com Sempre Nuestra Historia Fundació VCF Sostenibilidad Consejo de administración Instalaciones Asociación futbolistas VCF AGRUPACIÓ PENYES VALENCIANISTES APAVCF Canal de denuncias Reglamento Interno Sede Electrónica Accionistas Transparencia RRHH Terra de Valentia Empresas Business Club Partners Academia CAMPUS OFICIALES VALENCIA CF VCF Academy Programs Escoles VCF Equipo de Dirección Filosofía Academia VCF Hall Of Fame LaLiga FC Futures Afición SOCIO VCF Portal del Socio Registro de peñas VCF Kids Preguntas frecuentes Tiendas oficiales App Oficial Valencia CF Zona Valencianista VCF GAMES Eventos Celebra tu evento en Mestalla Eventos privados Cumpleaños Teambuilding Espacios de Mestalla REPORTAJES FOTOGRÁFICOS Portal del socio Acceder Idioma APP Oficial ESP VAL ENG Primer Equipo Equipo Equipo Próximos partidos Resultados Clasificaciones Noticias Jugadores Cuerpo técnico Porteros Stole Dimitrievski 1 North Macedonia Cristian Rivero 13 Spain Kayne van Oevelen 25 Netherlands Defensas José Manuel Arias Copete 3 Spain Mouctar Diakhaby 4 Guinea César Tárrega 5 Spain Justin de Haas 12 Netherlands José Gayà 14 Spain Dimitri Foulquier 20 Guadeloupe Jesús Vázquez 21 Spain Arnau Martínez 22 Spain Pablo Maffeo 24 Argentina Centrocampistas Guido Rodríguez 2 Argentina Javi Guerra 8 Spain Harvey Elliott 10 England Aliou Dieng 15 Mali José Luis García Vayá 18 Spain Filip Ugrinic 23 Switzerland Ryunosuke Sato 39 Japan Delanteros Umar Sadiq 6 Nigeria Arnaut Danjuma 7 Netherlands Hugo Duro 9 Spain Luis Rioja 11 Spain Dani Raba 19 Spain Diego López Spain Sergi Canós Spain Partners Oficiales Ver todos los patrocinadores Equipos Estadio Entradas Tienda VCF Media Club Academia Afición Empresas Eventos Síguenos en redes Descarga nuestra APP FAQ&#039;s Aviso Legal Aviso de cookies Configuración de cookies Contactos Prensa Ley Transparencia Política de Privacidad Accesibilidad Ninguna parte de esta página puede ser reproducida sin el permiso del Valencia CF © 2026 Valencia CF. Hecho por Lobo."
+    },
+    {
+      "name": "Villarreal CF",
+      "sourceUrl": "https://villarrealcf.es/primer-equipo/",
+      "finalUrl": "https://villarrealcf.es/es/primer-equipo/",
+      "canonical": "https://villarrealcf.es/primer-equipo/",
+      "checkedAt": "2026-12-26T05:05:39.156Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Primer Equipo | Villarreal CF",
+      "description": "Toda la actualidad del Primer Equipo del Villarreal CF: plantilla, calendario, resultados, estadísticas y noticias.",
+      "headings": [
+        "CLUB",
+        "PRIMER EQUIPO",
+        "FANS",
+        "ACTUALIDAD",
+        "MÁS EQUIPOS",
+        "ESTADIO DE LA CERÁMICA",
+        "ENDAVANT",
+        "Plantilla Primer Equipo",
+        "CUERPO TÉCNICO",
+        "Iñigo Pérez"
+      ],
+      "jsonLd": [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "Villarreal CF",
+          "url": "https://villarrealcf.es",
+          "inLanguage": "es",
+          "publisher": {
+            "@type": "SportsOrganization",
+            "name": "Villarreal CF",
+            "url": "https://villarrealcf.es",
+            "logo": "https://villarrealcf.es/favicon.svg"
+          }
+        }
+      ],
+      "text": "Primer Equipo | Villarreal CF ABONADO PLANTILLA ENTRADAS TIENDA EXPERIENCIAS LOGIN LOGIN ABONADO PLANTILLA ENTRADAS TIENDA EXPERIENCIAS V PLAY ENDAVANT ESTADIO Cargando... CLUB DATOS DEL CLUB CONTACTO DIRECTIVA Y CONSEJO PATROCINADORES INSTALACIONES HISTORIA TIENDAS OFICIALES CLUB DE EMPRESAS IDENTIDAD CORPORATIVA AGENCIA DE VIAJES TRANSPARENCIA TRABAJA CON NOSOTROS CANAL ÉTICO DELEGADO DEL MENOR FUNDACIÓN PRIMER EQUIPO PLANTILLA RESULTADOS CALENDARIO CLASIFICACIÓN NOTICIAS FANS ABONADOS CARNET SOC GROGUET PEÑAS NEWSLETTER ESPORTS VILLARREAL CF RUNNERS REDES SOCIALES ACTUALIDAD NOTICIAS SERVIDOR AUDIOVISUAL ACREDITACIONES & PRENSA MÁS EQUIPOS VILLARREAL B VILLARREAL FEMENINO CANTERA GROGUETA VILLARREAL ACADEMY CAMPUS Y TORNEOS PSICOMOTRICIDAD EQUIPOS EDI CLUBES ASOCIADOS ESTADIO DE LA CERÁMICA NUESTRO HOGAR VENTA DE ENTRADAS INMERSIÓN VILLARREAL PASSEIG GROC EXPERIENCIAS EVENTOS RESTAURANTES NOTICIAS ENDAVANT PROYECTO AFICIÓ CLUB GROGUET CULTURA ESPORTS FORMACIÓ IGUALTAT PROVÍNCIA SOLIDARITAT SOSTENIBILITAT NOTICIAS Aviso Legal | Política de Privacidad | Política de Cookies | Contacto PRIMER EQUIPO CALENDARIO RESULTADOS CLASIFICACIÓN NOTICIAS Plantilla Primer Equipo Descargar foto de la plantilla CUERPO TÉCNICO Iñigo Pérez Entrenador Adrián López Segundo entrenador Javier Mallo Preparador físico Fernando Martínez Asistente preparador físico Óscar Díaz Asistente técnico Diego Bermúdez Asistente técnico Pepe Alcaide Analista Pier Luis Analista Xavier Valero Entrenador de porteros Joel Garzón Asistente Entrenador de porteros Xisco Nadal Delegado Héctor Usó Director de los Servicios Médicos Enrique Soriano Doctor / Servicios Médicos Sergio Broceño Enfermero / Servicios Médicos Josep Rochera Fisioterapeuta Axel Tirado Fisioterapeuta Nacho Fornás Fisioterapeuta Ferran Romero Fisioterapeuta Diego Manero Fisioterapeuta José Luis Villarroya Readaptador Adrián Beltrán Readaptador Adrián Sabater Readaptador Juan Hernández Auxiliar médico Adrián Ortells Utillero Jorge Garrido Utillero Cargando noticias..."
+    },
+    {
+      "name": "Getafe CF",
+      "sourceUrl": "https://www.getafecf.com/plantilla",
+      "finalUrl": "https://www.getafecf.com/plantilla",
+      "canonical": "https://www.getafecf.com/plantilla",
+      "checkedAt": "2026-12-26T05:05:39.157Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Plantilla y jugadores del primer equipo | Getafe CF | Web Oficial",
+      "description": "Los integrantes del equipo con su dorsal. Estos son nuestros futbolistas de la primera plantilla y el cuerpo técnico del Getafe CF.",
+      "headings": [
+        "Recibe alertas del Getafe CF"
+      ],
+      "jsonLd": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "SportsTeam",
+            "name": "Getafe CF",
+            "url": "www.getafecf.com",
+            "logo": "https://statics-maker.llt-services.com/get/images/2023/04/26/xsmall/f7586262-12c3-4c86-a615-71aeaaa94a7e.png",
+            "sameAs": [
+              "https://www.facebook.com/GetafeCF",
+              "https://www.instagram.com/getafecf/channel/",
+              "https://es.linkedin.com/company/getafe-c-f-s-a-d",
+              "https://www.tiktok.com/@getafecf",
+              "https://twitter.com/GetafeCF",
+              "https://weibo.com/p/1005057446172762/home?profile_ftype=1&is_all=1#_0",
+              "https://whatsapp.com/channel/0029VaNO0oaDp2QFhViNTr36",
+              "https://www.youtube.com/getafecdefsad"
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "WebSite",
+            "url": "www.getafecf.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "www.getafecf.com/busqueda?search={search_term_string}"
+              },
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      ],
+      "text": "Plantilla y jugadores del primer equipo | Getafe CF | Web Oficial Skip to main content Plantilla Cuerpo técnico Cuerpo médico Jugadores Porteros Portero 1 Letáček Portero 13 David Soria Defensas Defensa 2 Djene Defensa 3 Davinchi Defensa 4 Sazonov Defensa 5 Abdel Abqar Defensa 14 Carvajal Defensa 15 Boselli Defensa 17 Kiko F. Defensa 21 Andrés García Defensa 22 Mojica Defensa 24 Zaid Romero Defensa 26 J. Ives Valou Centrocampistas Centrocampista 6 Mario Martín Centrocampista 8 Gudelj Centrocampista 11 R. Terrats Centrocampista 16 Francho Centrocampista 18 Uche Centrocampista 23 Mangala Delanteros Delantero 7 Juanmi Delantero 9 B. Mayoral Delantero 10 Satriano Delantero 19 Enes Ünal Delantero 20 Iván Azón Descargar la app ahora Canal ético R.S.C. Aviso Legal y Condiciones de Uso Política de Privacidad Política de Cookies PÁGINA OFICIAL © Getafe CF 2026"
+    },
+    {
+      "name": "Girona FC",
+      "sourceUrl": "https://www.gironafc.cat/es/primer-equipo-masculino",
+      "finalUrl": "https://www.gironafc.cat/es/primer-equipo-masculino",
+      "canonical": "https://www.gironafc.cat/es/primer-equipo-masculino",
+      "checkedAt": "2026-12-26T05:05:39.157Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Primer Equipo Masculino | Girona FC | Web Oficial",
+      "description": "Saber más acerca de Primer Equipo Masculino - Girona FC",
+      "headings": [],
+      "jsonLd": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "SportsTeam",
+            "name": "Girona FC",
+            "url": "www.gironafc.cat/es",
+            "logo": "https://statics-maker.llt-services.com/gir/images/2024/02/05/original/ec06d70b-44be-4189-a646-cf5bd991bfd2-112.png",
+            "sameAs": [
+              "http://www.facebook.com/gironafc",
+              "https://www.instagram.com/gironafc",
+              "https://www.tiktok.com/@gironafc",
+              "http://twitter.com/gironafc",
+              "https://www.youtube.com/gironafcvideos1213"
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "WebSite",
+            "url": "www.gironafc.cat/es",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "www.gironafc.cat/es/busqueda?search={search_term_string}"
+              },
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      ],
+      "text": "Primer Equipo Masculino | Girona FC | Web Oficial Skip to main content Primer Equipo Masculino Jugadores Cuerpo técnico Porteros Porteros 1 SERGI PUIG Porteros 13 GAZZANIGA Porteros 25 VLAD Defensas Defensa 2 MUMIN Defensa 3 MATE Defensa 4 BOÑAR Defensa 5 DAVID LÓPEZ Defensa 11 ÀLEX MORENO Defensa 16 FRANCÉS Defensa 33 LANDIM Centrocampistas Centrocampista 6 VAN DE BEEK Centrocampista 8 FRAN BELTRÁN Centrocampista 14 MORANTE Centrocampista 24 IZAN Centrocampista 30 UNAI Delanteros Delanteros 7 STUANI Delanteros 9 ABEL RUIZ Delanteros 10 PORTU Delanteros 15 PYSHCHUR Delanteros 17 BRYAN Delanteros 19 VANAT Delanteros 21 JASTIN Delanteros 22 ASPRILLA Delanteros 23 CARLES PÉREZ Política de Privacidad Aviso Legal y Condiciones de Uso Política de cookies Sistema interno de información PÀGINA OFICIAL © Girona FC 2025"
+    },
+    {
+      "name": "Deportivo Alavés",
+      "sourceUrl": "https://deportivoalaves.com/equipos/equipo-masculino",
+      "finalUrl": "https://deportivoalaves.com/equipos/equipo-masculino",
+      "canonical": "/equipos/equipo-masculino",
+      "checkedAt": "2026-12-26T05:05:39.158Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Equipo masculino y plantilla | Web Oficial Deportivo Alavés",
+      "description": "Experimenta la emoción única de un partido de fútbol en vivo. Siente el ritmo y la pasión de la afición de Mendizorroza en persona.",
+      "headings": [
+        "NEWSLETTER"
+      ],
+      "jsonLd": [],
+      "text": "Equipo masculino y plantilla | Web Oficial Deportivo Alavés Tienda oficial Instagram | X | TikTok | Facebook | Youtube | Linkedin es EUSKERA Noticias Equipos Deportivo Alavés Deportivo Alavés Fem Deportivo Alavés B Entradas Entradas LaLiga EA Sports Entradas Fútbol Femenino Entradas Fútbol Base Entradas Copa del Rey Entradas Copa de la Reina Abonados Portal de Abonados Condiciones Abono 26/27 Campaña de Abonados 26/27 Carnet Simpatizante Calendario Calendario Resultados Calendario Gloriosas ES EU Noticias Equipos Entradas Abonados Calendario Club Patrocinadores Experiencias VIP Grupos Preguntas Atención del Aficionado Juegos DA Escuela de Fútbol Contacto Instagram | X | TikTok | Facebook | Youtube | Linkedin NEWSLETTER Únete a nuestra grada virtual y sé el primero en enterarte de las últimas noticias y promociones del club. Introduce tu correo electrónico He leído y acepto la Política de privacidad del Deportivo Alavés S.A.D.   Quiero recibir comunicaciones electrónicas sobre las actividades, productos, servicios, concursos, ofertas y/o promociones del Deportivo Alavés, S.A.D.   Tienda Oficial Alavés Entradas | Venta Oficial Noticias Contacto Trabaja con Nosotros Atención del Aficionado Cervantes Ibilbidea, 20 01007  Gasteiz deportivoalavessad@alaves.com Tel. 945 13 91 91 Instagram | X | TikTok | Facebook | Youtube | Linkedin Copyright Política de Cookies Política de Privacidad Aviso Legal"
+    },
+    {
+      "name": "CA Osasuna",
+      "sourceUrl": "https://www.osasuna.es/plantilla",
+      "finalUrl": "https://www.osasuna.es/plantilla",
+      "canonical": "https://www.osasuna.es/plantilla",
+      "checkedAt": "2026-12-26T05:05:39.158Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Plantilla - Osasuna",
+      "description": "",
+      "headings": [
+        "Plantilla",
+        "Portero",
+        "S. Herrera",
+        "Aitor Fdez.",
+        "Defensa",
+        "Herrando",
+        "Rico",
+        "V. Rosier",
+        "Boyomo",
+        "Abel Bretones",
+        "Catena",
+        "Arguibide",
+        "Rockson",
+        "Medio",
+        "Torró",
+        "Moncayola",
+        "Iker Muñoz",
+        "Aimar",
+        "Rubén García",
+        "Moi Gómez",
+        "Del Castillo",
+        "Mauro",
+        "A. Osambela",
+        "Delantero",
+        "Raúl",
+        "Kike Barja",
+        "Budimir",
+        "Moro",
+        "Dubasin"
+      ],
+      "jsonLd": [],
+      "text": "Plantilla - Osasuna Equipos Partidos Noticias Osasuna TV Asamblea 2026 Tienda Entradas Área de socio Iniciar sesión Registro es Español English Euskera   Primer Equipo Osasuna Promesas Osasuna Femenino Equipos Tajonar Subiza Juvenil A Juvenil Valle de Aranguren Juvenil B Cadete A Cadete Valle de Aranguren Cadete B Infantil A Infantil B Alevín A Alevín B Alevín C Alevín D Femenino B Femenino C Femenino Cadete-Juvenil Femenino Cadete Femenino Alevín Genuine Noticias Osasuna TV Entradas Tienda Radio Osasuna Síguenos Descarga la APP Equipos Primer Equipo Osasuna Promesas Osasuna Femenino Equipos Tajonar Club Institucional Historia Instalaciones Transparencia Fundación Afición Área de Socio APP Osasuna Cuenta Osasuna Abono NFC Android Abono NFC Apple Carnet Soy Rojillo Media Noticias Osasuna TV Radio Osasuna El Sadar Historia de El Sadar Reforma Tour Áreas VIP Eventos Experiencias Internacional Osasuna Internacional Programas deportivos Tajonar experience Osasuna academy Campus Y Clinics Formación para entrenadores Empresas Club de Empresas DESCUENTOS SOCIOS Bares Rojillos Zona rojilla Osasunista desde la cuna Juegos Equipos Primer Equipo Osasuna Promesas Osasuna Femenino Equipos Tajonar Club Institucional Historia Instalaciones Transparencia Fundación Afición Área de Socio APP Osasuna Cuenta Osasuna Abono NFC Android Abono NFC Apple Carnet Soy Rojillo Media Noticias Osasuna TV Radio Osasuna El Sadar Historia de El Sadar Reforma Tour Áreas VIP Eventos Experiencias Internacional Osasuna Internacional Programas deportivos Tajonar experience Osasuna academy Campus Y Clinics Formación para entrenadores Empresas Club de Empresas DESCUENTOS SOCIOS Bares Rojillos Zona rojilla Osasunista desde la cuna Juegos Tienda Entradas Área de socio Idioma Español English Euskera Equipos Primer Equipo Plantilla Plantilla Plantilla Cuerpo técnico Resultados Partidos Clasificaciones Noticias Primer Equipo Infantil B Femenino Cadete-Juvenil Subiza Juvenil A Juvenil Valle de Aranguren Juvenil B Cadete A Cadete Valle de Aranguren Cadete B Infantil A Alevín A Alevín B Alevín C Alevín D Femenino B Femenino Alevín Femenino Cadete Femenino C Genuine Infantil B Femenino Cadete-Juvenil Primer Equipo Osasuna Promesas Osasuna Femenino Subiza Juvenil A Juvenil Valle de Aranguren Juvenil B Cadete A Cadete Valle de Aranguren Cadete B Infantil A Alevín A Alevín B Alevín C Alevín D Femenino B Femenino C Femenino Cadete Femenino Alevín Genuine Portero S. Herrera Portero 1 Aitor Fdez. Portero 13 Defensa Herrando Defensa 5 Rico Defensa 15 V. Rosier Defensa 19 Boyomo Defensa 22 Abel Bretones Defensa 23 Catena Defensa 24 Arguibide Defensa 27 Rockson Defensa 48 Medio Torró Medio 6 Moncayola Medio 7 Iker Muñoz Medio 8 Aimar Medio 10 Rubén García Medio 14 Moi Gómez Medio 16 Del Castillo Medio 20 Mauro Medio 26 A. Osambela Medio 29 Delantero Raúl Delantero 9 Kike Barja Delantero 11 Budimir Delantero 17 Moro Delantero 18 Dubasin Delantero 21 Patrocinadores Equipos Noticias Osasuna TV Radio Tienda Entradas El Sadar Club Empresas Fundación Síguenos Descarga la APP Aviso Legal Política de Privacidad Política de Cookies Ejercicio de derechos Arsol Política de gestión Declaración accesibilidad ©2025 CA Osasuna Hecho por Lobo"
+    },
+    {
+      "name": "Elche CF",
+      "sourceUrl": "https://www.elchecf.es/plantilla",
+      "finalUrl": "https://www.elchecf.es/plantilla",
+      "canonical": "https://www.elchecf.es/plantilla",
+      "checkedAt": "2026-12-26T05:05:39.159Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Plantilla | Elche CF | Web Oficial",
+      "description": "Saber más acerca de Plantilla - Elche CF",
+      "headings": [],
+      "jsonLd": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "SportsTeam",
+            "name": "Elche CF",
+            "url": "www.elchecf.es",
+            "logo": "https://statics-maker.llt-services.com/elc/images/2022/11/14/xsmall/f7d92e0b0260b85a012e6231c28be79d.png",
+            "sameAs": [
+              "https://www.facebook.com/elchecf",
+              "https://www.instagram.com/elchecf",
+              "https://es.linkedin.com/company/elche-cf-sad",
+              "https://www.tiktok.com/@elchecf",
+              "https://twitter.com/elchecf",
+              "https://m.weibo.cn/u/7583064969?uid=7583064969&luicode=10000011&lfid=100103type%3D1%26q%3Delche",
+              "https://www.youtube.com/user/ELCHECLUBFUTBOLSAD"
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "WebSite",
+            "url": "www.elchecf.es",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "www.elchecf.es/busqueda?search={search_term_string}"
+              },
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      ],
+      "text": "Plantilla | Elche CF | Web Oficial Skip to main content Plantilla Jugadores Cuerpo técnico Cuerpo médico Portero Portero 1 M. Dituro Portero 13 A. Iturbe Defensa Defensa 2 Buba Defensa 3 Roy Revivo Defensa 4 Bambo Diaby Defensa 6 Bigas Defensa 15 Lomonaco Defensa 22 Rubén Sánchez Defensa 23 V. Chust Defensa 26 Mati Barzic Centrocampista Centrocampista 5 F. Redondo Centrocampista 7 Y. Santiago Centrocampista 8 M. Aguado Centrocampista 10 Buonanotte Centrocampista 11 Germán V. Centrocampista 12 Gonzalo Villar Centrocampista 16 M. Neto Centrocampista 17 Josan Centrocampista 18 Lemar Centrocampista 19 Grady Diangana Centrocampista 29 Ali Centrocampista 32 Adam Boayar Centrocampista 47 Morcillo Delantero Delantero 9 Ezequiel Ponce Delantero 14 Fer Niño Delantero 20 Morente Delantero 21 Cepeda Delantero 24 Osorio Aviso Legal y Condiciones de Uso Política de cookies Política de privacidad PÀGINA OFICIAL © Elche CF 2024"
+    },
+    {
+      "name": "Levante UD",
+      "sourceUrl": "https://www.levanteud.com/plantilla",
+      "finalUrl": "https://www.levanteud.com/plantilla",
+      "canonical": "https://www.levanteud.com/plantilla",
+      "checkedAt": "2026-12-26T05:05:39.159Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Plantilla | Levante UD | Web Oficial",
+      "description": "Saber más acerca de Plantilla - Levante UD",
+      "headings": [],
+      "jsonLd": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "SportsTeam",
+            "name": "Levante UD",
+            "url": "www.levanteud.com",
+            "logo": "https://statics-maker.llt-services.com/lev/images/2023/01/24/xsmall/555b9edfdb6cf7f0ca0220642d2902ed.png",
+            "sameAs": [
+              "https://www.facebook.com/LevanteUD",
+              "https://instagram.com/levanteud",
+              "https://tiktok.com/@levanteud",
+              "https://twitch.tv/levanteud",
+              "https://twitter.com/levanteud",
+              "https://www.youtube.com/levanteud"
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "WebSite",
+            "url": "www.levanteud.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "www.levanteud.com/busqueda?search={search_term_string}"
+              },
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      ],
+      "text": "Plantilla | Levante UD | Web Oficial Skip to main content Plantilla Jugadores Cuerpo técnico Porteros Portero 1 P. Cuñat Portero 13 Ryan Portero 32 Álex Primo Defensas Defensa 2 Aïssa Mandi Defensa 3 Ndukwe Defensa 4 Dela Defensa 14 Cabello Defensa 17 Víctor García Defensa 22 Toljan Defensa 23 Manu Sánchez Defensa 29 Nacho Pérez Defensa 33 Marc Santos Centrocampistas Centrocampista 5 Hugo Sotelo Centrocampista 6 Dani Requena Centrocampista 8 Olasagasti Centrocampista 16 Axel Tape Centrocampista 18 Bardeli Centrocampista 20 O. Rey Centrocampista 24 Thiago Centrocampista 27 Paco Cortés Delanteros Delantero 7 R. Brugué Delantero 9 I. Romero Delantero 10 Ratkov Delantero 11 Musuayi Delantero 21 Etta Eyong Aviso Legal y Condiciones de Uso Política de Privacidad Política de cookies Canal del Informante PÁGINA OFICIAL © Levante UD 2023"
+    },
+    {
+      "name": "Málaga CF",
+      "sourceUrl": "https://www.malagacf.com/malaga-club-de-futbol",
+      "finalUrl": "https://www.malagacf.com/malaga-club-de-futbol",
+      "canonical": "https://www.malagacf.com/malaga-club-de-futbol",
+      "checkedAt": "2026-12-26T05:05:39.159Z",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "Plantilla Primer Equipo | Málaga CF | Web Oficial",
+      "description": "Plantilla oficial Málaga CF - Primer equipo. Descubre quiénes componen la plantilla oficial de la temporada 2026/27: porteros, defensas, centrocampistas, delanteros, entrenador y miembros del staff técnico y médico.",
+      "headings": [],
+      "jsonLd": [
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "SportsTeam",
+            "name": "Málaga CF",
+            "url": "www.malagacf.com",
+            "logo": "https://statics-maker.llt-services.com/mga/images/2022/12/30/xsmall/d527247765e94e3458ddfde5dea35840.png",
+            "sameAs": [
+              "http://www.facebook.com/MalagaCF",
+              "https://www.instagram.com/malagacf/",
+              "https://www.linkedin.com/company/malaga-club-de-futbol-s-a-d-/mycompany/?viewAsMember=true",
+              "https://www.tiktok.com/@malagacf",
+              "http://twitter.com/MalagaCF",
+              "http://www.youtube.com/malagacftv"
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "WebSite",
+            "url": "www.malagacf.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "www.malagacf.com/busqueda?search={search_term_string}"
+              },
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      ],
+      "text": "Plantilla Primer Equipo | Málaga CF | Web Oficial Skip to main content Málaga Club de Fútbol Jugadores Cuerpo técnico Porteros Min. jugados 1530 Goles 0 Partidos 17 Portero 1 A. Herrero Min. jugados 0 Goles 0 Partidos 0 Portero 13 Carlos López Defensas Min. jugados 885 Goles 0 Partidos 14 Defensa 3 C. Puga Min. jugados 720 Goles 0 Partidos 9 Defensa 4 Einar Min. jugados 180 Goles 0 Partidos 3 Defensa 5 Pastor Min. jugados 615 Goles 0 Partidos 12 Defensa 12 Salinas Min. jugados 1316 Goles 0 Partidos 15 Defensa 15 Recio Min. jugados 360 Goles 0 Partidos 4 Defensa 16 Murillo Min. jugados 378 Goles 0 Partidos 5 Defensa 20 F. Calero Min. jugados 205 Goles 0 Partidos 5 Defensa 25 J. Berrocal Min. jugados 946 Goles 0 Partidos 12 Defensa 31 Rafita Min. jugados 295 Goles 0 Partidos 5 Defensa 39 Aznou Centrocampistas Min. jugados 195 Goles 1 Partidos 7 Centrocampista 2 Cajuste Min. jugados 466 Goles 0 Partidos 14 Centrocampista 6 Ramón Min. jugados 898 Goles 2 Partidos 12 Centrocampista 8 Dotor Min. jugados 1335 Goles 0 Partidos 17 Centrocampista 10 D. Larrubia Min. jugados 474 Goles 0 Partidos 12 Centrocampista 14 Rafa R. Min. jugados 867 Goles 1 Partidos 13 Centrocampista 18 Martínez Min. jugados 929 Goles 0 Partidos 15 Centrocampista 22 Dani Lorenzo Min. jugados 653 Goles 0 Partidos 12 Centrocampista 23 Izan M. Min. jugados 0 Goles 0 Partidos 0 Centrocampista 35 Aaron Ochoa Delanteros Min. jugados 41 Goles 0 Partidos 3 Delantero 7 Haitam Min. jugados 1205 Goles 1 Partidos 17 Delantero 9 Chupe Min. jugados 784 Goles 0 Partidos 15 Delantero 11 Joaquín Min. jugados 77 Goles 0 Partidos 4 Delantero 17 Jauregi Min. jugados 362 Goles 0 Partidos 12 Delantero 19 Cruz Min. jugados 892 Goles 9 Partidos 13 Delantero 21 Niño Min. jugados 5 Goles 0 Partidos 1 Delantero 24 Lobete Canal Ético Aviso Legal y Condiciones de Uso Política de Privacidad Política de cookies CONDICIONES GENERALES PARA LA COMPRA DE ENTRADAS ONLINE PÀGINA OFICIAL © Málaga CF 2023"
+    }
+  ]
+}
