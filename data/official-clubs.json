@@ -63,7 +63,7 @@
         "RC Celta"
       ],
       "website": "https://rccelta.es/",
-      "squad": null
+      "squad": "https://rccelta.es/equipos/primer-equipo/"
     },
     {
       "name": "RCD Espanyol",
@@ -88,7 +88,7 @@
         "Real Sociedad"
       ],
       "website": "https://www.realsociedad.eus/",
-      "squad": null
+      "squad": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad"
     },
     {
       "name": "Sevilla FC",
@@ -97,7 +97,7 @@
         "Sevilla FC"
       ],
       "website": "https://sevillafc.es/",
-      "squad": null
+      "squad": "https://sevillafc.es/es/equipos/primer-equipo"
     },
     {
       "name": "Valencia CF",
