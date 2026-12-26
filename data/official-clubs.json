@@ -159,7 +159,9 @@
         "Elche CF"
       ],
       "website": "https://www.elchecf.es/",
-      "squad": null
+      "squad": "https://www.elchecf.es/plantilla",
+      "manager": "Eduardo Coudet",
+      "managerSource": "https://www.elchecf.es/noticias/eduardo-coudet-nuevo-entrenador-del-elche-cf"
     },
     {
       "name": "Levante UD",
