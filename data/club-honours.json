@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "competition": "Palmarés de clubes",
+  "seasonReference": "Corte de datos: 26-12-2026",
+  "methodology": "Conteos separados por competición; no se suman categorías distintas para evitar dobles conteos. Los subcampeonatos no cuentan como títulos. Solo se incluyen cifras respaldadas por las fuentes oficiales enlazadas en cada registro.",
+  "sources": {
+    "copa": "https://rfef.es/es/noticias/la-real-sociedad-amplia-su-palmares-copero",
+    "liga": "https://www.laliga.com/sala-de-prensa/palmares",
+    "supercopa": "https://rfef.es/es/noticias/una-supercopa-mas-y-ya-van-16-para-el-fc-barcelona",
+    "uefa": "https://es.uefa.com/uefachampionsleague/news/0254-0e97b2d74bea-89896c169762-1000--palmares-uefa-los-equipos-con-mas-titulos/"
+  },
+  "clubs": [
+    {
+      "name": "Athletic Club",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 8,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 24,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 3,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Atlético de Madrid",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 11,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 10,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 2,
+          "source": "supercopa"
+        },
+        {
+          "competition": "Copa de Europa / UEFA Champions League",
+          "count": 3,
+          "source": "uefa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "FC Barcelona",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 27,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 32,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 16,
+          "source": "supercopa"
+        },
+        {
+          "competition": "Copa de Europa / UEFA Champions League",
+          "count": 5,
+          "source": "uefa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Real Madrid",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 36,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 20,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 13,
+          "source": "supercopa"
+        },
+        {
+          "competition": "Copa de Europa / UEFA Champions League",
+          "count": 15,
+          "source": "uefa"
+        },
+        {
+          "competition": "Copa de la UEFA / UEFA Europa League",
+          "count": 2,
+          "source": "uefa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Real Betis",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 1,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 3,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 0,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Rayo Vallecano",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 0,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 0,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 0,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "RC Celta",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 0,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 0,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 0,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "RCD Espanyol",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 0,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 4,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 0,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "RCD Mallorca",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 0,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 1,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 1,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Real Sociedad",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 2,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 3,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 1,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Sevilla FC",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 1,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 5,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 1,
+          "source": "supercopa"
+        },
+        {
+          "competition": "Copa de la UEFA / UEFA Europa League",
+          "count": 7,
+          "source": "uefa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Valencia CF",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 6,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 8,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 1,
+          "source": "supercopa"
+        },
+        {
+          "competition": "Copa de la UEFA / UEFA Europa League",
+          "count": 1,
+          "source": "uefa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Villarreal CF",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 0,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 0,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 0,
+          "source": "supercopa"
+        },
+        {
+          "competition": "Copa de la UEFA / UEFA Europa League",
+          "count": 1,
+          "source": "uefa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Getafe CF",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 0,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 0,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 0,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Girona FC",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 0,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 0,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 0,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Deportivo Alavés",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 0,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 0,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 0,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "CA Osasuna",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 0,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 0,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 0,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Elche CF",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 0,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 0,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 0,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Levante UD",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 0,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 0,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 0,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    },
+    {
+      "name": "Málaga CF",
+      "titles": [
+        {
+          "competition": "LaLiga",
+          "count": 0,
+          "source": "liga"
+        },
+        {
+          "competition": "Copa del Rey",
+          "count": 0,
+          "source": "copa"
+        },
+        {
+          "competition": "Supercopa de España",
+          "count": 0,
+          "source": "supercopa"
+        }
+      ],
+      "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
+    }
+  ]
+}
