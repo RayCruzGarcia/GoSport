@@ -104,9 +104,16 @@ const OFFICIAL_CLUBS={
 };
 function clubOfficial(name){const n=String(name||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/\\s+/g," ").trim();return OFFICIAL_CLUBS[n]||OFFICIAL_CLUBS[n.replace(/ sad$/,"")]||null}
 async function loadClubFacts(name,title,key){
- const source=clubOfficial(name),put=(id,value)=>{const el=document.getElementById(id+"-"+key);if(el&&value)el.textContent=value};
+ const normOfficial=v=>String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\s+/g," ").trim();
+ let registry=null,snapshot=null;
+ try{const [a,b]=await Promise.all([fetch("/data/official-clubs.json",{cache:"no-store"}),fetch("/data/official-clubs-sync.json",{cache:"no-store"})]);if(a.ok)registry=await a.json();if(b.ok)snapshot=await b.json()}catch(e){}
+ const legacy=clubOfficial(name);
+ const record=registry?.clubs?.find(c=>(c.aliases||[]).some(a=>normOfficial(a)===normOfficial(name))||normOfficial(c.name)===normOfficial(name));
+ const source=record?{...legacy,url:record.website,name:record.name,squad:record.squad}:legacy;
+ const syncRecord=snapshot?.clubs?.find(c=>normOfficial(c.name)===normOfficial(source?.name||name));
+ const put=(id,value)=>{const el=document.getElementById(id+"-"+key);if(el&&value)el.textContent=value};
  const official=document.getElementById("club-official-"+key),manager=document.getElementById("manager-"+key);
- const stamp=new Date().toLocaleString("es-ES",{dateStyle:"medium",timeStyle:"short"});
+ const stamp=syncRecord?.checkedAt?new Date(syncRecord.checkedAt).toLocaleString("es-ES",{dateStyle:"medium",timeStyle:"short"}):"pendiente de primera sincronización";
  if(source){
    if(official){official.href=source.url;official.textContent="Visitar web oficial de "+source.name+" ↗"}
    put("club-meta","Fundación: "+source.founded+" · Fuente institucional: web oficial del club");
