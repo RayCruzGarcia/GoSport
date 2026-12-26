@@ -2,7 +2,7 @@
   "version": 1,
   "competition": "Palmarés de clubes",
   "seasonReference": "Corte de datos: 26-12-2026",
-  "methodology": "Conteos separados por competición; no se suman categorías distintas para evitar dobles conteos. Los subcampeonatos no cuentan como títulos. Solo se incluyen cifras respaldadas por las fuentes oficiales enlazadas en cada registro.",
+  "methodology": "Conteos separados por competición; no se suman categorías distintas para evitar dobles conteos. Los subcampeonatos no cuentan como títulos. Solo se incluyen cifras respaldadas por las fuentes oficiales enlazadas en cada registro. Las competiciones UEFA se separan por torneo: no se atribuyen títulos de Champions League a clubes que ganaron Europa League.",
   "sources": {
     "copa": "https://rfef.es/es/noticias/la-real-sociedad-amplia-su-palmares-copero",
     "liga": "https://www.laliga.com/sala-de-prensa/palmares",
@@ -21,7 +21,8 @@
         {
           "competition": "Copa del Rey",
           "count": 24,
-          "source": "copa"
+          "source": "copa",
+          "lastSeason": "2023-24"
         },
         {
           "competition": "Supercopa de España",
@@ -42,7 +43,8 @@
         {
           "competition": "Copa del Rey",
           "count": 10,
-          "source": "copa"
+          "source": "copa",
+          "lastSeason": "2012-13"
         },
         {
           "competition": "Supercopa de España",
@@ -50,9 +52,15 @@
           "source": "supercopa"
         },
         {
-          "competition": "Copa de Europa / UEFA Champions League",
+          "competition": "Copa de la UEFA / UEFA Europa League",
           "count": 3,
-          "source": "uefa"
+          "source": "uefa",
+          "seasons": [
+            "2009/10",
+            "2011/12",
+            "2017/18"
+          ],
+          "lastSeason": "2017/18"
         }
       ],
       "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
@@ -68,7 +76,8 @@
         {
           "competition": "Copa del Rey",
           "count": 32,
-          "source": "copa"
+          "source": "copa",
+          "lastSeason": "2024-25"
         },
         {
           "competition": "Supercopa de España",
@@ -78,7 +87,15 @@
         {
           "competition": "Copa de Europa / UEFA Champions League",
           "count": 5,
-          "source": "uefa"
+          "source": "uefa",
+          "seasons": [
+            "1991/92",
+            "2005/06",
+            "2008/09",
+            "2010/11",
+            "2014/15"
+          ],
+          "lastSeason": "2023/24"
         }
       ],
       "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
@@ -94,7 +111,8 @@
         {
           "competition": "Copa del Rey",
           "count": 20,
-          "source": "copa"
+          "source": "copa",
+          "lastSeason": "2022-23"
         },
         {
           "competition": "Supercopa de España",
@@ -104,12 +122,35 @@
         {
           "competition": "Copa de Europa / UEFA Champions League",
           "count": 15,
-          "source": "uefa"
+          "source": "uefa",
+          "seasons": [
+            "1955/56",
+            "1956/57",
+            "1957/58",
+            "1958/59",
+            "1959/60",
+            "1965/66",
+            "1997/98",
+            "1999/00",
+            "2001/02",
+            "2013/14",
+            "2015/16",
+            "2016/17",
+            "2017/18",
+            "2021/22",
+            "2023/24"
+          ],
+          "lastSeason": "2023/24"
         },
         {
           "competition": "Copa de la UEFA / UEFA Europa League",
           "count": 2,
-          "source": "uefa"
+          "source": "uefa",
+          "seasons": [
+            "1984/85",
+            "1985/86"
+          ],
+          "lastSeason": "1985/86"
         }
       ],
       "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
@@ -125,7 +166,8 @@
         {
           "competition": "Copa del Rey",
           "count": 3,
-          "source": "copa"
+          "source": "copa",
+          "lastSeason": "2021-22"
         },
         {
           "competition": "Supercopa de España",
@@ -188,7 +230,8 @@
         {
           "competition": "Copa del Rey",
           "count": 4,
-          "source": "copa"
+          "source": "copa",
+          "lastSeason": "2005-06"
         },
         {
           "competition": "Supercopa de España",
@@ -209,7 +252,8 @@
         {
           "competition": "Copa del Rey",
           "count": 1,
-          "source": "copa"
+          "source": "copa",
+          "lastSeason": "2002-03"
         },
         {
           "competition": "Supercopa de España",
@@ -230,7 +274,8 @@
         {
           "competition": "Copa del Rey",
           "count": 3,
-          "source": "copa"
+          "source": "copa",
+          "lastSeason": "2025-26"
         },
         {
           "competition": "Supercopa de España",
@@ -251,7 +296,8 @@
         {
           "competition": "Copa del Rey",
           "count": 5,
-          "source": "copa"
+          "source": "copa",
+          "lastSeason": "2009-10"
         },
         {
           "competition": "Supercopa de España",
@@ -261,7 +307,17 @@
         {
           "competition": "Copa de la UEFA / UEFA Europa League",
           "count": 7,
-          "source": "uefa"
+          "source": "uefa",
+          "seasons": [
+            "2005/06",
+            "2006/07",
+            "2013/14",
+            "2014/15",
+            "2015/16",
+            "2019/20",
+            "2022/23"
+          ],
+          "lastSeason": "2022/23"
         }
       ],
       "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
@@ -277,7 +333,8 @@
         {
           "competition": "Copa del Rey",
           "count": 8,
-          "source": "copa"
+          "source": "copa",
+          "lastSeason": "2018-19"
         },
         {
           "competition": "Supercopa de España",
@@ -287,7 +344,11 @@
         {
           "competition": "Copa de la UEFA / UEFA Europa League",
           "count": 1,
-          "source": "uefa"
+          "source": "uefa",
+          "seasons": [
+            "2003/04"
+          ],
+          "lastSeason": "2003/04"
         }
       ],
       "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
@@ -313,7 +374,11 @@
         {
           "competition": "Copa de la UEFA / UEFA Europa League",
           "count": 1,
-          "source": "uefa"
+          "source": "uefa",
+          "seasons": [
+            "2020/21"
+          ],
+          "lastSeason": "2020/21"
         }
       ],
       "notes": "Los conteos se presentan por competición. Las temporadas históricas completas se añadirán cuando la fuente oficial publique el listado verificable."
