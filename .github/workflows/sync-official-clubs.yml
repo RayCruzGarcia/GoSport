@@ -1,6 +1,11 @@
 name: Sync official club sources
 
 on:
+  push:
+    paths:
+      - 'data/official-clubs.json'
+      - 'scripts/sync-official-clubs.mjs'
+      - '.github/workflows/sync-official-clubs.yml'
   workflow_dispatch:
   schedule:
     - cron: "17 */6 * * *"
