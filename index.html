@@ -67,10 +67,10 @@ const OFFICIAL_CLUBS={
 "athletic club":{url:"https://www.athletic-club.eus/",name:"Athletic Club",founded:1898},
 "club atlético de madrid sad":{url:"https://www.atleticodemadrid.com/",name:"Atlético de Madrid",founded:1903},
 "club atlético de madrid":{url:"https://www.atleticodemadrid.com/",name:"Atlético de Madrid",founded:1903},
-"fútbol club barcelona":{url:"https://www.fcbarcelona.es/es/",name:"FC Barcelona",founded:1899},
-"fc barcelona":{url:"https://www.fcbarcelona.es/es/",name:"FC Barcelona",founded:1899},
-"real madrid club de fútbol":{url:"https://www.realmadrid.com/es-ES",name:"Real Madrid",founded:1902},
-"real madrid":{url:"https://www.realmadrid.com/es-ES",name:"Real Madrid",founded:1902},
+"fútbol club barcelona":{url:"https://www.fcbarcelona.es/es/",name:"FC Barcelona",founded:1899,squad:"https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",manager:"Hansi Flick"},
+"fc barcelona":{url:"https://www.fcbarcelona.es/es/",name:"FC Barcelona",founded:1899,squad:"https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",manager:"Hansi Flick"},
+"real madrid club de fútbol":{url:"https://www.realmadrid.com/es-ES",name:"Real Madrid",founded:1902,squad:"https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",manager:"José Mourinho",history:"https://www.realmadrid.com/es-ES/el-club/historia/futbol/primer-equipo-masculino/cronologia"},
+"real madrid":{url:"https://www.realmadrid.com/es-ES",name:"Real Madrid",founded:1902,squad:"https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",manager:"José Mourinho",history:"https://www.realmadrid.com/es-ES/el-club/historia/futbol/primer-equipo-masculino/cronologia"},
 "real betis balompié sad":{url:"https://www.realbetisbalompie.es/",name:"Real Betis",founded:1907},
 "real betis":{url:"https://www.realbetisbalompie.es/",name:"Real Betis",founded:1907},
 "rayo vallecano de madrid sad":{url:"https://www.rayovallecano.es/",name:"Rayo Vallecano",founded:1924},
@@ -110,13 +110,13 @@ async function loadClubFacts(name,title,key){
  if(source){
    if(official){official.href=source.url;official.textContent="Visitar web oficial de "+source.name+" ↗"}
    put("club-meta","Fundación: "+source.founded+" · Fuente institucional: web oficial del club");
-   put("manager","Consulta el primer equipo y las noticias del club en su web oficial. GoSport no mostrará un entrenador como actual sin una confirmación verificable.");
+   put("manager",source.manager?"Entrenador publicado en la plantilla oficial: "+source.manager+" · Comprobado el "+stamp:"Entrenador pendiente de confirmación reciente en la web oficial.");
    const ground=document.getElementById("club-ground-"+key);
    if(ground)ground.textContent="Estadio, instalaciones y sede: consulta la información institucional publicada por el club.";
    const img=document.getElementById("stadium-image-"+key);
    if(img){img.style.display="none";img.alt="La fotografía del estadio se añadirá cuando el club publique una imagen reutilizable y verificable."}
    const info=document.querySelector("#clubDetailContent .club-info:nth-child(4)");
-   if(info)info.innerHTML='<h3>📰 Fuente oficial y actualidad</h3><p>Información del club, comunicados, fichajes y noticias procedentes de su propio sitio web.</p><a href="'+esc(source.url)+'" target="_blank" rel="noopener" style="color:var(--lime)">Abrir web oficial ↗</a><p><small>Fuente consultada por GoSport: '+stamp+'</small></p>';
+   if(info){const links=[];if(source.squad)links.push('<p><a href="'+esc(source.squad)+'" target="_blank" rel="noopener" style="color:var(--lime)">👥 Ver plantilla oficial y fichas de jugadores ↗</a></p>');if(source.history)links.push('<p><a href="'+esc(source.history)+'" target="_blank" rel="noopener" style="color:var(--lime)">🏆 Consultar historia y títulos ↗</a></p>');info.innerHTML='<h3>📰 Fuentes oficiales del club</h3><p>Información institucional, comunicados, fichajes y noticias publicadas por el propio club.</p><a href="'+esc(source.url)+'" target="_blank" rel="noopener" style="color:var(--lime)">Abrir web oficial ↗</a>'+links.join('')+'<p><small>Fuentes oficiales comprobadas por GoSport: '+stamp+'. La plantilla enlazada pertenece al club; no se copia automáticamente a la base estadística de GoSport.</small></p>'}
  }else{
    if(official){official.href="https://www.laliga.com/laliga-easports/clubes";official.textContent="Consultar directorio oficial de LALIGA ↗"}
    put("club-meta","Web oficial aún no identificada para este nombre. No se mostrarán datos institucionales sin verificar.");
