@@ -5,6 +5,7 @@ on:
     paths:
       - 'data/official-clubs.json'
       - 'scripts/sync-official-clubs.mjs'
+      - 'scripts/sync-official-squads.mjs'
       - '.github/workflows/sync-official-clubs.yml'
   workflow_dispatch:
   schedule:
@@ -30,7 +31,9 @@ jobs:
           node-version: 22
       - name: Fetch all official club pages
         run: node scripts/sync-official-clubs.mjs
-      - name: Fetch official first-team squads\n        run: node scripts/sync-official-squads.mjs\n      - name: Commit updated snapshots
+      - name: Fetch official first-team squads
+        run: node scripts/sync-official-squads.mjs
+      - name: Commit updated snapshots
         run: |
           git config user.name "GoSport Sync Bot"
           git config user.email "actions@users.noreply.github.com"
