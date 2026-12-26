@@ -1,0 +1,38 @@
+name: Sync official club sources
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gosport-official-club-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch all official club pages
+        run: node scripts/sync-official-clubs.mjs
+      - name: Commit updated snapshots
+        run: |
+          git config user.name "GoSport Sync Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/official-clubs-sync.json
+          if git diff --cached --quiet; then
+            echo "No official source changes."
+          else
+            git commit -m "Actualizar snapshots de fuentes oficiales de clubes"
+            git push
+          fi
