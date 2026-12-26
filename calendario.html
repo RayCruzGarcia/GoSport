@@ -24,7 +24,7 @@ header{position:sticky;top:0;z-index:10;background:#080a0deF;border-bottom:1px s
 <main class="wrap">
 <section class="hero"><div class="eyebrow">⚽ FÚTBOL · CALENDARIO GLOBAL</div><h1>EL FÚTBOL,<br>TODOS LOS DÍAS.</h1><p>Consulta los partidos del día, los próximos encuentros y los resultados. Una agenda con varias competiciones en un mismo lugar.</p></section>
 <div class="datebar" id="dateTabs">
-<button class="tab active" data-range="today">Hoy</button><button class="tab" data-range="tomorrow">Mañana</button><button class="tab" data-range="yesterday">Ayer</button><button class="tab" data-range="week">Próximos 7 días</button>
+<button class="tab" data-range="today">Hoy</button><button class="tab" data-range="tomorrow">Mañana</button><button class="tab" data-range="yesterday">Ayer</button><button class="tab active" data-range="week">Próximos 7 días</button>
 </div>
 <div class="competitions" id="compTabs">
 <button class="comp active" data-comp="all">Todas</button><button class="comp" data-comp="esp.1">LaLiga</button><button class="comp" data-comp="uefa.champions">Champions League</button><button class="comp" data-comp="uefa.europa">Europa League</button><button class="comp" data-comp="uefa.europa.conf">Conference League</button><button class="comp" data-comp="esp.copa_del_rey">Copa del Rey</button><button class="comp" data-comp="eng.1">Premier League</button><button class="comp" data-comp="ger.1">Bundesliga</button><button class="comp" data-comp="ita.1">Serie A</button><button class="comp" data-comp="fra.1">Ligue 1</button><button class="comp" data-comp="por.1">Portugal</button><button class="comp" data-comp="ned.1">Eredivisie</button><button class="comp" data-comp="sco.1">Escocia</button><button class="comp" data-comp="ksa.1">Arabia Saudí</button><button class="comp" data-comp="usa.1">MLS</button>
@@ -42,7 +42,7 @@ const LEAGUES=[
  {id:'esp.copa_del_rey',name:'Copa del Rey'},{id:'eng.1',name:'Premier League'},
  {id:'ger.1',name:'Bundesliga'},{id:'ita.1',name:'Serie A'},{id:'fra.1',name:'Ligue 1'},{id:'por.1',name:'Primeira Liga'},{id:'ned.1',name:'Eredivisie'},{id:'sco.1',name:'Scottish Premiership'},{id:'ksa.1',name:'Saudi Pro League'},{id:'usa.1',name:'MLS'}
 ];
-let range='today',competition='all',loaded=[];
+let range='week',competition='all',loaded=[];
 const $=id=>document.getElementById(id);
 const localDate=(d)=>{const x=new Date(d);return [x.getFullYear(),String(x.getMonth()+1).padStart(2,'0'),String(x.getDate()).padStart(2,'0')].join('')};
 const isoDate=(d)=>{const x=new Date(d);return [x.getFullYear(),String(x.getMonth()+1).padStart(2,'0'),String(x.getDate()).padStart(2,'0')].join('-')};
