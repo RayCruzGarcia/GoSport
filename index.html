@@ -109,7 +109,7 @@ async function loadClubFacts(name,title,key){
  try{const [a,b]=await Promise.all([fetch("/data/official-clubs.json",{cache:"no-store"}),fetch("/data/official-clubs-sync.json",{cache:"no-store"})]);if(a.ok)registry=await a.json();if(b.ok)snapshot=await b.json()}catch(e){}
  const legacy=clubOfficial(name);
  const record=registry?.clubs?.find(c=>(c.aliases||[]).some(a=>normOfficial(a)===normOfficial(name))||normOfficial(c.name)===normOfficial(name));
- const source=record?{...legacy,url:record.website,name:record.name,squad:record.squad}:legacy;
+ const source=record?{...legacy,url:record.website,name:record.name,squad:record.squad,manager:record.manager||legacy?.manager,managerSource:record.managerSource}:legacy;
  const syncRecord=snapshot?.clubs?.find(c=>normOfficial(c.name)===normOfficial(source?.name||name));
  const put=(id,value)=>{const el=document.getElementById(id+"-"+key);if(el&&value)el.textContent=value};
  const official=document.getElementById("club-official-"+key),manager=document.getElementById("manager-"+key);
