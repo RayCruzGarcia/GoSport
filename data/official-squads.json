@@ -2,7 +2,7 @@
   "version": 1,
   "competition": "LaLiga EA Sports",
   "season": "2026/27",
-  "syncedAt": "2026-12-26T05:11:31.092Z",
+  "syncedAt": "2026-12-26T05:13:29.162Z",
   "clubs": [
     {
       "name": "Athletic Club",
@@ -13,73 +13,73 @@
       "managerSource": "https://www.laliga.com/en-US/clubs/athletic-club/squad",
       "players": [
         {
-          "name": "Unai Simon",
+          "name": "Unai Simón",
           "number": "1",
           "position": "Portero",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/unai-simon-mendibil.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Padilla",
           "number": "13",
           "position": "Portero",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alex-padilla-perez.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Vivian",
+          "name": "Dani Vivian",
           "number": "3",
           "position": "Defensa",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/daniel-vivian-moreno.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Paredes",
+          "name": "Aitor Paredes",
           "number": "4",
           "position": "Defensa",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/aitor-paredes-casamichana.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Yeray",
+          "name": "Yeray Álvarez",
           "number": "5",
           "position": "Defensa",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/yeray-alvarez-lopez_L.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Areso",
+          "name": "Jesús Areso",
           "number": "12",
           "position": "Defensa",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/jesus-areso-blanco.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Laporte",
+          "name": "Aymeric Laporte",
           "number": "14",
           "position": "Defensa",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/aymeric-laporte.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "H. Rincón",
           "number": "15",
           "position": "Defensa",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/hugo-rincon-lumbreras.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Yuri",
+          "name": "Yuri Berchiche",
           "number": "17",
           "position": "Defensa",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/yuri-berchiche-izeta.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Rego",
           "number": "20",
           "position": "Defensa",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alejandro-rego-mora.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
@@ -93,7 +93,7 @@
           "name": "Johaneko",
           "number": "31",
           "position": "Defensa",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/johaneko-louis-jean_L.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
@@ -104,129 +104,129 @@
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Prados",
+          "name": "Beñat Prados",
           "number": "6",
           "position": "Centrocampista",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/benat-prados-diaz.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "O. Sancet",
+          "name": "Oihan Sancet",
           "number": "8",
           "position": "Centrocampista",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/oihan-sancet-tirapu.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "R. De Galarreta",
+          "name": "Ruiz de Galarreta",
           "number": "16",
           "position": "Centrocampista",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/inigo-ruiz-de-galarreta-etxeberria.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Jauregizar",
+          "name": "Mikel Jauregizar",
           "number": "18",
           "position": "Centrocampista",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/mikel-jauregizar-alboniga.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Navarro",
+          "name": "Robert Navarro",
           "number": "23",
           "position": "Centrocampista",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/robert-navarro-munoz.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Gerenabarrena",
           "number": "24",
           "position": "Centrocampista",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/benat-gerenabarrena-zendoia.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Selton",
           "number": "44",
           "position": "Centrocampista",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/selton-sued-sanchez-camilo.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Berenguer",
+          "name": "Álex Berenguer",
           "number": "7",
           "position": "Delantero",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alejandro-berenguer-remiro.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Williams",
+          "name": "Iñaki Williams",
           "number": "9",
           "position": "Delantero",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/inaki-williams-arthuer.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Williams Jr",
+          "name": "Nico Williams",
           "number": "10",
           "position": "Delantero",
           "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Guruzeta",
+          "name": "Gorka Guruzeta",
           "number": "11",
           "position": "Delantero",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/gorka-guruzeta-rodriguez.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Maroan",
+          "name": "Maroan Sannadi",
           "number": "21",
           "position": "Delantero",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/maroan-sannadi-harrouch.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Nico Serrano",
           "number": "22",
           "position": "Delantero",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/nicolas-serrano-galdeano.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
-          "name": "Djalo",
+          "name": "Álvaro Djaló",
           "number": "25",
           "position": "Delantero",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/alvaro-djalo-dias-fernandes.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Canales",
           "number": "28",
           "position": "Delantero",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/peio-canales-urtasun.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Imga",
           "number": "33",
           "position": "Delantero",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/christian-imga-mitogo.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Vizcay",
           "number": "34",
           "position": "Delantero",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/jesus-vizcay-hurtado.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         },
         {
           "name": "Conde",
           "number": "35",
           "position": "Delantero",
-          "image": "https://cdn.athletic-club.eus/imagenes/player_images/medium/aritz-conde-albiol.png",
+          "image": null,
           "url": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
         }
       ]
@@ -1208,178 +1208,178 @@
     {
       "name": "RC Celta",
       "sourceUrl": "https://rccelta.es/equipos/primer-equipo/",
-      "checkedAt": "2026-12-26T05:11:29.812Z",
-      "status": "retained",
+      "checkedAt": "2026-12-26T05:13:00.000Z",
+      "status": "synced-official",
       "manager": null,
       "managerSource": null,
       "players": [
         {
-          "name": "Ver ficha A. Bayindir",
+          "name": "Altay Bayındır",
           "number": "1",
+          "position": "Portero",
           "image": "https://rccelta.es/app/uploads/2026/08/Altay-Bayindir.png",
-          "url": "https://rccelta.es/jugadores/altay-bayindir/",
-          "position": null
+          "url": "https://rccelta.es/jugadores/altay-bayindir/"
         },
         {
-          "name": "Ver ficha Andrei Radu",
+          "name": "Andrei Radu",
           "number": "13",
-          "image": "https://rccelta.es/app/uploads/2025/06/Andrei-Radu.png",
-          "url": "https://rccelta.es/jugadores/andrei-radu/",
-          "position": null
+          "position": "Portero",
+          "image": "https://rccelta.es/app/uploads/2026/08/Andrei-Radu.png",
+          "url": "https://rccelta.es/jugadores/andrei-radu/"
         },
         {
-          "name": "C Ver ficha Iván Villar",
+          "name": "Iván Villar",
           "number": "25",
-          "image": "https://rccelta.es/app/uploads/2022/08/Iva%CC%81n-Villar.png",
-          "url": "https://rccelta.es/jugadores/ivan-villar/",
-          "position": null
+          "position": "Portero",
+          "image": "https://rccelta.es/app/uploads/2026/08/Iva%CC%81n-Villar.png",
+          "url": "https://rccelta.es/jugadores/ivan-villar/"
         },
         {
-          "name": "C Ver ficha Carl Starfelt",
+          "name": "Carl Starfelt",
           "number": "2",
-          "image": "https://rccelta.es/app/uploads/2023/09/Carl-Starfelt-1.png",
-          "url": "https://rccelta.es/jugadores/carl-starfelt/",
-          "position": null
+          "position": "Defensa",
+          "image": "https://rccelta.es/app/uploads/2026/08/Carl-Starfelt-1.png",
+          "url": "https://rccelta.es/jugadores/carl-starfelt/"
         },
         {
-          "name": "Ver ficha Marcos Alonso",
+          "name": "Marcos Alonso",
           "number": "3",
-          "image": "https://rccelta.es/app/uploads/2024/08/Marcos-Alonso.png",
-          "url": "https://rccelta.es/jugadores/marcos-alonso/",
-          "position": null
+          "position": "Defensa",
+          "image": "https://rccelta.es/app/uploads/2026/08/Marcos-Alonso.png",
+          "url": "https://rccelta.es/jugadores/marcos-alonso/"
         },
         {
-          "name": "Ver ficha Abdoulaye Faye",
+          "name": "Abdoulaye Faye",
           "number": "4",
+          "position": "Defensa",
           "image": "https://rccelta.es/app/uploads/2026/08/FAYE.png",
-          "url": "https://rccelta.es/jugadores/abdoulaye-faye/",
-          "position": null
+          "url": "https://rccelta.es/jugadores/abdoulaye-faye/"
         },
         {
-          "name": "Ver ficha Sergio Carreira",
+          "name": "Sergio Carreira",
           "number": "5",
-          "image": "https://rccelta.es/app/uploads/2023/08/Sergio-Carreira.png",
-          "url": "https://rccelta.es/jugadores/sergio-carreira/",
-          "position": null
+          "position": "Defensa",
+          "image": "https://rccelta.es/app/uploads/2026/08/Sergio-Carreira.png",
+          "url": "https://rccelta.es/jugadores/sergio-carreira/"
         },
         {
-          "name": "Ver ficha Álvaro Núñez",
+          "name": "Álvaro Núñez",
           "number": "15",
-          "image": "https://rccelta.es/app/uploads/2026/02/A%CC%81lvaro-Nu%CC%81n%CC%83ez.png",
-          "url": "https://rccelta.es/jugadores/alvaro-nunez/",
-          "position": null
+          "position": "Defensa",
+          "image": "https://rccelta.es/app/uploads/2026/08/A%CC%81lvaro-Nu%CC%81n%CC%83ez.png",
+          "url": "https://rccelta.es/jugadores/alvaro-nunez/"
         },
         {
-          "name": "Ver ficha Javi Rueda",
+          "name": "Javi Rueda",
           "number": "17",
-          "image": "https://rccelta.es/app/uploads/2023/09/Javi-Rueda-1.png",
-          "url": "https://rccelta.es/jugadores/javi-rueda/",
-          "position": null
+          "position": "Defensa",
+          "image": "https://rccelta.es/app/uploads/2026/08/Javi-Rueda-1.png",
+          "url": "https://rccelta.es/jugadores/javi-rueda/"
         },
         {
-          "name": "Ver ficha Yoel Lago",
+          "name": "Yoel Lago",
           "number": "18",
-          "image": "https://rccelta.es/app/uploads/2020/11/Yoel-Lago-3.png",
-          "url": "https://rccelta.es/jugadores/yoel-lago/",
-          "position": null
+          "position": "Defensa",
+          "image": "https://rccelta.es/app/uploads/2026/08/Yoel-Lago-3.png",
+          "url": "https://rccelta.es/jugadores/yoel-lago/"
         },
         {
-          "name": "Ver ficha Javi Rodríguez",
+          "name": "Javi Rodríguez",
           "number": "20",
-          "image": "https://rccelta.es/app/uploads/2023/01/Javi-Rodri%CC%81guez-3.png",
-          "url": "https://rccelta.es/jugadores/javi-rodriguez/",
-          "position": null
+          "position": "Defensa",
+          "image": "https://rccelta.es/app/uploads/2026/08/Javi-Rodri%CC%81guez-3.png",
+          "url": "https://rccelta.es/jugadores/javi-rodriguez/"
         },
         {
-          "name": "Ver ficha S. Cáceres",
+          "name": "Sebastián Cáceres",
           "number": "21",
-          "image": "https://rccelta.es/app/uploads/2026/09/Sebastia%CC%81n-Ca%CC%81ceres-1.png",
-          "url": "https://rccelta.es/jugadores/sebastian-caceres/",
-          "position": null
+          "position": "Defensa",
+          "image": "https://rccelta.es/app/uploads/2026/08/Sebastia%CC%81n-Ca%CC%81ceres-1.png",
+          "url": "https://rccelta.es/jugadores/sebastian-caceres/"
         },
         {
-          "name": "Ver ficha Javi Galán",
+          "name": "Javi Galán",
           "number": "22",
-          "image": "https://rccelta.es/app/uploads/2022/08/Javi-Gala%CC%81n.png",
-          "url": "https://rccelta.es/jugadores/javi-galan/",
-          "position": null
+          "position": "Defensa",
+          "image": "https://rccelta.es/app/uploads/2026/08/Javi-Gala%CC%81n.png",
+          "url": "https://rccelta.es/jugadores/javi-galan/"
         },
         {
-          "name": "Ver ficha Ilaix Moriba",
+          "name": "Ilaix Moriba",
           "number": "6",
-          "image": "https://rccelta.es/app/uploads/2024/08/Ilaix-Moriba.png",
-          "url": "https://rccelta.es/jugadores/ilaix-moriba/",
-          "position": null
+          "position": "Centrocampista",
+          "image": "https://rccelta.es/app/uploads/2026/08/Ilaix-Moriba.png",
+          "url": "https://rccelta.es/jugadores/ilaix-moriba/"
         },
         {
-          "name": "Ver ficha Miguel Román",
+          "name": "Miguel Román",
           "number": "8",
-          "image": "https://rccelta.es/app/uploads/2023/09/Miguel-Roman.png",
-          "url": "https://rccelta.es/jugadores/miguel-roman/",
-          "position": null
+          "position": "Centrocampista",
+          "image": "https://rccelta.es/app/uploads/2026/08/Miguel-Roman.png",
+          "url": "https://rccelta.es/jugadores/miguel-roman/"
         },
         {
-          "name": "Ver ficha Aleix Febas",
+          "name": "Aleix Febas",
           "number": "14",
-          "image": "https://rccelta.es/app/uploads/2026/06/Aleix-Febas.png",
-          "url": "https://rccelta.es/jugadores/aleix-febas/",
-          "position": null
+          "position": "Centrocampista",
+          "image": "https://rccelta.es/app/uploads/2026/08/Aleix-Febas.png",
+          "url": "https://rccelta.es/jugadores/aleix-febas/"
         },
         {
-          "name": "C Ver ficha Borja Iglesias",
+          "name": "Borja Iglesias",
           "number": "7",
-          "image": "https://rccelta.es/app/uploads/2024/07/Borja-Iglesias.png",
-          "url": "https://rccelta.es/jugadores/borja-iglesias/",
-          "position": null
+          "position": "Delantero",
+          "image": "https://rccelta.es/app/uploads/2026/08/Borja-Iglesias.png",
+          "url": "https://rccelta.es/jugadores/borja-iglesias/"
         },
         {
-          "name": "Ver ficha Ferran Jutglà",
+          "name": "Ferran Jutglà",
           "number": "9",
-          "image": "https://rccelta.es/app/uploads/2025/06/Ferran-Jutgla.png",
-          "url": "https://rccelta.es/jugadores/ferran-jutgla/",
-          "position": null
+          "position": "Delantero",
+          "image": "https://rccelta.es/app/uploads/2026/08/Ferran-Jutgla.png",
+          "url": "https://rccelta.es/jugadores/ferran-jutgla/"
         },
         {
-          "name": "C Ver ficha Iago Aspas",
+          "name": "Iago Aspas",
           "number": "10",
-          "image": "https://rccelta.es/app/uploads/2020/05/Iago-Aspas.png",
-          "url": "https://rccelta.es/jugadores/iago-aspas/",
-          "position": null
+          "position": "Delantero",
+          "image": "https://rccelta.es/app/uploads/2026/08/Iago-Aspas.png",
+          "url": "https://rccelta.es/jugadores/iago-aspas/"
         },
         {
-          "name": "Ver ficha Pablo Durán",
+          "name": "Pablo Durán",
           "number": "11",
-          "image": "https://rccelta.es/app/uploads/2022/09/Pablo-Dura%CC%81n-1.png",
-          "url": "https://rccelta.es/jugadores/pablo-duran/",
-          "position": null
+          "position": "Delantero",
+          "image": "https://rccelta.es/app/uploads/2026/08/Pablo-Dura%CC%81n-1.png",
+          "url": "https://rccelta.es/jugadores/pablo-duran/"
         },
         {
-          "name": "Ver ficha Hugo González",
+          "name": "Hugo González",
           "number": "16",
-          "image": "https://rccelta.es/app/uploads/2025/02/hugo.png",
-          "url": "https://rccelta.es/jugadores/hugo-gonzalez/",
-          "position": null
+          "position": "Delantero",
+          "image": "https://rccelta.es/app/uploads/2026/08/hugo.png",
+          "url": "https://rccelta.es/jugadores/hugo-gonzalez/"
         },
         {
-          "name": "Ver ficha W. Swedberg",
+          "name": "Williot Swedberg",
           "number": "19",
-          "image": "https://rccelta.es/app/uploads/2022/08/Williot.png",
-          "url": "https://rccelta.es/jugadores/williot-swedberg/",
-          "position": null
+          "position": "Delantero",
+          "image": "https://rccelta.es/app/uploads/2026/08/Williot.png",
+          "url": "https://rccelta.es/jugadores/williot-swedberg/"
         },
         {
-          "name": "Ver ficha Hugo Álvarez",
+          "name": "Hugo Álvarez",
           "number": "23",
-          "image": "https://rccelta.es/app/uploads/2020/11/Hugo-A%CC%81lvarez.png",
-          "url": "https://rccelta.es/jugadores/hugo-alvarez/",
-          "position": null
+          "position": "Delantero",
+          "image": "https://rccelta.es/app/uploads/2026/08/Hugo-A%CC%81lvarez.png",
+          "url": "https://rccelta.es/jugadores/hugo-alvarez/"
         },
         {
-          "name": "Ver ficha C. Driouech",
+          "name": "Couhaib Driouech",
           "number": "24",
+          "position": "Delantero",
           "image": "https://rccelta.es/app/uploads/2026/08/Couhaib-Driouech-1.png",
-          "url": "https://rccelta.es/jugadores/couhaib-driouech/",
-          "position": null
+          "url": "https://rccelta.es/jugadores/couhaib-driouech/"
         }
       ]
     },
@@ -3204,823 +3204,207 @@
     },
     {
       "name": "CA Osasuna",
-      "sourceUrl": "https://www.osasuna.es/plantilla",
-      "checkedAt": "2026-12-26T05:11:29.818Z",
-      "status": "synced",
-      "manager": null,
-      "managerSource": null,
+      "sourceUrl": "https://www.laliga.com/clubes/c-a-osasuna/plantilla",
+      "checkedAt": "2026-12-26T05:13:00.000Z",
+      "status": "synced-laliga-fallback",
+      "manager": "Jagoba Arrasate",
+      "managerSource": "https://www.laliga.com/clubes/c-a-osasuna/plantilla",
       "players": [
         {
-          "name": "Equipos",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/equipos",
-          "position": null
-        },
-        {
-          "name": "Partidos",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/partidos-osasuna",
-          "position": null
-        },
-        {
-          "name": "Noticias",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/noticias",
-          "position": null
-        },
-        {
-          "name": "Osasuna TV",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/osasuna-tv",
-          "position": null
-        },
-        {
-          "name": "Iniciar sesión",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/login",
-          "position": null
-        },
-        {
-          "name": "Español",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/plantilla",
-          "position": null
-        },
-        {
-          "name": "Buscador",
-          "number": null,
-          "image": "https://www.osasuna.es/svg/ico-search.svg",
-          "url": "https://www.osasuna.es/plantilla#",
-          "position": null
-        },
-        {
-          "name": "Primer Equipo",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/primer-equipo",
-          "position": null
-        },
-        {
-          "name": "Osasuna Promesas",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/plantilla-osasunapromesas",
-          "position": null
-        },
-        {
-          "name": "Osasuna Femenino",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/plantilla-femenino",
-          "position": null
-        },
-        {
-          "name": "Subiza",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-subiza",
-          "position": null
-        },
-        {
-          "name": "Juvenil A",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-juvenil-a",
-          "position": null
-        },
-        {
-          "name": "Juvenil Valle de Aranguren",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-juvenil-valle-aranguren",
-          "position": null
-        },
-        {
-          "name": "Juvenil B",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-juvenil-b",
-          "position": null
-        },
-        {
-          "name": "Cadete A",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-cadetea",
-          "position": null
-        },
-        {
-          "name": "Cadete Valle de Aranguren",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-cadeteb",
-          "position": null
-        },
-        {
-          "name": "Cadete B",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-cadetec",
-          "position": null
-        },
-        {
-          "name": "Infantil A",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-infantila",
-          "position": null
-        },
-        {
-          "name": "Infantil B",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-infantil-b",
-          "position": null
-        },
-        {
-          "name": "Alevín A",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-alevina",
-          "position": null
-        },
-        {
-          "name": "Alevín B",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-alevinb",
-          "position": null
-        },
-        {
-          "name": "Alevín C",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-alevinc",
-          "position": null
-        },
-        {
-          "name": "Alevín D",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-alevind",
-          "position": null
-        },
-        {
-          "name": "Femenino B",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadoras-femeninob",
-          "position": null
-        },
-        {
-          "name": "Femenino C",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadoras-femeninoc",
-          "position": null
-        },
-        {
-          "name": "Femenino Cadete-Juvenil",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores22",
-          "position": null
-        },
-        {
-          "name": "Femenino Cadete",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadoras-infantil",
-          "position": null
-        },
-        {
-          "name": "Femenino Alevín",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadoras-femeninof8",
-          "position": null
-        },
-        {
-          "name": "Genuine",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores-genuine",
-          "position": null
-        },
-        {
-          "name": "Radio Osasuna",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/radio-osasuna",
-          "position": null
-        },
-        {
-          "name": "Equipos Tajonar",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/equipos-tajonar",
-          "position": null
-        },
-        {
-          "name": "Club",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/club",
-          "position": null
-        },
-        {
-          "name": "Institucional",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/institucional",
-          "position": null
-        },
-        {
-          "name": "Historia",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/historia",
-          "position": null
-        },
-        {
-          "name": "Instalaciones",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/instalaciones",
-          "position": null
-        },
-        {
-          "name": "Transparencia",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/transparencia",
-          "position": null
-        },
-        {
-          "name": "Fundación",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/fundacion3",
-          "position": null
-        },
-        {
-          "name": "Afición",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/aficion",
-          "position": null
-        },
-        {
-          "name": "Área de Socio",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/area-de-socio",
-          "position": null
-        },
-        {
-          "name": "APP Osasuna",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/app-osasuna",
-          "position": null
-        },
-        {
-          "name": "Cuenta Osasuna",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuenta-osasuna1",
-          "position": null
-        },
-        {
-          "name": "Abono NFC Android",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/abono-nfc-android",
-          "position": null
-        },
-        {
-          "name": "Abono NFC Apple",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/abono-nfc-apple",
-          "position": null
-        },
-        {
-          "name": "Carnet Soy Rojillo",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/carnet-soy-rojillo",
-          "position": null
-        },
-        {
-          "name": "El Sadar",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/el-sadar",
-          "position": null
-        },
-        {
-          "name": "Historia de El Sadar",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/historia-de-el-sadar",
-          "position": null
-        },
-        {
-          "name": "Reforma",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/reforma-el-sadar",
-          "position": null
-        },
-        {
-          "name": "Tour",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/tour",
-          "position": null
-        },
-        {
-          "name": "Áreas VIP",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/areas-vip",
-          "position": null
-        },
-        {
-          "name": "Eventos",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/eventos",
-          "position": null
-        },
-        {
-          "name": "Experiencias",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/experiencias3",
-          "position": null
-        },
-        {
-          "name": "Internacional",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/internacional",
-          "position": null
-        },
-        {
-          "name": "Osasuna Internacional",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/osasunainternacional",
-          "position": null
-        },
-        {
-          "name": "Programas deportivos",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/programasdeportivos",
-          "position": null
-        },
-        {
-          "name": "Tajonar experience",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/tajonarexperience",
-          "position": null
-        },
-        {
-          "name": "Osasuna academy",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/osasunaacademy",
-          "position": null
-        },
-        {
-          "name": "Campus Y Clinics",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/campusyclinics",
-          "position": null
-        },
-        {
-          "name": "Empresas",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/empresas",
-          "position": null
-        },
-        {
-          "name": "Club de Empresas",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/club-de-empresas",
-          "position": null
-        },
-        {
-          "name": "DESCUENTOS SOCIOS",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/descuentos-socios",
-          "position": null
-        },
-        {
-          "name": "Bares Rojillos",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/bares-rojillos",
-          "position": null
-        },
-        {
-          "name": "Zona rojilla",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/osasunistasdesdelacuna",
-          "position": null
-        },
-        {
-          "name": "Juegos",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/juegos",
-          "position": null
-        },
-        {
-          "name": "Cuerpo técnico",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico",
-          "position": null
-        },
-        {
-          "name": "Resultados",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/resultados-osasuna",
-          "position": null
-        },
-        {
-          "name": "Clasificaciones",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/clasificacion",
-          "position": null
-        },
-        {
-          "name": "Noticias",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/noticias-primer-equipo",
-          "position": null
-        },
-        {
-          "name": "Subiza",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico1",
-          "position": null
-        },
-        {
-          "name": "Juvenil A",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico-juvenil-a",
-          "position": null
-        },
-        {
-          "name": "Juvenil Valle de Aranguren",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico-valle-aranguren",
-          "position": null
-        },
-        {
-          "name": "Juvenil B",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico-juvenil-b",
-          "position": null
-        },
-        {
-          "name": "Cadete A",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico5",
-          "position": null
-        },
-        {
-          "name": "Cadete Valle de Aranguren",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico6",
-          "position": null
-        },
-        {
-          "name": "Cadete B",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico7",
-          "position": null
-        },
-        {
-          "name": "Infantil A",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico8",
-          "position": null
-        },
-        {
-          "name": "Alevín A",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico-alevin-a",
-          "position": null
-        },
-        {
-          "name": "Alevín B",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores18",
-          "position": null
-        },
-        {
-          "name": "Alevín C",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores19",
-          "position": null
-        },
-        {
-          "name": "Alevín D",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico10",
-          "position": null
-        },
-        {
-          "name": "Femenino B",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico12",
-          "position": null
-        },
-        {
-          "name": "Femenino Alevín",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico11",
-          "position": null
-        },
-        {
-          "name": "Femenino Cadete",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores20",
-          "position": null
-        },
-        {
-          "name": "Femenino C",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/jugadores21",
-          "position": null
-        },
-        {
-          "name": "Genuine",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico14",
-          "position": null
-        },
-        {
-          "name": "Infantil B",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico-infantil-b",
-          "position": null
-        },
-        {
-          "name": "Femenino Cadete-Juvenil",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/cuerpo-tecnico13",
-          "position": null
-        },
-        {
-          "name": "S. Herrera",
+          "name": "Sergio Herrera",
           "number": "1",
-          "image": "https://www.osasuna.es/public/Image/2026/8/s_herrera1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/sergio-herrera-2026",
-          "position": null
+          "position": "Portero",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/sergio-herrera"
         },
         {
-          "name": "Aitor Fdez.",
+          "name": "Aitor Fernández",
           "number": "13",
-          "image": "https://www.osasuna.es/public/Image/2026/8/aitorfdez_1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/aitor-fernandez-2026",
-          "position": null
+          "position": "Portero",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/aitor-fernandez"
         },
         {
-          "name": "Herrando",
+          "name": "Rafa Fernández",
+          "number": "31",
+          "position": "Portero",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/rafa-fernandez"
+        },
+        {
+          "name": "Mikel Bermejo",
+          "number": "32",
+          "position": "Portero",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/mikel-bermejo"
+        },
+        {
+          "name": "Jorge Herrando",
           "number": "5",
-          "image": "https://www.osasuna.es/public/Image/2026/8/herrando1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/jorge-herrando-2026",
-          "position": null
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/jorge-herrando"
         },
         {
-          "name": "Rico",
+          "name": "Diego Rico",
           "number": "15",
-          "image": "https://www.osasuna.es/public/Image/2026/8/diegoricosinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/diego-rico",
-          "position": null
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/diego-rico"
         },
         {
-          "name": "V. Rosier",
+          "name": "Valentin Rosier",
           "number": "19",
-          "image": "https://www.osasuna.es/public/Image/2026/8/v_rosier1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/valentin-rosier-2026",
-          "position": null
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/valentin-rosier"
         },
         {
-          "name": "Boyomo",
+          "name": "Flavien Boyomo",
           "number": "22",
-          "image": "https://www.osasuna.es/public/Image/2026/8/boyomo1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/enzo-boyomo-2026",
-          "position": null
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/flavien-boyomo"
         },
         {
-          "name": "Abel Bretones",
-          "number": "23",
-          "image": "https://www.osasuna.es/public/Image/2026/8/abelbretones1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/abel-bretones-2026",
-          "position": null
-        },
-        {
-          "name": "Catena",
+          "name": "Alejandro Catena",
           "number": "24",
-          "image": "https://www.osasuna.es/public/Image/2026/8/catena1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/alejandro-catena-2026",
-          "position": null
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/alejandro-catena"
         },
         {
-          "name": "Arguibide",
+          "name": "Iñigo Arguibide",
           "number": "27",
-          "image": "https://www.osasuna.es/public/Image/2026/8/arguibide1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/inigo-arguibide-2026",
-          "position": null
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/inigo-arguibide"
         },
         {
-          "name": "Rockson",
+          "name": "Unai Santos",
+          "number": "35",
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/unai-santos"
+        },
+        {
+          "name": "Rockson Yeboah",
           "number": "48",
-          "image": "https://www.osasuna.es/public/Image/2026/8/rockson_png_Retrato.webp",
-          "url": "https://www.osasuna.es/rockson-yeboah-20262",
-          "position": null
+          "position": "Defensa",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/rockson-yeboah"
         },
         {
-          "name": "Torró",
+          "name": "Lucas Torró",
           "number": "6",
-          "image": "https://www.osasuna.es/public/Image/2026/8/torr1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/lucas-torro-2026",
-          "position": null
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/lucas-torro"
         },
         {
-          "name": "Moncayola",
+          "name": "Jon Moncayola",
           "number": "7",
-          "image": "https://www.osasuna.es/public/Image/2026/8/moncayola1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/jon-moncayola-2026",
-          "position": null
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/jon-moncayola"
         },
         {
           "name": "Iker Muñoz",
           "number": "8",
-          "image": "https://www.osasuna.es/public/Image/2026/8/ikermuoz1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/iker-munoz-2026",
-          "position": null
-        },
-        {
-          "name": "Aimar",
-          "number": "10",
-          "image": "https://www.osasuna.es/public/Image/2026/8/aimar1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/aimar-oroz-2026",
-          "position": null
-        },
-        {
-          "name": "Rubén García",
-          "number": "14",
-          "image": "https://www.osasuna.es/public/Image/2026/8/rubngarcasin1fondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/ruben-garcia-2026",
-          "position": null
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/iker-munoz"
         },
         {
           "name": "Moi Gómez",
           "number": "16",
-          "image": "https://www.osasuna.es/public/Image/2026/8/moigmez1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/moi-gomez-2026",
-          "position": null
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/moi-gomez"
         },
         {
-          "name": "Del Castillo",
+          "name": "Raúl Moro",
+          "number": "18",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/raul-moro"
+        },
+        {
+          "name": "Romain Del Castillo",
           "number": "20",
-          "image": "https://www.osasuna.es/public/Image/2026/9/partedn2026-09-03_r1jp9066copia_png_Retrato.webp",
-          "url": "https://www.osasuna.es/romain-del-castillo",
-          "position": null
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/romain-del-castillo"
         },
         {
-          "name": "Mauro",
+          "name": "Jonathan Dubasin",
+          "number": "21",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/jonathan-dubasin"
+        },
+        {
+          "name": "Abel Bretones",
+          "number": "23",
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/abel-bretones"
+        },
+        {
+          "name": "Mauro Echegoyen",
           "number": "26",
-          "image": "https://www.osasuna.es/public/Image/2026/8/saiz7509copia_png_Retrato.webp",
-          "url": "https://www.osasuna.es/mauro-echegoyen-2026",
-          "position": null
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/mauro-echegoyen"
         },
         {
-          "name": "A. Osambela",
+          "name": "Asier Osambela",
           "number": "29",
-          "image": "https://www.osasuna.es/public/Image/2026/8/osambela_png_Retrato.webp",
-          "url": "https://www.osasuna.es/asier-osambela-2026",
-          "position": null
+          "position": "Centrocampista",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/asier-osambela"
         },
         {
-          "name": "Raúl",
+          "name": "Raúl García",
           "number": "9",
-          "image": "https://www.osasuna.es/public/Image/2026/8/ral1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/raul-garcia-2026",
-          "position": null
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/raul-garcia"
+        },
+        {
+          "name": "Aimar Oroz",
+          "number": "10",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/aimar-oroz"
         },
         {
           "name": "Kike Barja",
           "number": "11",
-          "image": "https://www.osasuna.es/public/Image/2026/8/kikebarja1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/kike-barja-2026",
-          "position": null
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/kike-barja"
         },
         {
-          "name": "Budimir",
+          "name": "Rubén García",
+          "number": "14",
+          "position": "Delantero",
+          "image": null,
+          "url": "https://www.laliga.com/jugador/ruben-garcia"
+        },
+        {
+          "name": "Ante Budimir",
           "number": "17",
-          "image": "https://www.osasuna.es/public/Image/2026/8/budimir1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/ante-budimir-2026",
-          "position": null
-        },
-        {
-          "name": "Moro",
-          "number": "18",
-          "image": "https://www.osasuna.es/public/Image/2026/8/moro1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/raul-moro-2026",
-          "position": null
-        },
-        {
-          "name": "Dubasin",
-          "number": "21",
-          "image": "https://www.osasuna.es/public/Image/2026/8/dubasin1sinfondo_png_Retrato.webp",
-          "url": "https://www.osasuna.es/jonathan-dubasin-2026",
-          "position": null
-        },
-        {
-          "name": "Aviso Legal",
-          "number": null,
+          "position": "Delantero",
           "image": null,
-          "url": "https://www.osasuna.es/aviso-legal",
-          "position": null
+          "url": "https://www.laliga.com/jugador/ante-budimir"
         },
         {
-          "name": "Política de Privacidad",
-          "number": null,
+          "name": "Asier Bonel",
+          "number": "30",
+          "position": "Delantero",
           "image": null,
-          "url": "https://www.osasuna.es/politica-de-privacidad",
-          "position": null
-        },
-        {
-          "name": "Política de Cookies",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/politica-de-cookies",
-          "position": null
-        },
-        {
-          "name": "Ejercicio de derechos Arsol",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/ejercicio-de-derechos-arsol",
-          "position": null
-        },
-        {
-          "name": "Política de gestión",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/politica-de-gestion",
-          "position": null
-        },
-        {
-          "name": "Declaración accesibilidad",
-          "number": null,
-          "image": null,
-          "url": "https://www.osasuna.es/accesibilidad",
-          "position": null
+          "url": "https://www.laliga.com/jugador/asier-bonel"
         }
       ]
     },
