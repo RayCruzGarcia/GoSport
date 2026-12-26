@@ -9,7 +9,10 @@
         "Athletic Club"
       ],
       "website": "https://www.athletic-club.eus/",
-      "squad": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/plantilla/"
+      "squad": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/plantilla/",
+      "fallbackSquad": "https://www.laliga.com/en-US/clubs/athletic-club/squad",
+      "manager": "Terzic",
+      "managerSource": "https://www.laliga.com/en-US/clubs/athletic-club/squad"
     },
     {
       "name": "Atlético de Madrid",
@@ -71,7 +74,10 @@
         "RCD Espanyol de Barcelona"
       ],
       "website": "https://www.rcdespanyol.com/",
-      "squad": "https://www.rcdespanyol.com/es/equipos/rcd-espanyol/1"
+      "squad": "https://www.rcdespanyol.com/es/equipos/rcd-espanyol/1",
+      "fallbackSquad": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad",
+      "manager": "Eder Sarabia",
+      "managerSource": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad"
     },
     {
       "name": "RCD Mallorca",
@@ -97,7 +103,10 @@
         "Sevilla FC"
       ],
       "website": "https://sevillafc.es/",
-      "squad": "https://sevillafc.es/es/equipos/primer-equipo"
+      "squad": "https://sevillafc.es/es/equipos/primer-equipo",
+      "fallbackSquad": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad",
+      "manager": "Luis Garcia",
+      "managerSource": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad"
     },
     {
       "name": "Valencia CF",
@@ -141,7 +150,10 @@
         "Deportivo Alavés"
       ],
       "website": "https://deportivoalaves.com/",
-      "squad": "https://deportivoalaves.com/equipos/equipo-masculino"
+      "squad": "https://deportivoalaves.com/equipos/equipo-masculino",
+      "fallbackSquad": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla",
+      "manager": "Sanchez Flores",
+      "managerSource": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla"
     },
     {
       "name": "CA Osasuna",
