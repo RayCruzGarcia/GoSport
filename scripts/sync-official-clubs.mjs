@@ -15,9 +15,9 @@ function strip(html = "") {
     .replace(/<svg\b[\s\S]*?<\/svg>/gi, " ")
     .replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
 }
-function meta(html, key) {
-  const re = new RegExp('<meta[^>]+(?:name|property)=["\\']' + key.replace(/[.*+?^${}()|[\\]\\]/g, "\\$&") + '["\\'][^>]+content=["\\']([^"\\']*)', "i");
-  return decode(html.match(re)?.[1] || "");
+function meta(html) {
+  const tag = html.match(/<meta[^>]+(?:name|property)=["'](?:description|og:description)["'][^>]*>/i)?.[0] || "";
+  return decode(tag.match(/content=["']([^"']*)/i)?.[1] || "");
 }
 async function syncClub(club) {
   const sourceUrl = club.squad || club.website;
