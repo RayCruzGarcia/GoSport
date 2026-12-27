@@ -2,17 +2,17 @@
   "version": 1,
   "competition": "LaLiga EA Sports",
   "season": "2026/27",
-  "syncedAt": "2026-12-27T05:55:33.952Z",
+  "syncedAt": "2026-12-27T13:30:32.530Z",
   "total": 20,
-  "successful": 20,
-  "failed": 0,
+  "successful": 19,
+  "failed": 1,
   "clubs": [
     {
       "name": "Athletic Club",
       "sourceUrl": "https://www.laliga.com/en-US/clubs/athletic-club/squad",
       "finalUrl": "https://www.laliga.com/en-US/clubs/athletic-club/squad",
       "canonical": "https://www.laliga.com/en-GB/clubs/athletic-club/squad",
-      "checkedAt": "2026-12-27T05:55:31.051Z",
+      "checkedAt": "2026-12-27T13:30:29.739Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Official Athletic Club staff in 2026/27 | LALIGA",
@@ -87,7 +87,7 @@
       "sourceUrl": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
       "finalUrl": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
       "canonical": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
-      "checkedAt": "2026-12-27T05:55:31.102Z",
+      "checkedAt": "2026-12-27T13:30:29.816Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Plantilla del Atlético de Madrid: temporada 2026-2027",
@@ -97,240 +97,22 @@
         "&Uacute;LTIMAS NOTICIAS"
       ],
       "jsonLd": [],
-      "text": "Plantilla del Atlético de Madrid: temporada 2026-2027 Patrocinadores principales Atlético de Madrid ENTRADAS TIENDAS HAZTE SOCIO HOSPITALITY & EVENTS TOUR Y MUSEO ES --> Ir a atleticodemadrid.com EN ENTRADAS TIENDAS HAZTE SOCIO HOSPITALITY & EVENTS TOUR Y MUSEO ENTRADAS TIENDAS HAZTE SOCIO HOSPITALITY & EVENTS TOUR Y MUSEO EQUIPOS Primer equipo masculino Primer equipo femenino Academia AFICIONADOS Hazte socio Abonos Área personal Senado Peñas Normativa Noticias VIP Y EVENTOS ACADEMIA ¿Qué es la Academia? Campus Escuelas de Tecnificación Experiencias internacionales Sistema de Protección a la Infancia RIYADH AIR METROPOLITANO Nuestro estadio Cómo llegar Tour, Museo y Fan Moments Vip y eventos Restauración Galerías Vídeos Noticias CLUB Historia Ética y Cumplimiento Sede electrónica Fundación Atlético de Madrid Sostenibilidad ¡Contamos contigo! Contacto y horarios Noticias Galerías Vídeos FUNDACIÓN ATLÉTICO DE MADRID WE LOVE FOOTBALL TOUR, MUSEO Y FAN MOMENTS INDI PARK ATLETI LAB EQUIPOS Primer equipo masculino Plantilla y estadísticas Calendario completo Noticias Fotogalerías Vídeos Patrocinadores Histórico de Plantillas Primer equipo femenino Academia EQUIPOS Primer equipo masculino Primer equipo femenino Academia Primer equipo masculino Plantilla y estadísticas Calendario completo Noticias Fotogalerías Vídeos Patrocinadores Histórico de Plantillas 1 J. MUSSO 13 OBLAK 25 ESQUIVEL 17 HANCKO 18 MARC PUBILL 21 ROMERO 22 GRIMALDO 24 LE NORMAND 30 D. MARTÍNEZ 3 OBED VARGAS 4 MENDOZA 5 JOHNNY 6 KOKE 7 KANG IN 8 BARRIOS 10 ÁLEX B. 14 M. LLORENTE 16 ARNAU ORTIZ 20 GIULIANO 23 HJULMAND 9 SØRLOTH 11 LOOKMAN 15 J. DAVID 19 J. ALVAREZ CUERPO TÉCNICO Diego Pablo Simeone Entrenador Pablo Vercellone Preparador de porteros Luis Piñedo Betrián Preparador físico Gustavo López Asistente de entrenador Hernán Bonvicini Asistente de entrenador Gabriel Fernández Arenas Asistente de entrenador ESTADÍSTICAS DEL EQUIPO LaLiga &Uacute;LTIMAS NOTICIAS 26 de diciembre, 2026 - 9:30 El Infantil B participará en el XXX Torneo Internacional LaLiga FC Futures 26 de diciembre, 2026 - 9:00 Nuestro Atleti retomará los entrenamientos este lunes 24 de diciembre, 2026 - 12:00 ¡Os deseamos una feliz y rojiblanca Navidad! 23 de diciembre, 2026 - 13:00 ‘Desmond 5.0’: estrenamos nuestro spot de Navidad 23 de diciembre, 2026 - 9:03 Se cumplen 15 años de Simeone al frente del banquillo rojiblanco CLASIFICACIÓN LaLiga Ver clasificación completa Ver clasificación completa UEFA Champions League Ver todos los patrocinadores ATLETI ENTRADAS HAZTE SOCIO TIENDAS TOUR & MUSEUM EN PRIMER EQUIPO MASCULINO PRIMER EQUIPO FEMENINO ACADEMIA AFICIONADOS PATROCINADORES CLUB RIYADH AIR METROPOLITANO FUNDACIÓN UNIVERSIDAD DESCARGA LA APP AVISO LEGAL BUZÓN ÉTICO POLÍTICA DE PRIVACIDAD POLÍTICA DE COOKIES CONTACTO Y HORARIOS ÁREA DE PRENSA",
+      "text": "Plantilla del Atlético de Madrid: temporada 2026-2027 Patrocinadores principales Atlético de Madrid ENTRADAS TIENDAS HAZTE SOCIO HOSPITALITY & EVENTS TOUR Y MUSEO ES --> Ir a atleticodemadrid.com EN ENTRADAS TIENDAS HAZTE SOCIO HOSPITALITY & EVENTS TOUR Y MUSEO ENTRADAS TIENDAS HAZTE SOCIO HOSPITALITY & EVENTS TOUR Y MUSEO EQUIPOS Primer equipo masculino Primer equipo femenino Academia AFICIONADOS Hazte socio Abonos Área personal Senado Peñas Normativa Noticias VIP Y EVENTOS ACADEMIA ¿Qué es la Academia? Campus Escuelas de Tecnificación Experiencias internacionales Sistema de Protección a la Infancia RIYADH AIR METROPOLITANO Nuestro estadio Cómo llegar Tour, Museo y Fan Moments Vip y eventos Restauración Galerías Vídeos Noticias CLUB Historia Ética y Cumplimiento Sede electrónica Fundación Atlético de Madrid Sostenibilidad ¡Contamos contigo! Contacto y horarios Noticias Galerías Vídeos FUNDACIÓN ATLÉTICO DE MADRID WE LOVE FOOTBALL TOUR, MUSEO Y FAN MOMENTS INDI PARK ATLETI LAB EQUIPOS Primer equipo masculino Plantilla y estadísticas Calendario completo Noticias Fotogalerías Vídeos Patrocinadores Histórico de Plantillas Primer equipo femenino Academia EQUIPOS Primer equipo masculino Primer equipo femenino Academia Primer equipo masculino Plantilla y estadísticas Calendario completo Noticias Fotogalerías Vídeos Patrocinadores Histórico de Plantillas 1 J. MUSSO 13 OBLAK 25 ESQUIVEL 17 HANCKO 18 MARC PUBILL 21 ROMERO 22 GRIMALDO 24 LE NORMAND 30 D. MARTÍNEZ 3 OBED VARGAS 4 MENDOZA 5 JOHNNY 6 KOKE 7 KANG IN 8 BARRIOS 10 ÁLEX B. 14 M. LLORENTE 16 ARNAU ORTIZ 20 GIULIANO 23 HJULMAND 9 SØRLOTH 11 LOOKMAN 15 J. DAVID 19 J. ALVAREZ CUERPO TÉCNICO Diego Pablo Simeone Entrenador Pablo Vercellone Preparador de porteros Luis Piñedo Betrián Preparador físico Gustavo López Asistente de entrenador Hernán Bonvicini Asistente de entrenador Gabriel Fernández Arenas Asistente de entrenador ESTADÍSTICAS DEL EQUIPO LaLiga &Uacute;LTIMAS NOTICIAS 27 de diciembre, 2026 - 13:10 Estreno triunfal del Infantil B en LaLiga FC Futures 26 de diciembre, 2026 - 9:30 El Infantil B participará en el XXX Torneo Internacional LaLiga FC Futures 26 de diciembre, 2026 - 9:00 Nuestro Atleti retomará los entrenamientos este lunes 24 de diciembre, 2026 - 12:00 ¡Os deseamos una feliz y rojiblanca Navidad! 23 de diciembre, 2026 - 13:00 ‘Desmond 5.0’: estrenamos nuestro spot de Navidad CLASIFICACIÓN LaLiga Ver clasificación completa Ver clasificación completa UEFA Champions League Ver todos los patrocinadores ATLETI ENTRADAS HAZTE SOCIO TIENDAS TOUR & MUSEUM EN PRIMER EQUIPO MASCULINO PRIMER EQUIPO FEMENINO ACADEMIA AFICIONADOS PATROCINADORES CLUB RIYADH AIR METROPOLITANO FUNDACIÓN UNIVERSIDAD DESCARGA LA APP AVISO LEGAL BUZÓN ÉTICO POLÍTICA DE PRIVACIDAD POLÍTICA DE COOKIES CONTACTO Y HORARIOS ÁREA DE PRENSA",
       "fallbackUsed": false
     },
     {
       "name": "FC Barcelona",
       "sourceUrl": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
-      "finalUrl": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
-      "canonical": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
-      "checkedAt": "2026-12-27T05:55:31.104Z",
-      "status": "ok",
-      "httpStatus": 200,
-      "title": "Jugadores -  Canal Oficial FC Barcelona",
-      "description": "Descubre la plantilla oficial del FC Barcelona. Te contamos todo lo que hay que saber sobre tus jugadores favoritos y el cuerpo técnico del Barça.",
-      "headings": [
-        "FC Barcelona - Primer Equipo",
-        "FC Barcelona First Team",
-        "Porteros",
-        "Defensas",
-        "Centrocampistas",
-        "Delanteros",
-        "Productos Barça",
-        "Club",
-        "Historia",
-        "Relacionado Con este contenido"
-      ],
-      "jsonLd": [
-        {
-          "@context": "http://schema.org",
-          "@type": "Organization",
-          "name": "FC Barcelona",
-          "logo": "https://www.fcbarcelona.es/resources/v14.2.2-9645/i/elements/fcb-meta-logo.png",
-          "url": "https://www.fcbarcelona.es",
-          "sameAs": [
-            "https://www.facebook.com/fcbarcelona",
-            "https://twitter.com/FCBarcelona_es",
-            "http://instagram.com/fcbarcelona",
-            "https://www.youtube.com/fcbarcelona",
-            "https://plus.google.com/116151548242653888082/posts",
-            "https://www.linkedin.com/company-beta/37347/",
-            "https://www.pinterest.es/fcbarcelona/"
-          ],
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Barcelona, España",
-            "postalCode": "08028",
-            "streetAddress": "C. d'Aristides Maillol, 12"
-          }
-        },
-        {
-          "@context": "http://schema.org/",
-          "@type": "SportsTeam",
-          "sport": "Football",
-          "name": "FC Barcelona",
-          "athlete": [
-            {
-              "@type": "Person",
-              "name": "Marc ter Stegen",
-              "nationality": "Germany",
-              "birthDate": "30 April 1992",
-              "height": "187cm",
-              "weight": "88kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Iñaki Peña",
-              "nationality": "Spain",
-              "birthDate": "2 March 1999",
-              "height": "184cm",
-              "weight": "78kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Héctor Bellerín",
-              "nationality": "Spain",
-              "birthDate": "19 March 1995",
-              "height": "178cm",
-              "weight": "74kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Gerard Piqué",
-              "nationality": "Spain",
-              "birthDate": "2 February 1987",
-              "height": "194cm",
-              "weight": "85kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Ronald Araujo",
-              "nationality": "Uruguay",
-              "birthDate": "7 March 1999",
-              "height": "191cm",
-              "weight": "96kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Andreas Christensen",
-              "nationality": "Denmark",
-              "birthDate": "10 April 1996",
-              "height": "189cm",
-              "weight": "84kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Marcos Alonso",
-              "nationality": "Spain",
-              "birthDate": "28 December 1990",
-              "height": "188cm",
-              "weight": "84kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Jordi Alba",
-              "nationality": "Spain",
-              "birthDate": "21 March 1989",
-              "height": "170cm",
-              "weight": "68kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Jules Koundé",
-              "nationality": "France",
-              "birthDate": "12 November 1998",
-              "height": "181cm",
-              "weight": "84kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Eric García",
-              "nationality": "Spain",
-              "birthDate": "9 January 2001",
-              "height": "180cm",
-              "weight": "77kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Sergio Busquets",
-              "nationality": "Spain",
-              "birthDate": "16 July 1988",
-              "height": "189cm",
-              "weight": "74kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Pedri",
-              "nationality": "Spain",
-              "birthDate": "25 November 2002",
-              "height": "174cm",
-              "weight": "68kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Franck Kessie",
-              "nationality": "Cote D’Ivoire",
-              "birthDate": "19 December 1996",
-              "height": "183cm",
-              "weight": "90kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Sergi Roberto",
-              "nationality": "Spain",
-              "birthDate": "7 February 1992",
-              "height": "178cm",
-              "weight": "68kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Frenkie de Jong",
-              "nationality": "Netherlands",
-              "birthDate": "12 May 1997",
-              "height": "181cm",
-              "weight": "74kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Ousmane Dembélé",
-              "nationality": "France",
-              "birthDate": "15 May 1997",
-              "height": "178cm",
-              "weight": "67kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Robert Lewandowski",
-              "nationality": "Poland",
-              "birthDate": "21 August 1988",
-              "height": "186cm",
-              "weight": "81kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Ansu Fati",
-              "nationality": "Spain",
-              "birthDate": "31 October 2002",
-              "height": "178cm",
-              "weight": "66kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Ferran Torres",
-              "nationality": "Spain",
-              "birthDate": "29 February 2000",
-              "height": "182cm",
-              "weight": "80kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Memphis Depay",
-              "nationality": "Netherlands",
-              "birthDate": "13 February 1994",
-              "height": "178cm",
-              "weight": "78kg"
-            },
-            {
-              "@type": "Person",
-              "name": "Raphinha",
-              "nationality": "Brazil",
-              "birthDate": "14 December 1996",
-              "height": "176cm",
-              "weight": "69kg"
-            }
-          ]
-        }
-      ],
-      "text": "Jugadores - Canal Oficial FC Barcelona ⚽¡No te pierdas los próximos partidos! COMPRAR ENTRADAS FC Barcelona club badge user Culers Culers Culer Culer Premium Socio user Culers Login barca-monochrome Regístrate como Culer close Cerca Menu b-play Barça Play uniform Tienda ticket-full Entradas y Museo culers-ball Culers ticket-vip BARÇA BUSINESS Enlace externo document Barça Education ⚽¡No te pierdas los próximos partidos! COMPRAR ENTRADAS user Culers Culers Culer Culer Premium Socio user Culers Login barca-monochrome Regístrate como Culer close Cerca ES Escoge tu idioma Cerca English Català Castellano Visualizando Français 日本語 中文 filled-badge www Barça Escola El modelo de escuela del FC Barcelona dirigida a niños y niñas. Barça Fundació Web oficial de la Barça Foundation Barça Innovation Hub Barça Innovation Hub. El centro del conocimiento y la innovación deportiva. Barça Mobile La operadora de telefonia móvil virtual del FC Barcelona Espai Barça El espacio de deportes y entretenimiento más grande e innovador Memorial FC Barcelona Web Oficial del Memorial FC Barcelona Barça Vision Barça Vision revoluciona la experiencia de la afición con nuevos productos y servicios basados en los activos digitales del FC Barcelona a través de diversos formatos como NFTs, tokens de utilidad y metaverso. Barça Official Store Camp Nou Visita ahora la Barça Official Store Camp Nou Barça Penyes Toda la información oficial de las Peñas del FC Barcelona Agrupació Jugadors La entidad que une ex futbolistas de todas las categorías del FC Barcelona. Barça Players ¡Encuentra todos los jugadores/as que han pasado por la historia del Barça! FC Barcelona Desplaçaments Viaja con el Barça y preocúpate sólo de animar a tu equipo. Barça Rookies Los fans más especiales del Barça! FC Barcelona club badge Entradas y Museo label.share.caretdown Fútbol masculino VIP Fútbol masculino Tours & Museo Baloncesto masculino Fútbol femenino Balonmano Fútbol Sala Hockey Patines Barça Atlètic Pista de hielo Packs y promociones Barça Business Barçaland Todo sobre entradas Tienda Culers Barça Play Primer equipo label.aria.caretdown Actualidad Calendario Entradas Resultados Clasificación Jugadores Fotos Palmarés Club label.aria.caretdown Cómo llegar Cat Culer Actualidad Agenda Revista Barça Organización Identidad Historia Fundación Centro de documentación Sostenibilidad La Masia Estatutos Instalaciones Barça Innovation Hub Transparencia y Compliance Protección infancia Servicios Prensa Accesibilidad Patrocinadores Nuestro olor Barça y Mujer Punt Lila Espai Barça Socios label.aria.caretdown Actualidad Renovación Carné 2027 Pase Temporada 2026/27 Atención al socio Trámites Online Trámites y gestiones Abonos Hacerse socio Ventajas y servicios Galería fotográfica OAE Síndico de Socios Seient Lliure FC Barcelona Desplaçaments Entradas fuera de casa Peñas Gol1957 Preguntas frecuentes Más equipos label.aria.caretdown Más equipos Fútbol Primer equipo Femenino Barça Atlètic Barça Legends Formativo masculino Formativo femenino F. Barça Genuine Campus Verano Baloncesto Primer Equipo Base Campus Verano Balonmano Primer Equipo Barça Atlètic Base Campus Verano Fútbol sala Primer equipo Barça Atlètic Base Campus Verano Hockey Patines Primer equipo Barça Atlètic Base Campus Verano Deportes Amateurs Información general Atletismo Baloncesto en silla de ruedas Hockey sobre hielo Hockey hierba Patinaje artístico Escuela de Patinaje Rugby Voleibol Apúntate a las amateurs Esports Noticias Jugadores Palmarés caret-down label.aria.caretdown Elige tu idioma English Català Castellano Français 日本語 中文 caret-down Webs del Barça Web Oficial del FC Barcelona Barça Escola Barça Fundació Espai Barça Barça Mobile Memorial FC Barcelona Barça Vision Barça Innovation Hub Descarga la App oficial del FC Barcelona label.aria.search Buscar Cerca Jugadores caret-down Primer equipo Actualidad Calendario Entradas Resultados Clasificación Jugadores Fotos Palmarés caret-down Club Cómo llegar Cat Culer Actualidad Agenda Revista Barça Organización plusicon más Junta Directiva Estructura ejecutiva Organigramas chevron-right label.aria.chevronright Órganos chevron-right label.aria.chevronright Documents chevron-right label.aria.chevronright Comisiones y órganos chevron-right label.aria.chevronright Organización Identidad plusicon más Barça Academy Más que un club Masia 360 La Masia Identidad Historia plusicon más Década a década Presidentes Jugadores de leyenda Entrenadores Centro de documentación Historia Fundación Centro de documentación Sostenibilidad La Masia Estatutos Instalaciones plusicon más Instalaciones Spotify Camp Nou Palau Blaugrana Estadi Johan Cruyff Barça Cafe Ciutat Esportiva La Masia Instalaciones Barça Innovation Hub Transparencia y Compliance Protección infancia Servicios plusicon más Servicios Servicios Médicos Accesibilidad Servicios Prensa plusicon más Acreditaciones Instalaciones Prensa Accesibilidad Patrocinadores Nuestro olor Barça y Mujer Punt Lila Política de Privacidad caret-down Socios Actualidad Renovación Carné 2027 Pase Temporada 2026/27 Atención al socio Trámites Online Trámites y gestiones Abonos Hacerse socio Ventajas y servicios OAE Síndico de Socios Seient Lliure FC Barcelona Desplaçaments Entradas fuera de casa Peñas Gol1957 Preguntas frecuentes Galería fotográfica caret-down Más equipos Fútbol plusicon más Primer equipo Femenino plusicon más Actualidad Calendario Entradas Resultados Clasificaciones Jugadoras Palmarés Fotos Jugadoras históricas Barça Atlètic plusicon más Actualidad Calendario Entradas Resultados Clasificaciones Jugadores Fotos Historia Barça Legends plusicon más Contacto Jugadores Partidos Noticias Sobre Nosotros Formativo masculino plusicon más Actualidad Fotos Juvenil A Juvenil B SUB16 SUB15 SUB14 SUB13 SUB12 SUB11 A SUB11 B SUB10 A SUB10 B SUB9 A SUB9 B SUB8 A SUB8 B Formativo femenino plusicon más Actualidad Fotos Femenino B Femenino C Juvenil SUB14 B SUB13 B SUB12 C SUB11 C F. Barça Genuine Campus Verano Fútbol Baloncesto plusicon más Primer Equipo plusicon más Actualidad Calendario Entradas Resultados Clasificación Jugadores Fotos Historia Palmarés Base plusicon más Base Barça Atlètic Junior Cadete A Cadete B Infantil A Infantil B Mini Campus Verano Baloncesto Balonmano plusicon más Primer Equipo plusicon más Actualidad Calendario Entradas Resultados Clasificaciones Jugadores Fotos Historia Palmarés Barça Atlètic plusicon más Actualidad Calendario Resultados Clasificaciones Jugadores Fotos Base plusicon más Actualidad Juvenil Cadete A Cadete B Infantil A Infantil B Balonmano Fútbol sala plusicon más Primer equipo plusicon más Actualidad Calendario Entradas Resultados Clasificaciones Jugadors Fotos Palmarés Historia Barça Atlètic plusicon más Actualidad Calendario Resultados Jugadores Clasificaciones Base plusicon más Actualidad Juvenil Cadete Infantil Alevín Campus Verano Fútbol sala Hockey Patines plusicon más Primer equipo plusicon más Actualidad Calendario Entradas Resultados Clasificaciones Jugadores Fotos Historia Palmarés Barça Atlètic plusicon más Actualidad Calendario Resultados Jugadores Clasificaciones Base plusicon más Actualidad Barça C Junior Juvenil Infantil Alevín Campus Verano Hockey Patines Deportes Amateurs plusicon más Información general plusicon más Noticias Atletismo plusicon más Actualidad Masculino Femenino Agenda Baloncesto en silla de ruedas plusicon más Actualidad Jugadores Calendario Resultados Clasificaciones Hockey sobre hielo plusicon más Actualidad Jugadores Calendario Resultados Clasificaciones Hockey hierba plusicon más Noticias Hockey Hierba Masculino Hockey Hierba Femenino Patinaje artístico plusicon más Actualidad Plantilla Agenda Escuela de Patinaje Rugby plusicon más Actualidad Jugadores Calendario Resultados Clasificaciones Fotos Voleibol plusicon más Noticias Voleibol masculino Voleibol femenino Apúntate a las amateurs plusicon más Apúntate a las amateurs Carnet de las Secciones Amateurs Deportes Amateurs Esports plusicon más Noticias Jugadores Palmarés Esports caret-down Entradas y Museo Fútbol masculino VIP Fútbol masculino Tours & Museo Baloncesto masculino Fútbol femenino Balonmano Fútbol Sala Hockey Patines Barça Atlètic Pista de hielo Packs y promociones Barça Business Barçaland Todo sobre entradas caret-down Tienda caret-down Culers caret-down Barça Play double-caret-down label.aria.caretdown FC Barcelona - Primer Equipo FC Barcelona First Team Presentado por efootball Porteros Defensas Centrocampistas Delanteros Cuerpo técnico Porteros 1 Joan García Portero 13 Wojciech Szczesny Portero 25 Dominik Livakovic Portero Defensas 2 João Cancelo Defensa 3 Alejandro Balde Defensa 5 Pau Cubarsí Defensa 12 Xavi Espart Defensa 15 Andreas Christensen Defensa 18 Gerard Martín Defensa 23 Jules Koundé Defensa 24 Eric García Defensa Centrocampistas 4 Brian Fariñas Centrocampista 6 Gavi Centrocampista 7 Fermín López Centrocampista 8 Pedri Centrocampista 16 Rodri Centrocampista 20 Dani Olmo Centrocampista 21 Frenkie de Jong Centrocampista 2",
-      "fallbackUsed": false
+      "checkedAt": "2026-12-27T13:30:29.817Z",
+      "status": "error",
+      "error": "HTTP 401"
     },
     {
       "name": "Real Madrid",
       "sourceUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
       "finalUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
       "canonical": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-      "checkedAt": "2026-12-27T05:55:31.105Z",
+      "checkedAt": "2026-12-27T13:30:29.818Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Real Madrid CF | Web oficial del Real Madrid CF",
@@ -804,7 +586,7 @@
       "sourceUrl": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
       "finalUrl": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
       "canonical": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
-      "checkedAt": "2026-12-27T05:55:31.106Z",
+      "checkedAt": "2026-12-27T13:30:29.819Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Plantilla - Real Betis Balompié",
@@ -826,7 +608,7 @@
       "sourceUrl": "https://www.rayovallecano.es/jugadores",
       "finalUrl": "https://www.rayovallecano.es/jugadores",
       "canonical": "https://www.rayovallecano.es/jugadores",
-      "checkedAt": "2026-12-27T05:55:31.107Z",
+      "checkedAt": "2026-12-27T13:30:29.820Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Jugadores | Rayo Vallecano | Web Oficial",
@@ -871,7 +653,7 @@
       "sourceUrl": "https://rccelta.es/equipos/primer-equipo/",
       "finalUrl": "https://rccelta.es/equipos/primer-equipo/",
       "canonical": "https://rccelta.es/equipos/primer-equipo/",
-      "checkedAt": "2026-12-27T05:55:31.108Z",
+      "checkedAt": "2026-12-27T13:30:29.820Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Primer equipo | Jugadores de la plantilla oficial de Celta",
@@ -971,7 +753,7 @@
       "sourceUrl": "https://www.rcdespanyol.com/es/equipos/rcd-espanyol/1",
       "finalUrl": "https://www.rcdespanyol.com/es/equipos/rcd-espanyol/1",
       "canonical": "https://www.rcdespanyol.com/es/equipos/rcd-espanyol/1",
-      "checkedAt": "2026-12-27T05:55:31.109Z",
+      "checkedAt": "2026-12-27T13:30:29.821Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "RCD Espanyol - Equipos",
@@ -1022,7 +804,7 @@
       "sourceUrl": "https://www.rcdmallorca.es/jugadores",
       "finalUrl": "https://www.rcdmallorca.es/jugadores",
       "canonical": "https://www.rcdmallorca.es/jugadores",
-      "checkedAt": "2026-12-27T05:55:31.110Z",
+      "checkedAt": "2026-12-27T13:30:29.822Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Jugadores | RCD Mallorca | Web Oficial",
@@ -1069,7 +851,7 @@
       "sourceUrl": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
       "finalUrl": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
       "canonical": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
-      "checkedAt": "2026-12-27T05:55:31.112Z",
+      "checkedAt": "2026-12-27T13:30:29.823Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Plantilla Real Sociedad - Real Sociedad de Fútbol S.A.D.",
@@ -1112,7 +894,7 @@
         "Fútbol"
       ],
       "jsonLd": [],
-      "text": "Plantilla Real Sociedad - Real Sociedad de Fútbol S.A.D. --> You are using an outdated browser. Please upgrade your browser to improve your experience. Fundazioa RS Store Entradas Hospitality Eventos Mi Real Buscar ES Euskara Castellano English Français 中文 日本語 menú Real Sociedad C.A. Osasuna 02 ene. | 18:30 menú Eu Ca En Fr Zh Ja Actualidad Fútbol Primer equipo Portada Noticias Partidos Plantilla Femenino Portada Noticias Partidos Plantilla Sanse Portada Noticias Partidos Plantilla Zubieta Liga Genuine Secciones Hockey hierba Atletismo Pelota Subacuáticas Secciones históricas Veteranos Club Institucional Ley de transparencia Canal Interno Historia Alianzas Prensa Instalaciones Fan Realzale Programa Socios Accionistas RSFan Peñas RS Txiki Fan Wall Te Escuchamos Anoeta Descúbrelo Keler Espazioa Tour guiado Buscar Portada Noticias Partidos Plantilla Real Sociedad Real Sociedad Guardametas A. Remiro 1 Marrero 13 Defensas Aramburu 2 Aihen 3 Zubeldia 5 Jon Martín 6 Pacheco 16 Sergio Gómez 17 M. Sarr 19 Odriozola 20 H. Fort 22 Centrocampistas Gorrotxa 4 Turrientes 8 Marín 15 C. Soler 18 Herrera 21 Zakharyan 23 Sučić 24 Atacantes Barrene 7 Oyarzabal 10 Take 14 Óskarsson 9 Guedes 11 Ochieng 12 Entrenador Pellegrino Matarazzo Cargar más Bienvenido a tu área privada de la Real Sociedad Te invitamos a entrar para disfrutar de contenidos exclusivos para ti. 172.210.245.18 Entrar Disfruta de tu nuevo carnet digital Gestiona y consulta tus datos de perfil Participa en actividades exclusivas y promociones especiales Concursos, premios, vídeos 360º... Estadísticas de nuestros equipos y futbolistas Consulta nuestro archivo histórico Material descargable (audios, postales, pósters, boletines...) Descárgate 'tu foto con el equipo' Actualidad Fútbol Primer equipo Femenino Sanse Cantera Zubieta Liga Genuine Secciones Hockey hierba Atletismo Pelota Subacuáticas Secciones históricas Veteranos Club Institucional Ley de transparencia Canal Interno Historia Alianzas Prensa Instalaciones Fan Realzale Programa Socios Accionistas RSFan Peñas RS Txiki Fan Wall Te Escuchamos Anoeta Descúbrelo Información proceso Avance obras Keler Espazioa Tour guiado Teléfono 943 46 28 33 Fax 943 45 89 41 Aviso legal Política de privacidad Política de cookies Copyright Todos los derechos reservados. Real Sociedad no se hace responsable del contenido introducido por los usuarios.",
+      "text": "Plantilla Real Sociedad - Real Sociedad de Fútbol S.A.D. --> You are using an outdated browser. Please upgrade your browser to improve your experience. Fundazioa RS Store Entradas Hospitality Eventos Mi Real Buscar ES Euskara Castellano English Français 中文 日本語 menú Real Sociedad C.A. Osasuna 02 ene. | 18:30 menú Eu Ca En Fr Zh Ja Actualidad Fútbol Primer equipo Portada Noticias Partidos Plantilla Femenino Portada Noticias Partidos Plantilla Sanse Portada Noticias Partidos Plantilla Zubieta Liga Genuine Secciones Hockey hierba Atletismo Pelota Subacuáticas Secciones históricas Veteranos Club Institucional Ley de transparencia Canal Interno Historia Alianzas Prensa Instalaciones Fan Realzale Programa Socios Accionistas RSFan Peñas RS Txiki Fan Wall Te Escuchamos Anoeta Descúbrelo Keler Espazioa Tour guiado Buscar Portada Noticias Partidos Plantilla Real Sociedad Real Sociedad Guardametas A. Remiro 1 Marrero 13 Defensas Aramburu 2 Aihen 3 Zubeldia 5 Jon Martín 6 Pacheco 16 Sergio Gómez 17 M. Sarr 19 Odriozola 20 H. Fort 22 Centrocampistas Gorrotxa 4 Turrientes 8 Marín 15 C. Soler 18 Herrera 21 Zakharyan 23 Sučić 24 Atacantes Barrene 7 Oyarzabal 10 Take 14 Óskarsson 9 Guedes 11 Ochieng 12 Entrenador Pellegrino Matarazzo Cargar más Bienvenido a tu área privada de la Real Sociedad Te invitamos a entrar para disfrutar de contenidos exclusivos para ti. 3.42.157.134 Entrar Disfruta de tu nuevo carnet digital Gestiona y consulta tus datos de perfil Participa en actividades exclusivas y promociones especiales Concursos, premios, vídeos 360º... Estadísticas de nuestros equipos y futbolistas Consulta nuestro archivo histórico Material descargable (audios, postales, pósters, boletines...) Descárgate 'tu foto con el equipo' Actualidad Fútbol Primer equipo Femenino Sanse Cantera Zubieta Liga Genuine Secciones Hockey hierba Atletismo Pelota Subacuáticas Secciones históricas Veteranos Club Institucional Ley de transparencia Canal Interno Historia Alianzas Prensa Instalaciones Fan Realzale Programa Socios Accionistas RSFan Peñas RS Txiki Fan Wall Te Escuchamos Anoeta Descúbrelo Información proceso Avance obras Keler Espazioa Tour guiado Teléfono 943 46 28 33 Fax 943 45 89 41 Aviso legal Política de privacidad Política de cookies Copyright Todos los derechos reservados. Real Sociedad no se hace responsable del contenido introducido por los usuarios.",
       "fallbackUsed": false
     },
     {
@@ -1120,7 +902,7 @@
       "sourceUrl": "https://sevillafc.es/es/equipos/primer-equipo",
       "finalUrl": "https://sevillafc.es/equipos/primer-equipo",
       "canonical": "https://sevillafc.es/es/equipos/primer-equipo",
-      "checkedAt": "2026-12-27T05:55:31.113Z",
+      "checkedAt": "2026-12-27T13:30:29.824Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Primer equipo | Sevilla FC",
@@ -1137,7 +919,7 @@
       "sourceUrl": "https://www.valenciacf.com/plantilla-primer-equipo",
       "finalUrl": "https://www.valenciacf.com/plantilla-primer-equipo",
       "canonical": "https://www.valenciacf.com/plantilla-primer-equipo",
-      "checkedAt": "2026-12-27T05:55:31.113Z",
+      "checkedAt": "2026-12-27T13:30:29.825Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Plantilla Primer Equipo - Valencia CF",
@@ -1158,7 +940,7 @@
       "sourceUrl": "https://villarrealcf.es/primer-equipo/",
       "finalUrl": "https://villarrealcf.es/es/primer-equipo/",
       "canonical": "https://villarrealcf.es/primer-equipo/",
-      "checkedAt": "2026-12-27T05:55:31.114Z",
+      "checkedAt": "2026-12-27T13:30:29.825Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Primer Equipo | Villarreal CF",
@@ -1198,7 +980,7 @@
       "sourceUrl": "https://www.getafecf.com/plantilla",
       "finalUrl": "https://www.getafecf.com/plantilla",
       "canonical": "https://www.getafecf.com/plantilla",
-      "checkedAt": "2026-12-27T05:55:31.114Z",
+      "checkedAt": "2026-12-27T13:30:29.825Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Plantilla y jugadores del primer equipo | Getafe CF | Web Oficial",
@@ -1248,7 +1030,7 @@
       "sourceUrl": "https://www.gironafc.cat/es/primer-equipo-masculino",
       "finalUrl": "https://www.gironafc.cat/es/primer-equipo-masculino",
       "canonical": "https://www.gironafc.cat/es/primer-equipo-masculino",
-      "checkedAt": "2026-12-27T05:55:31.115Z",
+      "checkedAt": "2026-12-27T13:30:29.826Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Primer Equipo Masculino | Girona FC | Web Oficial",
@@ -1293,7 +1075,7 @@
       "sourceUrl": "https://deportivoalaves.com/equipos/equipo-masculino",
       "finalUrl": "https://deportivoalaves.com/equipos/equipo-masculino",
       "canonical": "/equipos/equipo-masculino",
-      "checkedAt": "2026-12-27T05:55:31.116Z",
+      "checkedAt": "2026-12-27T13:30:29.826Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Equipo masculino y plantilla | Web Oficial Deportivo Alavés",
@@ -1310,7 +1092,7 @@
       "sourceUrl": "https://www.laliga.com/clubes/c-a-osasuna/plantilla",
       "finalUrl": "https://www.laliga.com/clubes/c-a-osasuna/plantilla",
       "canonical": "https://www.laliga.com/clubes/c-a-osasuna/plantilla",
-      "checkedAt": "2026-12-27T05:55:31.116Z",
+      "checkedAt": "2026-12-27T13:30:29.827Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Plantilla oficial del CA Osasuna en 2026/27 | LALIGA",
@@ -1385,7 +1167,7 @@
       "sourceUrl": "https://www.elchecf.es/plantilla",
       "finalUrl": "https://www.elchecf.es/plantilla",
       "canonical": "https://www.elchecf.es/plantilla",
-      "checkedAt": "2026-12-27T05:55:31.117Z",
+      "checkedAt": "2026-12-27T13:30:29.827Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Plantilla | Elche CF | Web Oficial",
@@ -1432,7 +1214,7 @@
       "sourceUrl": "https://www.levanteud.com/plantilla",
       "finalUrl": "https://www.levanteud.com/plantilla",
       "canonical": "https://www.levanteud.com/plantilla",
-      "checkedAt": "2026-12-27T05:55:31.117Z",
+      "checkedAt": "2026-12-27T13:30:29.827Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Plantilla | Levante UD | Web Oficial",
@@ -1478,7 +1260,7 @@
       "sourceUrl": "https://www.malagacf.com/malaga-club-de-futbol",
       "finalUrl": "https://www.malagacf.com/malaga-club-de-futbol",
       "canonical": "https://www.malagacf.com/malaga-club-de-futbol",
-      "checkedAt": "2026-12-27T05:55:31.118Z",
+      "checkedAt": "2026-12-27T13:30:29.828Z",
       "status": "ok",
       "httpStatus": 200,
       "title": "Plantilla Primer Equipo | Málaga CF | Web Oficial",
