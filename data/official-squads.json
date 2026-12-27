@@ -2,12 +2,12 @@
   "version": 1,
   "competition": "LaLiga EA Sports",
   "season": "2026/27",
-  "syncedAt": "2026-12-27T13:30:34.336Z",
+  "syncedAt": "2026-12-27T22:24:48.042Z",
   "clubs": [
     {
       "name": "Athletic Club",
       "sourceUrl": "https://www.laliga.com/en-US/clubs/athletic-club/squad",
-      "checkedAt": "2026-12-27T13:30:32.571Z",
+      "checkedAt": "2026-12-27T22:24:46.742Z",
       "status": "retained",
       "manager": "Terzic",
       "managerSource": "https://www.laliga.com/en-US/clubs/athletic-club/squad",
@@ -234,7 +234,7 @@
     {
       "name": "Atlético de Madrid",
       "sourceUrl": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
-      "checkedAt": "2026-12-27T13:30:32.598Z",
+      "checkedAt": "2026-12-27T22:24:46.764Z",
       "status": "synced",
       "manager": "Diego Pablo Simeone",
       "managerSource": "https://www.atleticodemadrid.com/jugadores-primer-equipo/",
@@ -412,8 +412,8 @@
     {
       "name": "FC Barcelona",
       "sourceUrl": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
-      "checkedAt": "2026-12-27T13:30:32.599Z",
-      "status": "retained",
+      "checkedAt": "2026-12-27T22:24:46.764Z",
+      "status": "synced",
       "manager": "Hansi Flick",
       "managerSource": "https://www.fcbarcelona.es/es/futbol/primer-equipo/jugadores",
       "players": [
@@ -625,7 +625,7 @@
     {
       "name": "Real Madrid",
       "sourceUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-      "checkedAt": "2026-12-27T13:30:32.600Z",
+      "checkedAt": "2026-12-27T22:24:46.765Z",
       "status": "synced",
       "manager": "José Mourinho",
       "managerSource": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
@@ -633,182 +633,182 @@
         {
           "name": "Courtois",
           "number": "1",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/COURTOIS_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/COURTOIS_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thibaut-courtois",
           "position": null
         },
         {
           "name": "Lunin",
           "number": "13",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/LUNIN_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/LUNIN_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/andriy-lunin",
           "position": null
         },
         {
           "name": "Asencio",
           "number": "2",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/ASENCIO_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/ASENCIO_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/raul-asencio-del-rosario",
           "position": null
         },
         {
           "name": "E. Militão",
           "number": "3",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/MILITAO_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/MILITAO_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eder-gabriel-militao",
           "position": null
         },
         {
           "name": "Huijsen",
           "number": "4",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/HUIJSEN_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/HUIJSEN_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/dean-huijsen",
           "position": null
         },
         {
           "name": "Trent",
           "number": "12",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/TRENT_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/TRENT_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/trent-alexander-arnold",
           "position": null
         },
         {
           "name": "Konaté",
           "number": "16",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/KONATE_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/KONATE_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ibrahima-konate",
           "position": null
         },
         {
           "name": "Cucurella",
           "number": "17",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/CUCURELLA_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/CUCURELLA_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/marc-cucurella-saseta",
           "position": null
         },
         {
           "name": "Á. Carreras",
           "number": "18",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/CARRERAS_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/CARRERAS_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/alvaro-fernandez-carreras",
           "position": null
         },
         {
           "name": "Rüdiger",
           "number": "22",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/RUDIGER_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/RUDIGER_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/antonio-rudiger",
           "position": null
         },
         {
           "name": "F. Mendy",
           "number": "23",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/MENDY_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/MENDY_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ferland-mendy",
           "position": null
         },
         {
           "name": "Dumfries",
           "number": "24",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/DUMFRIES_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/DUMFRIES_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/denzel-dumfries",
           "position": null
         },
         {
           "name": "Bellingham",
           "number": "5",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/BELLINGHAM_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/BELLINGHAM_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/jude-bellingham",
           "position": null
         },
         {
           "name": "Camavinga",
           "number": "6",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/CAMAVINGA_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/CAMAVINGA_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eduardo-camavinga",
           "position": null
         },
         {
           "name": "Valverde",
           "number": "8",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/VALVERDE_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/VALVERDE_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/federico-santiago-valverde-dipetta",
           "position": null
         },
         {
           "name": "Tchouameni",
           "number": "14",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/TCHOUAMENI_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/TCHOUAMENI_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/aurelien-tchouameni",
           "position": null
         },
         {
           "name": "Arda Güler",
           "number": "15",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/GULER_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/GULER_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/arda-guler",
           "position": null
         },
         {
           "name": "Bernardo",
           "number": "20",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/BERNARDO_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/BERNARDO_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/bernardo-silva",
           "position": null
         },
         {
           "name": "Thiago",
           "number": "27",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/THIAGO_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/THIAGO_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thiago-pitarch-pinar",
           "position": null
         },
         {
           "name": "Vini Jr.",
           "number": "7",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/VINI_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/VINI_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/vinicius-paixao-de-oliveira-junior",
           "position": null
         },
         {
           "name": "Endrick",
           "number": "9",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/ENDRICK_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/ENDRICK_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/endrick-felipe-moreira-de-sousa",
           "position": null
         },
         {
           "name": "Mbappé",
           "number": "10",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/MBAPPE_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/MBAPPE_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/kylian-mbappe",
           "position": null
         },
         {
           "name": "Rodrygo",
           "number": "11",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/RODRYGO_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/RODRYGO_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/rodrygo-goes",
           "position": null
         },
         {
           "name": "C. Espí",
           "number": "19",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/ESPI_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/ESPI_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/carlos-espi",
           "position": null
         },
         {
           "name": "Brahim",
           "number": "21",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/BRAHIM_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/BRAHIM_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/brahim-diaz",
           "position": null
         },
         {
           "name": "Yan Diomande",
           "number": "25",
-          "image": "https://assets.realmadrid.com/is/image/realmadrid/DIOMANDE_CARITA_1500X2000?$Desktop$&amp;fit=wrap&amp;wid=288&amp;hei=384",
+          "image": "https://assets.realmadrid.com/is/image/realmadrid/DIOMANDE_CARITA_1500X2000?$Mobile$&amp;fit=wrap&amp;wid=288&amp;hei=384",
           "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/yan-diomande",
           "position": null
         }
@@ -817,7 +817,7 @@
     {
       "name": "Real Betis",
       "sourceUrl": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
-      "checkedAt": "2026-12-27T13:30:32.600Z",
+      "checkedAt": "2026-12-27T22:24:46.765Z",
       "status": "synced",
       "manager": "Manuel Pellegrini",
       "managerSource": "https://www.realbetisbalompie.es/primer-equipo/plantilla",
@@ -1016,7 +1016,7 @@
     {
       "name": "Rayo Vallecano",
       "sourceUrl": "https://www.rayovallecano.es/jugadores",
-      "checkedAt": "2026-12-27T13:30:32.601Z",
+      "checkedAt": "2026-12-27T22:24:46.766Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -1208,7 +1208,7 @@
     {
       "name": "RC Celta",
       "sourceUrl": "https://rccelta.es/equipos/primer-equipo/",
-      "checkedAt": "2026-12-27T13:30:32.602Z",
+      "checkedAt": "2026-12-27T22:24:46.767Z",
       "status": "retained",
       "manager": null,
       "managerSource": null,
@@ -1386,7 +1386,7 @@
     {
       "name": "RCD Espanyol",
       "sourceUrl": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad",
-      "checkedAt": "2026-12-27T13:30:32.603Z",
+      "checkedAt": "2026-12-27T22:24:46.767Z",
       "status": "retained",
       "manager": "Eder Sarabia",
       "managerSource": "https://www.laliga.com/en-GB/clubs/rcd-espanyol/squad",
@@ -1620,7 +1620,7 @@
     {
       "name": "RCD Mallorca",
       "sourceUrl": "https://www.rcdmallorca.es/jugadores",
-      "checkedAt": "2026-12-27T13:30:32.604Z",
+      "checkedAt": "2026-12-27T22:24:46.768Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -1819,7 +1819,7 @@
     {
       "name": "Real Sociedad",
       "sourceUrl": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
-      "checkedAt": "2026-12-27T13:30:32.605Z",
+      "checkedAt": "2026-12-27T22:24:46.769Z",
       "status": "synced",
       "manager": "Pellegrino Matarazzo",
       "managerSource": "https://www.realsociedad.eus/es/equipo/plantilla/real-sociedad",
@@ -2004,7 +2004,7 @@
     {
       "name": "Sevilla FC",
       "sourceUrl": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad",
-      "checkedAt": "2026-12-27T13:30:32.606Z",
+      "checkedAt": "2026-12-27T22:24:46.770Z",
       "status": "retained",
       "manager": "Luis Garcia",
       "managerSource": "https://iaas-public-front-pro.laliga.com/en-US/clubs/sevilla-fc/squad",
@@ -2266,7 +2266,7 @@
     {
       "name": "Valencia CF",
       "sourceUrl": "https://www.valenciacf.com/plantilla-primer-equipo",
-      "checkedAt": "2026-12-27T13:30:32.607Z",
+      "checkedAt": "2026-12-27T22:24:46.770Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -2458,7 +2458,7 @@
     {
       "name": "Villarreal CF",
       "sourceUrl": "https://villarrealcf.es/primer-equipo/",
-      "checkedAt": "2026-12-27T13:30:32.607Z",
+      "checkedAt": "2026-12-27T22:24:46.771Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -2629,7 +2629,7 @@
     {
       "name": "Getafe CF",
       "sourceUrl": "https://www.getafecf.com/plantilla",
-      "checkedAt": "2026-12-27T13:30:32.608Z",
+      "checkedAt": "2026-12-27T22:24:46.771Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -2807,7 +2807,7 @@
     {
       "name": "Girona FC",
       "sourceUrl": "https://www.gironafc.cat/es/primer-equipo-masculino",
-      "checkedAt": "2026-12-27T13:30:32.608Z",
+      "checkedAt": "2026-12-27T22:24:46.771Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -2985,7 +2985,7 @@
     {
       "name": "Deportivo Alavés",
       "sourceUrl": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla",
-      "checkedAt": "2026-12-27T13:30:32.609Z",
+      "checkedAt": "2026-12-27T22:24:46.772Z",
       "status": "retained",
       "manager": "Sanchez Flores",
       "managerSource": "https://iaas-public-front-pro.laliga.com/clubes/d-alaves/plantilla",
@@ -3205,7 +3205,7 @@
     {
       "name": "CA Osasuna",
       "sourceUrl": "https://www.laliga.com/clubes/c-a-osasuna/plantilla",
-      "checkedAt": "2026-12-27T13:30:32.609Z",
+      "checkedAt": "2026-12-27T22:24:46.772Z",
       "status": "retained",
       "manager": "Jagoba Arrasate",
       "managerSource": "https://www.laliga.com/clubes/c-a-osasuna/plantilla",
@@ -3411,7 +3411,7 @@
     {
       "name": "Elche CF",
       "sourceUrl": "https://www.elchecf.es/plantilla",
-      "checkedAt": "2026-12-27T13:30:32.610Z",
+      "checkedAt": "2026-12-27T22:24:46.772Z",
       "status": "synced",
       "manager": "Eduardo Coudet",
       "managerSource": "https://www.elchecf.es/noticias/eduardo-coudet-nuevo-entrenador-del-elche-cf",
@@ -3617,7 +3617,7 @@
     {
       "name": "Levante UD",
       "sourceUrl": "https://www.levanteud.com/plantilla",
-      "checkedAt": "2026-12-27T13:30:32.610Z",
+      "checkedAt": "2026-12-27T22:24:46.773Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
@@ -3802,7 +3802,7 @@
     {
       "name": "Málaga CF",
       "sourceUrl": "https://www.malagacf.com/malaga-club-de-futbol",
-      "checkedAt": "2026-12-27T13:30:32.611Z",
+      "checkedAt": "2026-12-27T22:24:46.773Z",
       "status": "synced",
       "manager": null,
       "managerSource": null,
